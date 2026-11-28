@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:00:12.981Z",
+ "generated": "2026-11-28T22:30:37.443Z",
  "tc": 6330,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-11",
@@ -349,14 +349,15 @@
   {
    "fecha": "2026-11-28",
    "in": 168,
-   "out": 31.6,
-   "n": 3,
+   "out": 42.66,
+   "n": 4,
    "porFuente": {
     "Stripe": 168,
-    "WhatsApp · Gustavo": -31.6
+    "WhatsApp · Gustavo": -31.6,
+    "WhatsApp · Luis": -11.06
    },
-   "neto": 136.4,
-   "acum": 5379.81
+   "neto": 125.34,
+   "acum": 5368.75
   }
  ],
  "movimientos": [
@@ -1423,6 +1424,20 @@
    "rub": {
     "chofer": 0,
     "comb": 31.6,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-11-28",
+   "t": "out",
+   "usd": 11.06,
+   "fuente": "WhatsApp · Luis",
+   "det": "Luis: Pago para traslado de esta madrugada",
+   "gs": 70000,
+   "rub": {
+    "chofer": 11.06,
+    "comb": 0,
     "peajes": 0,
     "otros": 0
    }
