@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T10:20:07.033Z",
+ "generated": "2026-11-28T20:30:10.522Z",
  "tc": 6330,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-11",
@@ -12,7 +12,7 @@
   "uenoMomento": "actual",
   "uenoFuente": "captura en ParaguayTransfers.Pagos",
   "stripeDisponible": 1480.77,
-  "stripePendiente": 2946.78,
+  "stripePendiente": 3155.03,
   "pagoparPendienteUsd": 528.44,
   "relay": null,
   "binance": null,
@@ -345,9 +345,34 @@
    },
    "neto": 1412.02,
    "acum": 5243.41
+  },
+  {
+   "fecha": "2026-11-28",
+   "in": 168,
+   "out": 0,
+   "n": 2,
+   "porFuente": {
+    "Stripe": 168
+   },
+   "neto": 168,
+   "acum": 5411.41
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-11-28",
+   "t": "in",
+   "usd": 49,
+   "fuente": "Stripe",
+   "det": "Traslado al aeropuerto Paraguay Transfers (link fijo USD 49)"
+  },
+  {
+   "d": "2026-11-28",
+   "t": "in",
+   "usd": 119,
+   "fuente": "Stripe",
+   "det": "Diego Mauricio castro muñoz"
+  },
   {
    "d": "2026-11-27",
    "t": "in",
@@ -1541,10 +1566,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 49,
-   "bruto": 11988,
-   "comision": 473.77,
-   "pct": 3.95,
+   "cobros": 51,
+   "bruto": 12156,
+   "comision": 481.77,
+   "pct": 3.96,
    "nota": "medido cobro por cobro"
   },
   {
