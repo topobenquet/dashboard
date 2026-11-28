@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T10:21:00.058Z",
+  "generated": "2026-11-28T22:01:23.973Z",
   "lastSyncLabel": "28 Nov 2026",
   "currentMonth": "Noviembre",
   "months": [
@@ -287,28 +287,28 @@
     },
     {
       "mes": "Noviembre",
-      "leads": 246,
-      "reservas": 34,
-      "revenue": 15066.82,
-      "chofer": 7309.86,
+      "leads": 251,
+      "reservas": 37,
+      "revenue": 15234.82,
+      "chofer": 7385.67,
       "comb": 0,
       "peajes": 111.94,
-      "comision": 693.9,
+      "comision": 693.03,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 348,
+      "gAds": 375,
       "meta": 0,
-      "costoSheet": 8027.64,
-      "gananciaSheet": 8082.14,
-      "leadsPy": 73,
-      "ventasPy": 3,
+      "costoSheet": 8107.01,
+      "gananciaSheet": 8258.77,
+      "leadsPy": 76,
+      "ventasPy": 5,
       "ventasExt": 30,
-      "ventasSinCruce": 1,
+      "ventasSinCruce": 2,
       "base": "caja+costos-planilla",
       "viajesRealizados": 47,
       "revenueRealizado": 16534,
       "netoRealizado": 8218.33,
-      "ganancia": 7870.33,
+      "ganancia": 7843.33,
       "sinCosto": {
         "viajes": 4,
         "usd": 694
@@ -388,19 +388,19 @@
     },
     {
       "mes": "Noviembre",
-      "spend": 348.22,
-      "clicks": 102,
-      "impr": 794,
-      "conv": 21
+      "spend": 375.12,
+      "clicks": 105,
+      "impr": 810,
+      "conv": 22
     }
   ],
   "hoy": "2026-11-28",
   "porRealizar": {
-    "viajes": 27,
-    "usd": 11811,
+    "viajes": 34,
+    "usd": 11949,
     "reservadosEsteMes": {
-      "viajes": 16,
-      "usd": 7609
+      "viajes": 23,
+      "usd": 7747
     }
   },
   "trips": [
@@ -836,21 +836,6 @@
       "choferCost": 0,
       "neto": 86.33,
       "fechaReserva": "20/11/26",
-      "fechaSalida": "",
-      "estado": "sinFecha"
-    },
-    {
-      "mes": "Noviembre",
-      "route": "PtoIguazu-CDE",
-      "cliente": "joe schurhammer",
-      "pais": "USA",
-      "conductor": "",
-      "pago": 197,
-      "sena": 59,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 191.09,
-      "fechaReserva": "26/11/26",
       "fechaSalida": "",
       "estado": "sinFecha"
     },
@@ -7261,17 +7246,32 @@
     },
     {
       "mes": "Noviembre",
-      "route": "AERO-ASU",
-      "cliente": "tarika m.",
-      "pais": "USA",
+      "route": "CDE-ASU",
+      "cliente": "diego m",
+      "pais": "Paraguay",
       "conductor": "",
-      "pago": 54,
-      "sena": 54,
+      "pago": 119,
+      "sena": 119,
       "restante": 0,
       "choferCost": 0,
-      "neto": 52.38,
-      "fechaReserva": "27/11/26",
+      "neto": 115.43,
+      "fechaReserva": "28/11/26",
       "fechaSalida": "29/11/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "AERO-Hotel.Factoria",
+      "cliente": "wayne",
+      "pais": "Singapur",
+      "conductor": "",
+      "pago": 49,
+      "sena": 49,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 47.53,
+      "fechaReserva": "28/11/26",
+      "fechaSalida": "02/12/26",
       "estado": "porRealizar"
     },
     {
@@ -7336,21 +7336,6 @@
     },
     {
       "mes": "Noviembre",
-      "route": "AERO-ASU-Hotel.Centro-AERO",
-      "cliente": "karen barletta",
-      "pais": "Argentina",
-      "conductor": "HUGO FERNANDEZ",
-      "pago": 0,
-      "sena": 0,
-      "restante": 0,
-      "choferCost": 129.03,
-      "neto": -129.03,
-      "fechaReserva": "20/11/26",
-      "fechaSalida": "29/11/26",
-      "estado": "porRealizar"
-    },
-    {
-      "mes": "Noviembre",
       "route": "AERO-ASU",
       "cliente": "steve cash",
       "pais": "UK",
@@ -7377,6 +7362,51 @@
       "neto": 55.64,
       "fechaReserva": "19/11/26",
       "fechaSalida": "29/11/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Noviembre",
+      "route": "AERO-ASU-Hotel.Centro-AERO",
+      "cliente": "karen barletta",
+      "pais": "Argentina",
+      "conductor": "HUGO FERNANDEZ",
+      "pago": 0,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 129.03,
+      "neto": -129.03,
+      "fechaReserva": "20/11/26",
+      "fechaSalida": "29/11/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Noviembre",
+      "route": "AERO-ASU",
+      "cliente": "tarika m.",
+      "pais": "USA",
+      "conductor": "Luis Vásquez",
+      "pago": 54,
+      "sena": 54,
+      "restante": 0,
+      "choferCost": 11.29,
+      "neto": 41.09,
+      "fechaReserva": "27/11/26",
+      "fechaSalida": "29/11/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Noviembre",
+      "route": "AERO-CAACUPE",
+      "cliente": "Betania Pedrozo",
+      "pais": "Paraguay",
+      "conductor": "Ingrid Domínguez",
+      "pago": 137,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 64.52,
+      "neto": 0,
+      "fechaReserva": "27/11/26",
+      "fechaSalida": "30/11/26",
       "estado": "porRealizar"
     },
     {
@@ -7546,23 +7576,83 @@
     },
     {
       "mes": "Diciembre",
-      "route": "Hotel.Holiday-AERO",
-      "cliente": "paulo passos",
-      "pais": "Brasil",
-      "conductor": "",
-      "pago": 167,
-      "sena": 167,
+      "route": "Minga Guazu",
+      "cliente": "Laura cubilla",
+      "pais": "Paraguay",
+      "conductor": "Antonio CDE",
+      "pago": 0,
+      "sena": 0,
       "restante": 0,
       "choferCost": 0,
-      "neto": 161.99,
+      "neto": 0,
+      "fechaReserva": "27/11/26",
+      "fechaSalida": "01/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Minga Guazu",
+      "cliente": "Laura cubilla",
+      "pais": "Paraguay",
+      "conductor": "Antonio CDE",
+      "pago": 0,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 0,
+      "fechaReserva": "27/11/26",
+      "fechaSalida": "02/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Minga Guazu",
+      "cliente": "Laura cubilla",
+      "pais": "Paraguay",
+      "conductor": "Antonio CDE",
+      "pago": 0,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 0,
       "fechaReserva": "27/11/26",
       "fechaSalida": "03/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Minga Guazu",
+      "cliente": "Laura cubilla",
+      "pais": "Paraguay",
+      "conductor": "Antonio CDE",
+      "pago": 0,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 0,
+      "fechaReserva": "27/11/26",
+      "fechaSalida": "04/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Minga Guazu",
+      "cliente": "Laura cubilla",
+      "pais": "Paraguay",
+      "conductor": "",
+      "pago": 0,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 0,
+      "fechaReserva": "27/11/26",
+      "fechaSalida": "05/12/26",
       "estado": "porRealizar"
     }
   ],
   "daily": {
     "leads": {
-      "2026-11-28": 1,
+      "2026-11-28": 6,
       "2026-11-27": 13,
       "2026-11-26": 10,
       "2026-11-25": 9,
@@ -7625,6 +7715,7 @@
       "2026-10-01": 7
     },
     "leadsPy": {
+      "2026-11-28": 3,
       "2026-11-27": 4,
       "2026-11-26": 3,
       "2026-11-25": 5,
@@ -7665,10 +7756,11 @@
       "2026-11-18": 1,
       "2026-11-19": 2,
       "2026-11-25": 2,
-      "2026-11-27": 5,
+      "2026-11-28": 2,
       "2026-11-24": 2,
       "2026-11-20": 2,
       "2026-11-26": 1,
+      "2026-11-27": 6,
       "2026-11-16": 1,
       "2026-11-22": 1,
       "2026-11-05": 1,
@@ -7993,7 +8085,7 @@
       "2026-11-25": 16.46,
       "2026-11-26": 9.9,
       "2026-11-27": 11.94,
-      "2026-11-28": 0
+      "2026-11-28": 26.9
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8109,7 +8201,7 @@
   "resenas": {
     "count": 94,
     "rating": 5,
-    "actualizado": "2026-11-27T23:10:22.284Z",
+    "actualizado": "2026-11-28T20:10:15.055Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8465,6 +8557,11 @@
         "fecha": "2026-11-27",
         "count": 94,
         "rating": 5
+      },
+      {
+        "fecha": "2026-11-28",
+        "count": 94,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -8607,10 +8704,10 @@
       "2026-11-23": 14,
       "2026-11-24": 27,
       "2026-11-25": 11,
-      "2026-11-28": 2
+      "2026-11-28": 16
     },
     "monthly": {
-      "Noviembre": 495,
+      "Noviembre": 509,
       "Octubre": 509,
       "Septiembre": 213,
       "Agosto": 27

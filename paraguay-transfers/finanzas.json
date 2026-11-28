@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:30:10.522Z",
+ "generated": "2026-11-28T22:00:12.981Z",
  "tc": 6330,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-11",
@@ -349,13 +349,14 @@
   {
    "fecha": "2026-11-28",
    "in": 168,
-   "out": 0,
-   "n": 2,
+   "out": 31.6,
+   "n": 3,
    "porFuente": {
-    "Stripe": 168
+    "Stripe": 168,
+    "WhatsApp · Gustavo": -31.6
    },
-   "neto": 168,
-   "acum": 5411.41
+   "neto": 136.4,
+   "acum": 5379.81
   }
  ],
  "movimientos": [
@@ -1408,6 +1409,20 @@
    "rub": {
     "chofer": 126.38,
     "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-11-28",
+   "t": "out",
+   "usd": 31.6,
+   "fuente": "WhatsApp · Gustavo",
+   "det": "Gustavo: Devolución de combustible",
+   "gs": 200000,
+   "rub": {
+    "chofer": 0,
+    "comb": 31.6,
     "peajes": 0,
     "otros": 0
    }
