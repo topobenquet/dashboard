@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:20:14.131Z",
+ "generated": "2026-11-29T18:30:10.771Z",
  "tc": 6330,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-11",
@@ -12,7 +12,7 @@
   "uenoMomento": "actual",
   "uenoFuente": "captura en ParaguayTransfers.Pagos",
   "stripeDisponible": 1480.77,
-  "stripePendiente": 3286.06,
+  "stripePendiente": 3551.53,
   "pagoparPendienteUsd": 528.44,
   "relay": null,
   "binance": null,
@@ -358,9 +358,27 @@
    },
    "neto": 262.34,
    "acum": 5505.75
+  },
+  {
+   "fecha": "2026-11-29",
+   "in": 278,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 278
+   },
+   "neto": 278,
+   "acum": 5783.75
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-11-29",
+   "t": "in",
+   "usd": 278,
+   "fuente": "Stripe",
+   "det": "Diego Mauricio Castro Muñoz"
+  },
   {
    "d": "2026-11-28",
    "t": "in",
@@ -1610,10 +1628,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 53,
-   "bruto": 12293,
-   "comision": 487.74,
-   "pct": 3.97,
+   "cobros": 54,
+   "bruto": 12571,
+   "comision": 500.27,
+   "pct": 3.98,
    "nota": "medido cobro por cobro"
   },
   {
