@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T10:21:05.000Z",
+  "generated": "2026-11-29T22:01:37.118Z",
   "lastSyncLabel": "29 Nov 2026",
   "currentMonth": "Noviembre",
   "months": [
@@ -287,31 +287,31 @@
     },
     {
       "mes": "Noviembre",
-      "leads": 251,
-      "reservas": 39,
-      "revenue": 15371.82,
+      "leads": 256,
+      "reservas": 40,
+      "revenue": 15779.82,
       "chofer": 7385.67,
       "comb": 0,
       "peajes": 111.94,
-      "comision": 698.19,
+      "comision": 708.57,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 378,
+      "gAds": 414,
       "meta": 0,
-      "costoSheet": 8109.38,
-      "gananciaSheet": 8305.4,
+      "costoSheet": 8119.76,
+      "gananciaSheet": 8641.02,
       "leadsPy": 76,
-      "ventasPy": 6,
+      "ventasPy": 7,
       "ventasExt": 31,
       "ventasSinCruce": 2,
       "base": "caja+costos-planilla",
       "viajesRealizados": 50,
       "revenueRealizado": 16657,
       "netoRealizado": 8186.03,
-      "ganancia": 7808.03,
+      "ganancia": 7772.03,
       "sinCosto": {
         "viajes": 6,
-        "usd": 892
+        "usd": 1238
       }
     }
   ],
@@ -388,18 +388,18 @@
     },
     {
       "mes": "Noviembre",
-      "spend": 378.22,
-      "clicks": 107,
-      "impr": 817,
-      "conv": 23
+      "spend": 414.18,
+      "clicks": 112,
+      "impr": 851,
+      "conv": 24
     }
   ],
   "hoy": "2026-11-29",
   "porRealizar": {
-    "viajes": 30,
+    "viajes": 31,
     "usd": 11707,
     "reservadosEsteMes": {
-      "viajes": 19,
+      "viajes": 20,
       "usd": 7505
     }
   },
@@ -7264,12 +7264,12 @@
       "route": "CDE-ASU",
       "cliente": "diego m",
       "pais": "Paraguay",
-      "conductor": "",
-      "pago": 119,
+      "conductor": "Alfredo Jara",
+      "pago": 397,
       "sena": 119,
-      "restante": 0,
+      "restante": 278,
       "choferCost": 0,
-      "neto": 115.43,
+      "neto": 385.09,
       "fechaReserva": "28/11/26",
       "fechaSalida": "29/11/26",
       "estado": "sinCosto"
@@ -7279,12 +7279,12 @@
       "route": "Asunción → Asunción (multi-stop)",
       "cliente": "sean",
       "pais": "USA",
-      "conductor": "",
-      "pago": 79,
+      "conductor": "Gustavo Pereira",
+      "pago": 147,
       "sena": 44,
       "restante": 0,
       "choferCost": 0,
-      "neto": 76.63,
+      "neto": 142.59,
       "fechaReserva": "28/11/26",
       "fechaSalida": "29/11/26",
       "estado": "sinCosto"
@@ -7575,6 +7575,21 @@
       "estado": "porRealizar"
     },
     {
+      "mes": "Diciembre",
+      "route": "Desde el aeropuerto de posadas al centro de encarnación",
+      "cliente": "595972152728",
+      "pais": "Paraguay",
+      "conductor": "",
+      "pago": 0,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 0,
+      "fechaReserva": "29/11/26",
+      "fechaSalida": "31/12/26",
+      "estado": "porRealizar"
+    },
+    {
       "mes": "Noviembre",
       "route": "Areguá → Foz do Iguaçu",
       "cliente": "diane huff schauer",
@@ -7682,6 +7697,7 @@
   ],
   "daily": {
     "leads": {
+      "2026-11-29": 5,
       "2026-11-28": 6,
       "2026-11-27": 13,
       "2026-11-26": 10,
@@ -7794,6 +7810,7 @@
       "2026-11-16": 1,
       "2026-11-22": 1,
       "2026-11-05": 1,
+      "2026-11-29": 1,
       "2026-11-17": 1
     },
     "gads": {
@@ -8115,7 +8132,8 @@
       "2026-11-25": 16.46,
       "2026-11-26": 9.9,
       "2026-11-27": 11.94,
-      "2026-11-28": 30
+      "2026-11-28": 30,
+      "2026-11-29": 35.96
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8229,9 +8247,9 @@
     }
   },
   "resenas": {
-    "count": 94,
+    "count": 95,
     "rating": 5,
-    "actualizado": "2026-11-28T23:10:29.564Z",
+    "actualizado": "2026-11-29T20:10:12.539Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8592,6 +8610,11 @@
         "fecha": "2026-11-28",
         "count": 94,
         "rating": 5
+      },
+      {
+        "fecha": "2026-11-29",
+        "count": 95,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -8734,11 +8757,11 @@
       "2026-11-23": 14,
       "2026-11-24": 27,
       "2026-11-25": 11,
-      "2026-11-28": 20,
-      "2026-11-29": 1
+      "2026-11-28": 21,
+      "2026-11-29": 12
     },
     "monthly": {
-      "Noviembre": 514,
+      "Noviembre": 526,
       "Octubre": 509,
       "Septiembre": 213,
       "Agosto": 27
