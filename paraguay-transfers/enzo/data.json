@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T00:30:04.999Z",
- "hoy": "2026-11-28",
+ "generated": "2026-11-29T10:21:34.393Z",
+ "hoy": "2026-11-29",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
   "desde": "2026-10",
@@ -49,27 +49,27 @@
    "mes": "2026-11",
    "enCurso": true,
    "diasMes": 30,
-   "diasPasados": 28,
-   "ventas": 24,
-   "facturacion": 11064,
-   "proyeccion": 11854.29,
-   "base": 221.28,
+   "diasPasados": 29,
+   "ventas": 25,
+   "facturacion": 11143,
+   "proyeccion": 11527.24,
+   "base": 222.86,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 6936,
+    "falta": 6857,
     "bono": 100
    },
    "ticketsAltos": 12,
    "bonoTicket": 120,
    "margen": 0.39390000000000003,
    "margenOk": true,
-   "sinCostos": 8,
+   "sinCostos": 9,
    "bonoAplica": true,
    "bonoTotal": 120,
-   "total": 341.28,
-   "pendienteCobro": 1791,
+   "total": 342.86,
+   "pendienteCobro": 1826,
    "semanas": [
     {
      "lunes": "2026-11-02",
@@ -85,7 +85,7 @@
     },
     {
      "lunes": "2026-11-23",
-     "monto": 2250
+     "monto": 2329
     }
    ],
    "detalle": [
@@ -99,6 +99,17 @@
      "margen": null,
      "alto": false,
      "saldo": 0
+    },
+    {
+     "reserva": "2026-11-28",
+     "salida": "2026-11-29",
+     "cliente": "sean",
+     "ruta": "Asunción → Asunción (multi-stop)",
+     "tipo": "Traslado",
+     "monto": 79,
+     "margen": null,
+     "alto": false,
+     "saldo": 35
     },
     {
      "reserva": "2026-11-27",
@@ -827,10 +838,10 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 11,
-   "facturacion": 3568,
-   "comision": 71.36,
-   "pendienteCobro": 0,
+   "ventas": 12,
+   "facturacion": 3647,
+   "comision": 72.94,
+   "pendienteCobro": 35,
    "detalle": [
     {
      "reserva": "2026-11-13",
@@ -941,6 +952,16 @@
      "monto": 119,
      "comision": 2.38,
      "saldo": 0
+    },
+    {
+     "reserva": "2026-11-28",
+     "salida": "2026-11-29",
+     "cliente": "sean",
+     "ruta": "Asunción → Asunción (multi-stop)",
+     "tipo": "Traslado",
+     "monto": 79,
+     "comision": 1.58,
+     "saldo": 35
     }
    ]
   },
