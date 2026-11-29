@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T21:10:25.361Z",
+ "generated": "2026-11-29T23:10:30.127Z",
  "mes": "2026-11",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -116,9 +116,11 @@
    "km": 25,
    "tanqueIni": 0.3,
    "tanqueFin": 0.5,
-   "traslados": [],
-   "kmEsperado": null,
-   "desvio": null,
+   "traslados": [
+    "Asunción → Asunción (multi-stop)"
+   ],
+   "kmEsperado": 40,
+   "desvio": -0.375,
    "combustiblePagado": null,
    "combustibleCargado": 200000,
    "combustibleCorresponde": 29375,
@@ -2706,7 +2708,24 @@
    "odo": 93309
   }
  ],
- "proximos": [],
+ "proximos": [
+  {
+   "fecha": "2026-11-29",
+   "chofer": "Alfredo",
+   "vehiculo": "H1",
+   "ruta": "CDE-ASU",
+   "km": 654,
+   "adelanto": 845000
+  },
+  {
+   "fecha": "2026-11-29",
+   "chofer": "Gustavo",
+   "vehiculo": "H1",
+   "ruta": "Asunción → Asunción (multi-stop)",
+   "km": 40,
+   "adelanto": 52000
+  }
+ ],
  "alertas": [
   {
    "key": "nocoincide:AC2722B77B1450BD0A7EFCA904E6216E",
