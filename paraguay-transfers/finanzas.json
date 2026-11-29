@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-29T00:30:11.730Z",
+ "generated": "2026-11-29T10:20:14.131Z",
  "tc": 6330,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-11",
  "mesLabel": "Noviembre 2026",
  "saldos": {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "itauGs": 43605,
   "uenoGs": 7124475,
   "uenoFecha": "2026-11-06",
   "uenoMomento": "actual",
   "uenoFuente": "captura en ParaguayTransfers.Pagos",
   "stripeDisponible": 1480.77,
-  "stripePendiente": 3243.64,
+  "stripePendiente": 3286.06,
   "pagoparPendienteUsd": 528.44,
   "relay": null,
   "binance": null,
@@ -348,19 +348,26 @@
   },
   {
    "fecha": "2026-11-28",
-   "in": 261,
+   "in": 305,
    "out": 42.66,
-   "n": 5,
+   "n": 6,
    "porFuente": {
-    "Stripe": 261,
+    "Stripe": 305,
     "WhatsApp · Gustavo": -31.6,
     "WhatsApp · Luis": -11.06
    },
-   "neto": 218.34,
-   "acum": 5461.75
+   "neto": 262.34,
+   "acum": 5505.75
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-11-28",
+   "t": "in",
+   "usd": 44,
+   "fuente": "Stripe",
+   "det": "Susan McKeown"
+  },
   {
    "d": "2026-11-28",
    "t": "in",
@@ -1603,9 +1610,9 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 52,
-   "bruto": 12249,
-   "comision": 486.16,
+   "cobros": 53,
+   "bruto": 12293,
+   "comision": 487.74,
    "pct": 3.97,
    "nota": "medido cobro por cobro"
   },

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T22:01:23.973Z",
-  "lastSyncLabel": "28 Nov 2026",
+  "generated": "2026-11-29T10:21:05.000Z",
+  "lastSyncLabel": "29 Nov 2026",
   "currentMonth": "Noviembre",
   "months": [
     {
@@ -288,30 +288,30 @@
     {
       "mes": "Noviembre",
       "leads": 251,
-      "reservas": 37,
-      "revenue": 15234.82,
+      "reservas": 39,
+      "revenue": 15371.82,
       "chofer": 7385.67,
       "comb": 0,
       "peajes": 111.94,
-      "comision": 693.03,
+      "comision": 698.19,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 375,
+      "gAds": 378,
       "meta": 0,
-      "costoSheet": 8107.01,
-      "gananciaSheet": 8258.77,
+      "costoSheet": 8109.38,
+      "gananciaSheet": 8305.4,
       "leadsPy": 76,
-      "ventasPy": 5,
-      "ventasExt": 30,
+      "ventasPy": 6,
+      "ventasExt": 31,
       "ventasSinCruce": 2,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 47,
-      "revenueRealizado": 16534,
-      "netoRealizado": 8218.33,
-      "ganancia": 7843.33,
+      "viajesRealizados": 50,
+      "revenueRealizado": 16657,
+      "netoRealizado": 8186.03,
+      "ganancia": 7808.03,
       "sinCosto": {
-        "viajes": 4,
-        "usd": 694
+        "viajes": 6,
+        "usd": 892
       }
     }
   ],
@@ -388,19 +388,19 @@
     },
     {
       "mes": "Noviembre",
-      "spend": 375.12,
-      "clicks": 105,
-      "impr": 810,
-      "conv": 22
+      "spend": 378.22,
+      "clicks": 107,
+      "impr": 817,
+      "conv": 23
     }
   ],
-  "hoy": "2026-11-28",
+  "hoy": "2026-11-29",
   "porRealizar": {
-    "viajes": 34,
-    "usd": 11949,
+    "viajes": 30,
+    "usd": 11707,
     "reservadosEsteMes": {
-      "viajes": 23,
-      "usd": 7747
+      "viajes": 19,
+      "usd": 7505
     }
   },
   "trips": [
@@ -866,6 +866,21 @@
       "choferCost": 0,
       "neto": 201.76,
       "fechaReserva": "27/11/26",
+      "fechaSalida": "",
+      "estado": "sinFecha"
+    },
+    {
+      "mes": "Noviembre",
+      "route": "",
+      "cliente": "nisla urrutia",
+      "pais": "Paraguay",
+      "conductor": "",
+      "pago": 93,
+      "sena": 93,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 90.21,
+      "fechaReserva": "28/11/26",
       "fechaSalida": "",
       "estado": "sinFecha"
     },
@@ -7257,7 +7272,22 @@
       "neto": 115.43,
       "fechaReserva": "28/11/26",
       "fechaSalida": "29/11/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
+    },
+    {
+      "mes": "Noviembre",
+      "route": "Asunción → Asunción (multi-stop)",
+      "cliente": "sean",
+      "pais": "USA",
+      "conductor": "",
+      "pago": 79,
+      "sena": 44,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 76.63,
+      "fechaReserva": "28/11/26",
+      "fechaSalida": "29/11/26",
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -7362,7 +7392,7 @@
       "neto": 55.64,
       "fechaReserva": "19/11/26",
       "fechaSalida": "29/11/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Noviembre",
@@ -7377,7 +7407,7 @@
       "neto": -129.03,
       "fechaReserva": "20/11/26",
       "fechaSalida": "29/11/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Noviembre",
@@ -7392,7 +7422,7 @@
       "neto": 41.09,
       "fechaReserva": "27/11/26",
       "fechaSalida": "29/11/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Noviembre",
@@ -7756,7 +7786,7 @@
       "2026-11-18": 1,
       "2026-11-19": 2,
       "2026-11-25": 2,
-      "2026-11-28": 2,
+      "2026-11-28": 4,
       "2026-11-24": 2,
       "2026-11-20": 2,
       "2026-11-26": 1,
@@ -8085,7 +8115,7 @@
       "2026-11-25": 16.46,
       "2026-11-26": 9.9,
       "2026-11-27": 11.94,
-      "2026-11-28": 26.9
+      "2026-11-28": 30
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8201,7 +8231,7 @@
   "resenas": {
     "count": 94,
     "rating": 5,
-    "actualizado": "2026-11-28T20:10:15.055Z",
+    "actualizado": "2026-11-28T23:10:29.564Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8704,10 +8734,11 @@
       "2026-11-23": 14,
       "2026-11-24": 27,
       "2026-11-25": 11,
-      "2026-11-28": 16
+      "2026-11-28": 20,
+      "2026-11-29": 1
     },
     "monthly": {
-      "Noviembre": 509,
+      "Noviembre": 514,
       "Octubre": 509,
       "Septiembre": 213,
       "Agosto": 27
