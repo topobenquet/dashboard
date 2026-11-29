@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:30:10.771Z",
+ "generated": "2026-11-29T20:30:33.579Z",
  "tc": 6330,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-11",
@@ -12,7 +12,7 @@
   "uenoMomento": "actual",
   "uenoFuente": "captura en ParaguayTransfers.Pagos",
   "stripeDisponible": 1480.77,
-  "stripePendiente": 3551.53,
+  "stripePendiente": 3677.46,
   "pagoparPendienteUsd": 528.44,
   "relay": null,
   "binance": null,
@@ -349,29 +349,37 @@
   {
    "fecha": "2026-11-28",
    "in": 305,
-   "out": 42.66,
-   "n": 6,
+   "out": 674.57,
+   "n": 9,
    "porFuente": {
     "Stripe": 305,
     "WhatsApp · Gustavo": -31.6,
-    "WhatsApp · Luis": -11.06
+    "WhatsApp · Luis": -11.06,
+    "WhatsApp · Pagos": -631.91
    },
-   "neto": 262.34,
-   "acum": 5505.75
+   "neto": -369.57,
+   "acum": 4873.84
   },
   {
    "fecha": "2026-11-29",
-   "in": 278,
+   "in": 408,
    "out": 0,
-   "n": 1,
+   "n": 2,
    "porFuente": {
-    "Stripe": 278
+    "Stripe": 408
    },
-   "neto": 278,
-   "acum": 5783.75
+   "neto": 408,
+   "acum": 5281.84
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-11-29",
+   "t": "in",
+   "usd": 130,
+   "fuente": "Stripe",
+   "det": "Susan McKeown"
+  },
   {
    "d": "2026-11-29",
    "t": "in",
@@ -1475,6 +1483,48 @@
    }
   },
   {
+   "d": "2026-11-28",
+   "t": "out",
+   "usd": 142.18,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Fatima: Pagos por dos días en minga",
+   "gs": 900000,
+   "rub": {
+    "chofer": 142.18,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-11-28",
+   "t": "out",
+   "usd": 252.76,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Enzo: Comprobante de pago @29897334472954",
+   "gs": 1600000,
+   "rub": {
+    "chofer": 252.76,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-11-28",
+   "t": "out",
+   "usd": 236.97,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: Pago a Alfredo Jara viaje CDE 29/11",
+   "gs": 1500000,
+   "rub": {
+    "chofer": 236.97,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-11-02",
    "t": "in",
    "usd": 101.11,
@@ -1628,10 +1678,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 54,
-   "bruto": 12571,
-   "comision": 500.27,
-   "pct": 3.98,
+   "cobros": 55,
+   "bruto": 12701,
+   "comision": 504.34,
+   "pct": 3.97,
    "nota": "medido cobro por cobro"
   },
   {
