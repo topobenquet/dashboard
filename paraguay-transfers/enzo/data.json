@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:30:23.387Z",
+ "generated": "2026-11-29T16:30:03.518Z",
  "hoy": "2026-11-29",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -51,25 +51,25 @@
    "diasMes": 30,
    "diasPasados": 29,
    "ventas": 25,
-   "facturacion": 11211,
-   "proyeccion": 11597.59,
-   "base": 224.22,
+   "facturacion": 11489,
+   "proyeccion": 11885.17,
+   "base": 229.78,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 6789,
+    "falta": 6511,
     "bono": 100
    },
-   "ticketsAltos": 12,
-   "bonoTicket": 120,
+   "ticketsAltos": 13,
+   "bonoTicket": 130,
    "margen": 0.39390000000000003,
    "margenOk": true,
    "sinCostos": 9,
    "bonoAplica": true,
-   "bonoTotal": 120,
-   "total": 344.22,
-   "pendienteCobro": 1894,
+   "bonoTotal": 130,
+   "total": 359.78,
+   "pendienteCobro": 2172,
    "semanas": [
     {
      "lunes": "2026-11-02",
@@ -85,7 +85,7 @@
     },
     {
      "lunes": "2026-11-23",
-     "monto": 2397
+     "monto": 2675
     }
    ],
    "detalle": [
@@ -95,10 +95,10 @@
      "cliente": "diego",
      "ruta": "CDE-ASU",
      "tipo": "Traslado",
-     "monto": 119,
+     "monto": 397,
      "margen": null,
-     "alto": false,
-     "saldo": 0
+     "alto": true,
+     "saldo": 278
     },
     {
      "reserva": "2026-11-28",
@@ -839,9 +839,9 @@
    "cerrada": false,
    "pagada": false,
    "ventas": 12,
-   "facturacion": 3715,
-   "comision": 74.3,
-   "pendienteCobro": 103,
+   "facturacion": 3993,
+   "comision": 79.86,
+   "pendienteCobro": 381,
    "detalle": [
     {
      "reserva": "2026-11-13",
@@ -949,9 +949,9 @@
      "cliente": "diego",
      "ruta": "CDE-ASU",
      "tipo": "Traslado",
-     "monto": 119,
-     "comision": 2.38,
-     "saldo": 0
+     "monto": 397,
+     "comision": 7.94,
+     "saldo": 278
     },
     {
      "reserva": "2026-11-28",
