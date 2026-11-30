@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T22:02:03.677Z",
-  "lastSyncLabel": "29 Nov 2026",
+  "generated": "2026-11-30T10:21:43.058Z",
+  "lastSyncLabel": "30 Nov 2026",
   "year": 2026,
   "currentMonth": "Noviembre",
   "account": {
@@ -304,20 +304,20 @@
     {
       "mes": "Noviembre",
       "ym": "2026-11",
-      "spend": 5533.26,
-      "clicks": 1825,
-      "impr": 13315,
+      "spend": 5540.71,
+      "clicks": 1831,
+      "impr": 13398,
       "actions": {
-        "Chat Lead": 462,
-        "Get a Callback": 548.9,
+        "Chat Lead": 464,
+        "Get a Callback": 552.9,
         "Calls from ads": 22,
         "Local actions - Other engagements": 13,
-        "Local actions - Directions": 18,
+        "Local actions - Directions": 19,
         "Number Pool Calls": 26,
         "Local actions - Website visits": 6,
         "Clicks to call": 3
       },
-      "contacto": 1062,
+      "contacto": 1068,
       "descartados": 0,
       "assessment": 0,
       "pipeline": 0,
@@ -6118,7 +6118,8 @@
       "impr": 229,
       "actions": {
         "Chat Lead": 9,
-        "Get a Callback": 12
+        "Get a Callback": 12,
+        "Local actions - Directions": 1
       },
       "contacto": 21,
       "descartados": 0,
@@ -6128,14 +6129,26 @@
       "leads": 0
     },
     "2026-11-29": {
-      "spend": 50.63,
-      "clicks": 21,
-      "impr": 169,
+      "spend": 58.08,
+      "clicks": 27,
+      "impr": 246,
       "actions": {
-        "Chat Lead": 3,
-        "Get a Callback": 6
+        "Chat Lead": 5,
+        "Get a Callback": 10
       },
-      "contacto": 9,
+      "contacto": 15,
+      "descartados": 0,
+      "assessment": 0,
+      "pipeline": 0,
+      "admit": 0,
+      "leads": 0
+    },
+    "2026-11-30": {
+      "spend": 0,
+      "clicks": 0,
+      "impr": 6,
+      "actions": {},
+      "contacto": 0,
       "descartados": 0,
       "assessment": 0,
       "pipeline": 0,
@@ -6162,10 +6175,10 @@
       "name": "Search Campaign Maryland (evenings/weekends)",
       "status": "ENABLED",
       "tipo": "SEARCH",
-      "spend": 1763.7,
-      "clicks": 754,
-      "impr": 5422,
-      "contacto": 419,
+      "spend": 1771.15,
+      "clicks": 760,
+      "impr": 5505,
+      "contacto": 425,
       "descartados": 0,
       "assessment": 0,
       "pipeline": 0,
@@ -6359,15 +6372,20 @@
       {
         "name": "Search Campaign Maryland (evenings/weekends)",
         "status": "ENABLED",
-        "spend": 1763.7,
-        "clicks": 754,
-        "impr": 5422
+        "spend": 1771.15,
+        "clicks": 760,
+        "impr": 5505
       }
     ]
   },
   "crm": {
     "source": "GHL",
     "daily": {
+      "2026-11-30": {
+        "contacts": 1,
+        "paid": 1,
+        "opps": 1
+      },
       "2026-11-29": {
         "contacts": 6,
         "paid": 6,
@@ -8087,14 +8105,14 @@
       },
       {
         "ym": "2026-11",
-        "contacts": 332,
-        "paid": 313,
-        "opps": 313
+        "contacts": 333,
+        "paid": 314,
+        "opps": 314
       }
     ],
     "stages": {
       "2026-11": {
-        "New Leads": 313
+        "New Leads": 314
       },
       "2026-10": {
         "New Leads": 278
@@ -8171,7 +8189,7 @@
       "POS Developed",
       "Not Qualified/Not Interested"
     ],
-    "lastContact": "2026-11-29",
+    "lastContact": "2026-11-30",
     "totals": {
       "contactos": 2900,
       "opps": 2900,
@@ -8347,7 +8365,7 @@
       },
       {
         "ym": "2026-11",
-        "items": 325,
+        "items": 326,
         "assessments": 19,
         "cohortAssessed": 5
       }
@@ -8419,7 +8437,7 @@
         "Has assessment scheduled": 2,
         "Waiting EDD": 2,
         "Additional information needed": 114,
-        "New Leads": 18
+        "New Leads": 19
       }
     },
     "passed": {
@@ -8507,7 +8525,7 @@
         "MAP referral pending": 81,
         "Has assessment scheduled": 5,
         "Waiting EDD": 2,
-        "New Leads": 19
+        "New Leads": 20
       }
     },
     "stageOrder": [
@@ -8521,8 +8539,8 @@
       "Not qualified/not interested"
     ],
     "totals": {
-      "items": 2174,
-      "paid": 1849,
+      "items": 2175,
+      "paid": 1850,
       "logs": 4425
     }
   }
