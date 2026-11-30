@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T11:10:02.345Z",
+ "generated": "2026-11-30T23:10:22.593Z",
  "mes": "2026-11",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -117,7 +117,8 @@
    "tanqueIni": 0.3,
    "tanqueFin": 0.5,
    "traslados": [
-    "Asunción → Asunción (multi-stop)"
+    "Asunción → Asunción (multi-stop)",
+    "Asunción → Aero"
    ],
    "kmEsperado": 40,
    "desvio": -0.375,
@@ -2708,7 +2709,16 @@
    "odo": 93309
   }
  ],
- "proximos": [],
+ "proximos": [
+  {
+   "fecha": "2026-12-02",
+   "chofer": "Gustavo",
+   "vehiculo": "H1",
+   "ruta": "Aeropuerto de Asunción → Los Mburicao",
+   "km": 40,
+   "adelanto": 52000
+  }
+ ],
  "alertas": [
   {
    "key": "sinkm:Alfredo:2026-11-29:CDE-ASU",
