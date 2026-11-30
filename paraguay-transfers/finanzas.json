@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T18:30:12.122Z",
+ "generated": "2026-11-30T20:30:19.990Z",
  "tc": 6330,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-11",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-11-06",
   "uenoMomento": "actual",
   "uenoFuente": "captura en ParaguayTransfers.Pagos",
-  "stripeDisponible": 1850.79,
-  "stripePendiente": 4318.68,
+  "stripeDisponible": 0,
+  "stripePendiente": 3936.47,
   "pagoparPendienteUsd": 528.44,
   "relay": null,
   "binance": null,
@@ -1937,6 +1937,12 @@
    "monto": 1900,
    "tipo": "standard",
    "fee": 0
+  },
+  {
+   "fecha": "2026-11-30",
+   "monto": 2200,
+   "tipo": "instant",
+   "fee": 33
   },
   {
    "fecha": "2026-11-23",
