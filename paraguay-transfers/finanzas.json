@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T14:30:24.666Z",
+ "generated": "2026-11-30T16:30:11.166Z",
  "tc": 6330,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-11",
@@ -12,7 +12,7 @@
   "uenoMomento": "actual",
   "uenoFuente": "captura en ParaguayTransfers.Pagos",
   "stripeDisponible": 1850.79,
-  "stripePendiente": 4128.55,
+  "stripePendiente": 4281.7,
   "pagoparPendienteUsd": 528.44,
   "relay": null,
   "binance": null,
@@ -374,18 +374,25 @@
   },
   {
    "fecha": "2026-11-30",
-   "in": 805,
+   "in": 967.21,
    "out": 142.18,
-   "n": 3,
+   "n": 4,
    "porFuente": {
-    "Stripe": 805,
+    "Stripe": 967.21,
     "WhatsApp · Pagos": -142.18
    },
-   "neto": 662.82,
-   "acum": 5771.17
+   "neto": 825.03,
+   "acum": 5933.38
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-11-30",
+   "t": "in",
+   "usd": 162.21,
+   "fuente": "Stripe",
+   "det": "SANDRA PUZIO"
+  },
   {
    "d": "2026-11-30",
    "t": "in",
@@ -1754,10 +1761,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 58,
-   "bruto": 13560,
-   "comision": 542.23,
-   "pct": 4,
+   "cobros": 59,
+   "bruto": 13722.21,
+   "comision": 551.29,
+   "pct": 4.02,
    "nota": "medido cobro por cobro"
   },
   {
