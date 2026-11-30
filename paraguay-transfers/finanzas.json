@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-30T00:30:29.452Z",
+ "generated": "2026-11-30T10:20:24.067Z",
  "tc": 6330,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-11",
  "mesLabel": "Noviembre 2026",
  "saldos": {
-  "fecha": "2026-11-29",
+  "fecha": "2026-11-30",
   "itauGs": 43605,
   "uenoGs": 7124475,
   "uenoFecha": "2026-11-06",
   "uenoMomento": "actual",
   "uenoFuente": "captura en ParaguayTransfers.Pagos",
   "stripeDisponible": 1850.79,
-  "stripePendiente": 3359.57,
+  "stripePendiente": 3406.11,
   "pagoparPendienteUsd": 528.44,
   "relay": null,
   "binance": null,
@@ -370,9 +370,27 @@
    },
    "neto": 462,
    "acum": 5335.84
+  },
+  {
+   "fecha": "2026-11-30",
+   "in": 49,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 49
+   },
+   "neto": 49,
+   "acum": 5384.84
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-11-30",
+   "t": "in",
+   "usd": 49,
+   "fuente": "Stripe",
+   "det": "Traslado al aeropuerto Paraguay Transfers (link fijo USD 49)"
+  },
   {
    "d": "2026-11-29",
    "t": "in",
@@ -1685,9 +1703,9 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 56,
-   "bruto": 12755,
-   "comision": 506.21,
+   "cobros": 57,
+   "bruto": 12804,
+   "comision": 508.67,
    "pct": 3.97,
    "nota": "medido cobro por cobro"
   },

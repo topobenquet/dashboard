@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T22:01:37.118Z",
-  "lastSyncLabel": "29 Nov 2026",
+  "generated": "2026-11-30T10:21:20.026Z",
+  "lastSyncLabel": "30 Nov 2026",
   "currentMonth": "Noviembre",
   "months": [
     {
@@ -287,26 +287,26 @@
     },
     {
       "mes": "Noviembre",
-      "leads": 256,
-      "reservas": 40,
-      "revenue": 15779.82,
+      "leads": 258,
+      "reservas": 41,
+      "revenue": 15882.82,
       "chofer": 7385.67,
       "comb": 0,
       "peajes": 111.94,
-      "comision": 708.57,
+      "comision": 710.04,
       "reembolsos": 0,
       "otros": 0,
       "gAds": 414,
       "meta": 0,
       "costoSheet": 8119.76,
-      "gananciaSheet": 8641.02,
+      "gananciaSheet": 8604.96,
       "leadsPy": 76,
       "ventasPy": 7,
-      "ventasExt": 31,
+      "ventasExt": 32,
       "ventasSinCruce": 2,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 50,
-      "revenueRealizado": 16657,
+      "viajesRealizados": 51,
+      "revenueRealizado": 16794,
       "netoRealizado": 8186.03,
       "ganancia": 7772.03,
       "sinCosto": {
@@ -388,19 +388,19 @@
     },
     {
       "mes": "Noviembre",
-      "spend": 414.18,
-      "clicks": 112,
-      "impr": 851,
+      "spend": 414.28,
+      "clicks": 114,
+      "impr": 945,
       "conv": 24
     }
   ],
-  "hoy": "2026-11-29",
+  "hoy": "2026-11-30",
   "porRealizar": {
     "viajes": 31,
-    "usd": 11707,
+    "usd": 11619,
     "reservadosEsteMes": {
       "viajes": 20,
-      "usd": 7505
+      "usd": 7417
     }
   },
   "trips": [
@@ -7306,6 +7306,21 @@
     },
     {
       "mes": "Diciembre",
+      "route": "Aeropuerto de Asunción → Los Mburicao",
+      "cliente": "jeremy l",
+      "pais": "UK",
+      "conductor": "",
+      "pago": 49,
+      "sena": 49,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 47.53,
+      "fechaReserva": "30/11/26",
+      "fechaSalida": "02/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
       "route": "Aeropuerto de Asunción → Albor Apartments Felipe Molas López",
       "cliente": "didier pare",
       "pais": "Canadá",
@@ -7437,7 +7452,7 @@
       "neto": 0,
       "fechaReserva": "27/11/26",
       "fechaSalida": "30/11/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -7697,7 +7712,8 @@
   ],
   "daily": {
     "leads": {
-      "2026-11-29": 5,
+      "2026-11-30": 1,
+      "2026-11-29": 6,
       "2026-11-28": 6,
       "2026-11-27": 13,
       "2026-11-26": 10,
@@ -7803,6 +7819,7 @@
       "2026-11-19": 2,
       "2026-11-25": 2,
       "2026-11-28": 4,
+      "2026-11-30": 1,
       "2026-11-24": 2,
       "2026-11-20": 2,
       "2026-11-26": 1,
@@ -8133,7 +8150,8 @@
       "2026-11-26": 9.9,
       "2026-11-27": 11.94,
       "2026-11-28": 30,
-      "2026-11-29": 35.96
+      "2026-11-29": 36.06,
+      "2026-11-30": 0
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8249,7 +8267,7 @@
   "resenas": {
     "count": 95,
     "rating": 5,
-    "actualizado": "2026-11-29T20:10:12.539Z",
+    "actualizado": "2026-11-29T23:10:29.849Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8758,10 +8776,11 @@
       "2026-11-24": 27,
       "2026-11-25": 11,
       "2026-11-28": 21,
-      "2026-11-29": 12
+      "2026-11-29": 17,
+      "2026-11-30": 1
     },
     "monthly": {
-      "Noviembre": 526,
+      "Noviembre": 532,
       "Octubre": 509,
       "Septiembre": 213,
       "Agosto": 27
