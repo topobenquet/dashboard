@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T10:21:46.726Z",
+ "generated": "2026-11-30T14:30:14.121Z",
  "hoy": "2026-11-30",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,26 +50,26 @@
    "enCurso": true,
    "diasMes": 30,
    "diasPasados": 30,
-   "ventas": 25,
-   "facturacion": 11489,
-   "proyeccion": 11489,
-   "base": 229.78,
+   "ventas": 24,
+   "facturacion": 11570,
+   "proyeccion": 11570,
+   "base": 231.4,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 6511,
+    "falta": 6430,
     "bono": 100
    },
    "ticketsAltos": 13,
    "bonoTicket": 130,
-   "margen": 0.39390000000000003,
+   "margen": 0.3968,
    "margenOk": true,
-   "sinCostos": 9,
+   "sinCostos": 5,
    "bonoAplica": true,
    "bonoTotal": 130,
-   "total": 359.78,
-   "pendienteCobro": 1894,
+   "total": 361.4,
+   "pendienteCobro": 1791,
    "semanas": [
     {
      "lunes": "2026-11-02",
@@ -85,7 +85,7 @@
     },
     {
      "lunes": "2026-11-23",
-     "monto": 2675
+     "monto": 2756
     }
    ],
    "detalle": [
@@ -96,7 +96,7 @@
      "ruta": "CDE-ASU",
      "tipo": "Traslado",
      "monto": 397,
-     "margen": null,
+     "margen": 0.36,
      "alto": true,
      "saldo": 0
     },
@@ -106,10 +106,21 @@
      "cliente": "sean",
      "ruta": "Asunción → Asunción (multi-stop)",
      "tipo": "Traslado",
-     "monto": 147,
-     "margen": null,
+     "monto": 174,
+     "margen": 0.78,
      "alto": false,
-     "saldo": 103
+     "saldo": 0
+    },
+    {
+     "reserva": "2026-11-28",
+     "salida": "2026-11-29",
+     "cliente": "sean",
+     "ruta": "Asunción → Aero",
+     "tipo": "Traslado",
+     "monto": 54,
+     "margen": 0.76,
+     "alto": false,
+     "saldo": 0
     },
     {
      "reserva": "2026-11-27",
@@ -129,7 +140,7 @@
      "ruta": "PtoIguazu-CDE",
      "tipo": "Traslado",
      "monto": 197,
-     "margen": null,
+     "margen": 0.32,
      "alto": false,
      "saldo": 0
     },
@@ -152,28 +163,6 @@
      "tipo": "Traslado",
      "monto": 297,
      "margen": 0.56,
-     "alto": false,
-     "saldo": 0
-    },
-    {
-     "reserva": "2026-11-20",
-     "salida": "2026-11-27",
-     "cliente": "karen",
-     "ruta": "AERO-ASU-Hotel.Centro-AERO",
-     "tipo": "Traslado",
-     "monto": 0,
-     "margen": null,
-     "alto": false,
-     "saldo": 0
-    },
-    {
-     "reserva": "2026-11-20",
-     "salida": "2026-11-29",
-     "cliente": "karen",
-     "ruta": "AERO-ASU-Hotel.Centro-AERO",
-     "tipo": "Traslado",
-     "monto": 0,
-     "margen": null,
      "alto": false,
      "saldo": 0
     },
@@ -217,7 +206,7 @@
      "ruta": "",
      "tipo": "Traslado",
      "monto": 397,
-     "margen": null,
+     "margen": 0.31,
      "alto": true,
      "saldo": 0
     },
@@ -850,10 +839,10 @@
    "corte": false,
    "cerrada": true,
    "pagada": false,
-   "ventas": 12,
-   "facturacion": 3993,
-   "comision": 79.86,
-   "pendienteCobro": 103,
+   "ventas": 11,
+   "facturacion": 4074,
+   "comision": 81.48,
+   "pendienteCobro": 0,
    "detalle": [
     {
      "reserva": "2026-11-13",
@@ -906,26 +895,6 @@
      "saldo": 0
     },
     {
-     "reserva": "2026-11-20",
-     "salida": "2026-11-27",
-     "cliente": "karen",
-     "ruta": "AERO-ASU-Hotel.Centro-AERO",
-     "tipo": "Traslado",
-     "monto": 0,
-     "comision": 0,
-     "saldo": 0
-    },
-    {
-     "reserva": "2026-11-20",
-     "salida": "2026-11-29",
-     "cliente": "karen",
-     "ruta": "AERO-ASU-Hotel.Centro-AERO",
-     "tipo": "Traslado",
-     "monto": 0,
-     "comision": 0,
-     "saldo": 0
-    },
-    {
      "reserva": "2026-11-25",
      "salida": "2026-11-25",
      "cliente": "ana",
@@ -971,9 +940,19 @@
      "cliente": "sean",
      "ruta": "Asunción → Asunción (multi-stop)",
      "tipo": "Traslado",
-     "monto": 147,
-     "comision": 2.94,
-     "saldo": 103
+     "monto": 174,
+     "comision": 3.48,
+     "saldo": 0
+    },
+    {
+     "reserva": "2026-11-28",
+     "salida": "2026-11-29",
+     "cliente": "sean",
+     "ruta": "Asunción → Aero",
+     "tipo": "Traslado",
+     "monto": 54,
+     "comision": 1.08,
+     "saldo": 0
     }
    ]
   },
@@ -1124,6 +1103,6 @@
  "sinReserva": 0,
  "restoEquipo": {
   "Bot": 797,
-  "Sin asignar": 4817
+  "Sin asignar": 5695
  }
 }
