@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T10:21:17.092Z",
+  "generated": "2026-12-01T22:01:18.345Z",
   "lastSyncLabel": "1 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 2,
+      "leads": 7,
       "reservas": 3,
-      "revenue": 0,
-      "chofer": 548.71,
+      "revenue": 148,
+      "chofer": 1235.81,
       "comb": 0,
       "peajes": 0,
       "comision": 265.11,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 0,
+      "gAds": 23,
       "meta": 0,
       "costoSheet": 431.46,
       "gananciaSheet": 6950.54,
-      "leadsPy": 0,
+      "leadsPy": 2,
       "ventasPy": 2,
       "ventasExt": 0,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 0,
-      "revenueRealizado": 0,
-      "netoRealizado": 0,
-      "ganancia": 0,
+      "viajesRealizados": 3,
+      "revenueRealizado": 893,
+      "netoRealizado": 370.42,
+      "ganancia": 347.42,
       "sinCosto": {
-        "viajes": 2,
-        "usd": 756
+        "viajes": 0,
+        "usd": 0
       }
     }
   ],
@@ -424,16 +424,16 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 0,
-      "clicks": 0,
-      "impr": 31,
+      "spend": 23.42,
+      "clicks": 3,
+      "impr": 261,
       "conv": 0
     }
   ],
   "hoy": "2026-12-01",
   "porRealizar": {
     "viajes": 33,
-    "usd": 12673,
+    "usd": 12283,
     "reservadosEsteMes": {
       "viajes": 0,
       "usd": 0
@@ -7432,36 +7432,6 @@
     },
     {
       "mes": "Noviembre",
-      "route": "CDE-ASU",
-      "cliente": "sandra puzio",
-      "pais": "Argentina",
-      "conductor": "",
-      "pago": 527,
-      "sena": 163.04,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 511.19,
-      "fechaReserva": "30/11/26",
-      "fechaSalida": "03/12/26",
-      "estado": "porRealizar"
-    },
-    {
-      "mes": "Diciembre",
-      "route": "AERO-Encarnacion-ASU",
-      "cliente": "melissa caggiano",
-      "pais": "Argentina",
-      "conductor": "",
-      "pago": 0,
-      "sena": 0,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 0,
-      "fechaReserva": "20/11/26",
-      "fechaSalida": "21/12/26",
-      "estado": "porRealizar"
-    },
-    {
-      "mes": "Noviembre",
       "route": "Areguá → Foz do Iguaçu",
       "cliente": "diane huff schauer",
       "pais": "USA",
@@ -7499,11 +7469,11 @@
       "pago": 756,
       "sena": 756,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 733.32,
+      "choferCost": 362.9,
+      "neto": 370.42,
       "fechaReserva": "30/11/26",
       "fechaSalida": "01/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -7514,11 +7484,26 @@
       "pago": 0,
       "sena": 0,
       "restante": 0,
-      "choferCost": 0,
+      "choferCost": 72.58,
       "neto": 0,
       "fechaReserva": "27/11/26",
       "fechaSalida": "01/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "AERO- caacupe",
+      "cliente": "Betania Pedrozo",
+      "pais": "Paraguay",
+      "conductor": "Ingrid Domínguez",
+      "pago": 137,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 64.52,
+      "neto": 0,
+      "fechaReserva": "27/11/26",
+      "fechaSalida": "01/12/26",
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -7529,8 +7514,8 @@
       "pago": 49,
       "sena": 49,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 47.53,
+      "choferCost": 14.52,
+      "neto": 33.01,
       "fechaReserva": "30/11/26",
       "fechaSalida": "02/12/26",
       "estado": "porRealizar"
@@ -7540,13 +7525,28 @@
       "route": "AERO-Hotel.Factoria",
       "cliente": "wayne",
       "pais": "Singapur",
-      "conductor": "",
+      "conductor": "Luis Vásquez",
       "pago": 49,
       "sena": 49,
       "restante": 0,
       "choferCost": 0,
       "neto": 47.53,
       "fechaReserva": "28/11/26",
+      "fechaSalida": "02/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Caacupé → Aeropuerto Silvio Pettirossi",
+      "cliente": "Betania Pedrozo",
+      "pais": "Paraguay",
+      "conductor": "HUGO FERNANDEZ",
+      "pago": 137,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 64.52,
+      "neto": 0,
+      "fechaReserva": "27/11/26",
       "fechaSalida": "02/12/26",
       "estado": "porRealizar"
     },
@@ -7717,6 +7717,21 @@
     },
     {
       "mes": "Diciembre",
+      "route": "AERO-Encarnacion-ASU",
+      "cliente": "melissa caggiano",
+      "pais": "Argentina",
+      "conductor": "",
+      "pago": 0,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 0,
+      "fechaReserva": "20/11/26",
+      "fechaSalida": "21/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
       "route": "ASU-PtoIguazu",
       "cliente": "cheri",
       "pais": "Canadá",
@@ -7793,7 +7808,7 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-01": 2
+      "2026-12-01": 7
     },
     "leadsPrev": {
       "2026-11-30": 10,
@@ -7827,7 +7842,9 @@
       "2026-11-02": 9,
       "2026-11-01": 10
     },
-    "leadsPy": {},
+    "leadsPy": {
+      "2026-12-01": 2
+    },
     "ventas": {
       "2026-12-31": 2,
       "2026-12-28": 1,
@@ -8156,7 +8173,7 @@
       "2026-11-28": 30,
       "2026-11-29": 36.06,
       "2026-11-30": 5.24,
-      "2026-12-01": 0
+      "2026-12-01": 23.42
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8270,9 +8287,9 @@
     }
   },
   "resenas": {
-    "count": 95,
+    "count": 96,
     "rating": 5,
-    "actualizado": "2026-11-30T23:10:22.436Z",
+    "actualizado": "2026-12-01T20:10:02.241Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8643,6 +8660,11 @@
         "fecha": "2026-11-30",
         "count": 95,
         "rating": 5
+      },
+      {
+        "fecha": "2026-12-01",
+        "count": 96,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -8779,7 +8801,7 @@
       "2026-11-16": 23,
       "2026-11-17": 14,
       "2026-11-18": 18,
-      "2026-11-19": 18,
+      "2026-11-19": 19,
       "2026-11-21": 15,
       "2026-11-22": 14,
       "2026-11-23": 14,
@@ -8787,13 +8809,15 @@
       "2026-11-25": 11,
       "2026-11-28": 21,
       "2026-11-29": 17,
-      "2026-11-30": 25
+      "2026-11-30": 30,
+      "2026-12-01": 26
     },
     "monthly": {
-      "Noviembre": 556,
+      "Noviembre": 562,
       "Octubre": 509,
       "Septiembre": 213,
-      "Agosto": 27
+      "Agosto": 27,
+      "Diciembre": 26
     }
   }
 }
