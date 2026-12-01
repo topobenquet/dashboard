@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T22:02:13.030Z",
- "hoy": "2026-11-30",
+ "generated": "2026-12-01T10:21:46.091Z",
+ "hoy": "2026-12-01",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
   "desde": "2026-10",
@@ -46,8 +46,36 @@
  },
  "meses": [
   {
-   "mes": "2026-11",
+   "mes": "2026-12",
    "enCurso": true,
+   "diasMes": 31,
+   "diasPasados": 1,
+   "ventas": 0,
+   "facturacion": 0,
+   "proyeccion": 0,
+   "base": 0,
+   "escalon": null,
+   "bonoEscalon": 0,
+   "siguiente": {
+    "nombre": "Meta 1",
+    "falta": 18000,
+    "bono": 100
+   },
+   "ticketsAltos": 0,
+   "bonoTicket": 0,
+   "margen": null,
+   "margenOk": null,
+   "sinCostos": 0,
+   "bonoAplica": true,
+   "bonoTotal": 0,
+   "total": 0,
+   "pendienteCobro": 0,
+   "semanas": [],
+   "detalle": []
+  },
+  {
+   "mes": "2026-11",
+   "enCurso": false,
    "diasMes": 30,
    "diasPasados": 30,
    "ventas": 24,
@@ -1101,8 +1129,5 @@
   }
  ],
  "sinReserva": 0,
- "restoEquipo": {
-  "Bot": 797,
-  "Sin asignar": 6296
- }
+ "restoEquipo": {}
 }
