@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T11:10:30.653Z",
+ "generated": "2026-12-01T21:10:09.353Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 104422
+   "ultimoKm": 104459
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -76,9 +76,9 @@
  "resumen": {
   "H1": {
    "kmViajes": 0,
-   "kmFuera": 0,
+   "kmFuera": 37,
    "viajes": 0,
-   "costoComb": 0,
+   "costoComb": 43475,
    "pagado": 0
   },
   "Voxy": {
@@ -97,11 +97,37 @@
   },
   {
    "chofer": "Gustavo",
-   "lecturas": 0,
-   "conFoto": 0
+   "lecturas": 1,
+   "conFoto": 1
   }
  ],
  "viajes": [
+  {
+   "vehiculo": "H1",
+   "choferes": [
+    "Gustavo"
+   ],
+   "fechaIni": "2026-12-01",
+   "fechaFin": "2026-12-01",
+   "horaIni": "16:22",
+   "horaFin": null,
+   "kmIni": 104459,
+   "kmFin": null,
+   "km": null,
+   "tanqueIni": 0.75,
+   "tanqueFin": null,
+   "traslados": [],
+   "kmEsperado": null,
+   "desvio": null,
+   "combustiblePagado": null,
+   "combustibleCargado": null,
+   "combustibleCorresponde": null,
+   "cargas": [],
+   "faltanFotos": [],
+   "sinFinal": false,
+   "abierto": true,
+   "inferido": true
+  },
   {
    "vehiculo": "H1",
    "choferes": [
@@ -1520,6 +1546,17 @@
  "huecos": [
   {
    "vehiculo": "H1",
+   "desde": 104422,
+   "hasta": 104459,
+   "km": 37,
+   "fechaDesde": "2026-11-29",
+   "fechaHasta": "2026-12-01",
+   "choferes": [
+    "Gustavo"
+   ]
+  },
+  {
+   "vehiculo": "H1",
    "desde": 104387,
    "hasta": 104397,
    "km": 10,
@@ -2720,6 +2757,13 @@
   }
  ],
  "alertas": [
+  {
+   "key": "hueco:H1:104422:104459",
+   "nivel": "juan",
+   "texto": "H1: 37 km sin traslado entre el 29/11 (km 104.422, Gustavo) y el 01/12 (km 104.459, Gustavo).",
+   "ts": 1796152936,
+   "fecha": "2026-12-01"
+  },
   {
    "key": "nocoincide:AC2722B77B1450BD0A7EFCA904E6216E",
    "nivel": "juan",
