@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T23:10:22.593Z",
- "mes": "2026-11",
+ "generated": "2026-12-01T11:10:30.653Z",
+ "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
   "desvio": 0.15,
@@ -75,11 +75,11 @@
  },
  "resumen": {
   "H1": {
-   "kmViajes": 1889,
-   "kmFuera": 1176,
-   "viajes": 13,
-   "costoComb": 3601375,
-   "pagado": 5222
+   "kmViajes": 0,
+   "kmFuera": 0,
+   "viajes": 0,
+   "costoComb": 0,
+   "pagado": 0
   },
   "Voxy": {
    "kmViajes": 0,
@@ -92,13 +92,13 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 34,
-   "conFoto": 33
+   "lecturas": 0,
+   "conFoto": 0
   },
   {
    "chofer": "Gustavo",
-   "lecturas": 11,
-   "conFoto": 11
+   "lecturas": 0,
+   "conFoto": 0
   }
  ],
  "viajes": [
@@ -2720,13 +2720,6 @@
   }
  ],
  "alertas": [
-  {
-   "key": "sinkm:Alfredo:2026-11-29:CDE-ASU",
-   "nivel": "grupo",
-   "texto": "🚐 Alfredo, no encontré las fotos del km de INICIO y FINAL del traslado CDE-ASU del 29/11. Mandalas con el número escrito, por favor.",
-   "ts": 1796007599,
-   "fecha": "2026-11-29"
-  },
   {
    "key": "nocoincide:AC2722B77B1450BD0A7EFCA904E6216E",
    "nivel": "juan",
