@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T22:01:18.345Z",
-  "lastSyncLabel": "1 Dic 2026",
+  "generated": "2026-12-02T10:21:12.723Z",
+  "lastSyncLabel": "2 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
     {
@@ -231,13 +231,13 @@
       "mes": "Septiembre",
       "leads": 314,
       "reservas": 61,
-      "revenue": 14867.86,
-      "chofer": 8812,
-      "comb": 761.59,
-      "peajes": 264.66,
+      "revenue": 14933.34,
+      "chofer": 8850.96,
+      "comb": 765.24,
+      "peajes": 265.92,
       "comision": 0,
       "reembolsos": 0,
-      "otros": 954.36,
+      "otros": 958.93,
       "gAds": 425,
       "meta": 286.07,
       "costoSheet": 9160,
@@ -260,13 +260,13 @@
       "mes": "Octubre",
       "leads": 362,
       "reservas": 77,
-      "revenue": 26926.6,
-      "chofer": 14882.54,
-      "comb": 638.54,
+      "revenue": 27053.96,
+      "chofer": 14953.98,
+      "comb": 641.61,
       "peajes": 0,
       "comision": 0,
       "reembolsos": 0,
-      "otros": 2769.1,
+      "otros": 2782.4,
       "gAds": 479,
       "meta": 91.45,
       "costoSheet": 14912,
@@ -289,13 +289,13 @@
       "mes": "Noviembre",
       "leads": 267,
       "reservas": 44,
-      "revenue": 16825.54,
-      "chofer": 10410.21,
-      "comb": 254.78,
-      "peajes": 34.39,
+      "revenue": 16840.44,
+      "chofer": 10460.18,
+      "comb": 256,
+      "peajes": 34.56,
       "comision": 551.29,
       "reembolsos": 0,
-      "otros": 613.06,
+      "otros": 616,
       "gAds": 420,
       "meta": 0,
       "costoSheet": 8751.48,
@@ -316,7 +316,7 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 7,
+      "leads": 10,
       "reservas": 3,
       "revenue": 148,
       "chofer": 1235.81,
@@ -325,22 +325,22 @@
       "comision": 265.11,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 23,
+      "gAds": 24,
       "meta": 0,
       "costoSheet": 431.46,
-      "gananciaSheet": 6950.54,
-      "leadsPy": 2,
+      "gananciaSheet": 6927.01,
+      "leadsPy": 3,
       "ventasPy": 2,
       "ventasExt": 0,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 3,
-      "revenueRealizado": 893,
-      "netoRealizado": 370.42,
-      "ganancia": 347.42,
+      "viajesRealizados": 5,
+      "revenueRealizado": 1079,
+      "netoRealizado": 403.43,
+      "ganancia": 379.43,
       "sinCosto": {
-        "viajes": 0,
-        "usd": 0
+        "viajes": 2,
+        "usd": 49
       }
     }
   ],
@@ -424,16 +424,16 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 23.42,
-      "clicks": 3,
-      "impr": 261,
+      "spend": 23.53,
+      "clicks": 4,
+      "impr": 390,
       "conv": 0
     }
   ],
-  "hoy": "2026-12-01",
+  "hoy": "2026-12-02",
   "porRealizar": {
-    "viajes": 33,
-    "usd": 12283,
+    "viajes": 29,
+    "usd": 12048,
     "reservadosEsteMes": {
       "viajes": 0,
       "usd": 0
@@ -7518,7 +7518,7 @@
       "neto": 33.01,
       "fechaReserva": "30/11/26",
       "fechaSalida": "02/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -7533,7 +7533,7 @@
       "neto": 47.53,
       "fechaReserva": "28/11/26",
       "fechaSalida": "02/12/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -7548,7 +7548,7 @@
       "neto": 0,
       "fechaReserva": "27/11/26",
       "fechaSalida": "02/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -7563,7 +7563,7 @@
       "neto": 0,
       "fechaReserva": "27/11/26",
       "fechaSalida": "02/12/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -7808,7 +7808,8 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-01": 7
+      "2026-12-02": 1,
+      "2026-12-01": 9
     },
     "leadsPrev": {
       "2026-11-30": 10,
@@ -7843,7 +7844,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
-      "2026-12-01": 2
+      "2026-12-01": 3
     },
     "ventas": {
       "2026-12-31": 2,
@@ -8173,7 +8174,8 @@
       "2026-11-28": 30,
       "2026-11-29": 36.06,
       "2026-11-30": 5.24,
-      "2026-12-01": 23.42
+      "2026-12-01": 23.53,
+      "2026-12-02": 0
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8289,7 +8291,7 @@
   "resenas": {
     "count": 96,
     "rating": 5,
-    "actualizado": "2026-12-01T20:10:02.241Z",
+    "actualizado": "2026-12-01T23:10:02.490Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8703,6 +8705,7 @@
   "argentina": {
     "desde": "2026-08-01",
     "daily": {
+      "2026-12-01": 31,
       "2026-11-27": 22,
       "2026-11-26": 17,
       "2026-11-20": 25,
@@ -8810,14 +8813,14 @@
       "2026-11-28": 21,
       "2026-11-29": 17,
       "2026-11-30": 30,
-      "2026-12-01": 26
+      "2026-12-02": 2
     },
     "monthly": {
+      "Diciembre": 33,
       "Noviembre": 562,
       "Octubre": 509,
       "Septiembre": 213,
-      "Agosto": 27,
-      "Diciembre": 26
+      "Agosto": 27
     }
   }
 }
