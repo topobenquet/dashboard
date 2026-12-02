@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T12:30:07.581Z",
+ "generated": "2026-12-02T14:09:35.206Z",
  "tc": 6260,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-12",
@@ -12,8 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 4074.85,
-  "stripePendiente": 689.08,
-  "pagoparPendienteUsd": 0,
+  "stripePendiente": 736.36,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -30,9 +29,27 @@
    },
    "neto": -840.77,
    "acum": -840.77
+  },
+  {
+   "fecha": "2026-12-02",
+   "in": 49,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 49
+   },
+   "neto": 49,
+   "acum": -791.77
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-02",
+   "t": "in",
+   "usd": 49,
+   "fuente": "Stripe",
+   "det": "KETEVAN APKHADZE"
+  },
   {
    "d": "2026-12-01",
    "t": "in",
@@ -189,7 +206,6 @@
    "cobro": {
     "stripe": 395.3,
     "aloha": 99.95,
-    "pagopar": 104,
     "total": 599.25
    },
    "estructura": {
@@ -209,7 +225,6 @@
    "estado": {
     "interesPrestamo": "estimado",
     "depreciacion": "estimado",
-    "pagopar": "estimado",
     "impuestos": "falta"
    },
    "frozen": true,
@@ -236,7 +251,6 @@
    "cobro": {
     "stripe": 0,
     "aloha": null,
-    "pagopar": null,
     "total": 0
    },
    "estructura": {
@@ -254,7 +268,6 @@
    "impuestos": null,
    "resultado": 4774.27,
    "estado": {
-    "pagopar": "falta",
     "interesPrestamo": "falta",
     "depreciacion": "falta",
     "impuestos": "falta"
@@ -264,41 +277,13 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 1,
-   "bruto": 148,
-   "comision": 6.81,
-   "pct": 4.6,
+   "cobros": 2,
+   "bruto": 197,
+   "comision": 8.53,
+   "pct": 4.33,
    "nota": "medido cobro por cobro"
-  },
-  {
-   "riel": "Pagopar",
-   "cobros": 0,
-   "bruto": 0,
-   "comision": null,
-   "pct": null,
-   "nota": "se mide con la liquidación"
-  },
-  {
-   "riel": "Binance",
-   "cobros": 0,
-   "bruto": 0,
-   "comision": null,
-   "pct": null,
-   "nota": "sin medir"
   }
  ],
- "pagopar": {
-  "cobradoGs": 0,
-  "cobradoUsd": 0,
-  "diario": [],
-  "pruebasExcluidas": 0,
-  "liquida": "martes y viernes",
-  "acreditadoGs": 0,
-  "acreditaciones": [],
-  "comision": null,
-  "pendienteGs": 0,
-  "pendienteUsd": 0
- },
  "giros": [
   {
    "fecha": "2026-05-05",

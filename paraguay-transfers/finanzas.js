@@ -24,14 +24,13 @@
     const p = F.pnl[F.pnl.length - 1];
     return `<div class="section"><div class="section-title">Caja hoy · ${esc(s.fecha)}</div>
       <div class="kpi-row kpi-row-4" style="margin-bottom:10px">
-        ${kpi(`Entradas ${esc(p.mesLabel)}`, f$(F.caja.reduce((a, d) => a + d.in, 0)), `${F.movimientos.filter((m) => m.t === "in").length} cobros · Stripe, Pagopar, Binance, transferencias`, "pos")}
+        ${kpi(`Entradas ${esc(p.mesLabel)}`, f$(F.caja.reduce((a, d) => a + d.in, 0)), `${F.movimientos.filter((m) => m.t === "in").length} cobros · Stripe, Binance, transferencias`, "pos")}
         ${kpi(`Salidas ${esc(p.mesLabel)}`, f$(F.caja.reduce((a, d) => a + d.out, 0)), `${F.movimientos.filter((m) => m.t === "out").length} pagos con comprobante · ${fGs(F.movimientos.filter((m) => m.t === "out").reduce((a, m) => a + (m.gs || 0), 0))}`, "neg")}
         ${kpi(`Neto de caja ${esc(p.mesLabel)}`, f$(F.caja.length ? F.caja[F.caja.length - 1].acum : 0), "entradas menos salidas, acumulado del mes")}
         ${kpi("A definir", (F.aDefinir || []).length ? fGs((F.aDefinir || []).reduce((a, x) => a + x.gs, 0)) : "–", `${(F.aDefinir || []).length} ítems mencionados sin comprobante, no suman`)}
       </div>
-      <div class="kpi-row kpi-row-5">
+      <div class="kpi-row kpi-row-4">
         ${kpi("En bancos de Paraguay", f$(cajaPY), `ueno ${fGs(s.uenoGs)}${s.uenoFecha ? " al " + s.uenoFecha.slice(8) + "/" + s.uenoFecha.slice(5, 7) + (s.uenoMomento === "inicio" ? " (inicio del día)" : s.uenoMomento === "cierre" ? " (cierre)" : "") : ""} · Itaú ${fGs(s.itauGs)}`, cajaPY < 500 ? "neg" : "")}
-        ${kpi("Pagopar sin acreditar", f$(s.pagoparPendienteUsd), `${fGs(F.pagopar.pendienteGs)} · liquida ${esc(F.pagopar.liquida)}`)}
         ${kpi("Dormido en Stripe", f$(stripe), `${f$(s.stripeDisponible)} disponible · ${f$(s.stripePendiente)} pendiente`)}
         ${kpi(`Resultado ${esc(p.mesLabel)}`, f$(p.resultado), `${fp(p.resultado / p.ingresos.total)} sobre ingresos`, p.resultado >= 0 ? "pos" : "neg")}
         ${kpi(`Margen bruto ${esc(p.mesLabel)}`, fp(p.margenBruto / p.ingresos.total), `${f$(p.margenBruto)} sobre ${f$(p.ingresos.total)}`)}
@@ -95,26 +94,6 @@
       <tbody>${rows}<tr class="hi"><td>${esc(F.mesLabel)}</td><td class="pos">${f$(ti)}</td><td class="neg">${f$(to)}</td><td>${f$(ti - to)}</td><td>${f$(ti - to)}</td><td>${F.movimientos.length}</td><td></td></tr></tbody></table></div>`;
   }
 
-  /* ── Pagopar ── */
-  function pagoparPanel() {
-    const P = F.pagopar;
-    const rows = P.diario.map((d) => `<tr><td>${dLbl(d.fecha)}</td><td>${d.cobros}</td><td>${fGs(d.gs)}</td><td>${f$(d.usd)}</td></tr>`).join("");
-    const acr = P.acreditaciones.map((a) => `<tr><td>${dLbl(a.fecha)}</td><td>${fGs(a.gs)}</td><td>${f$(a.usd)}</td><td class="tl" style="white-space:normal">${esc(a.nota || "")}</td></tr>`).join("") || `<tr><td colspan="4" class="tl neu">Todavía no hubo acreditaciones.</td></tr>`;
-    const com = P.comision == null ? '<span class="neu">se mide en la primera liquidación completa</span>' : fp(P.comision);
-    return `<div class="section"><div class="section-title">Pagopar · cobrado vs acreditado</div>
-      <div class="kpi-row kpi-row-4">
-        ${kpi("Cobrado en el mes", fGs(P.cobradoGs), f$(P.cobradoUsd) + " · " + P.diario.reduce((s, d) => s + d.cobros, 0) + " cobros")}
-        ${kpi("Acreditado en ueno", fGs(P.acreditadoGs), P.acreditaciones.length + " liquidación" + (P.acreditaciones.length === 1 ? "" : "es"))}
-        ${kpi("Pendiente de liquidar", fGs(P.pendienteGs), f$(P.pendienteUsd) + " · liquida " + esc(P.liquida), "neg")}
-        ${kpi("Comisión real", com, P.pruebasExcluidas ? P.pruebasExcluidas + " cobros de prueba excluidos" : "")}
-      </div>
-      <div class="grid-2">
-        <div class="card"><div class="card-title">Cobros por día</div><div class="ft-wrap"><table class="ft nowrap1" style="min-width:0"><thead><tr><th>Día</th><th>Cobros</th><th>Guaraníes</th><th>USD</th></tr></thead><tbody>${rows}</tbody></table></div></div>
-        <div class="card"><div class="card-title">Acreditaciones en ueno</div><div class="ft-wrap"><table class="ft nowrap1" style="min-width:0"><thead><tr><th>Día</th><th>Guaraníes</th><th>USD</th><th class="tl">Nota</th></tr></thead><tbody>${acr}</tbody></table></div>
-          <div class="info-box info-gray" style="margin-top:10px;margin-bottom:0">La diferencia entre cobrado y acreditado, una vez liquidado todo, es la comisión de Pagopar. Se calcula sola cuando cierre la primera tanda.</div></div>
-      </div></div>`;
-  }
-
   /* ── P&L ── */
   function pnlTabla() {
     const P = F.pnl, cur = P[P.length - 1];
@@ -145,7 +124,6 @@
       ${grp("Costo de cobrar")}
       ${row("Stripe", (p) => p.cobro.stripe, { indent: 1 })}
       ${row("Aloha, comisión más spread", (p) => p.cobro.aloha, { indent: 1 })}
-      ${row("Pagopar", (p) => p.cobro.pagopar, { indent: 1, estado: e.pagopar })}
       ${grp("Estructura y financiero")}
       ${row("Seguro de la H1 (1/12)", (p) => p.estructura.seguro, { indent: 1 })}
       ${row("Multa de banco por saldo mínimo", (p) => p.estructura.multaBanco, { indent: 1 })}
@@ -198,7 +176,7 @@
         <colgroup><col style="width:7%"><col style="width:7%"><col style="width:10%"><col style="width:10%"><col style="width:22%"><col style="width:44%"></colgroup>
         <thead><tr><th>Día</th><th></th><th>Entra</th><th>Sale</th><th class="tl">Fuente</th><th class="tl">Concepto</th></tr></thead>
         <tbody>${rows}<tr class="hi"><td colspan="2">${esc(F.mesLabel)}</td><td class="pos">${f$(ti)}</td><td class="neg">${f$(to)}</td><td colspan="2" class="tl">${M.length} movimientos · neto <strong>${f$(ti - to)}</strong></td></tr></tbody></table></div>
-      <div class="info-box info-gray" style="margin-top:8px">Cada cobro viene del procesador de pago (Stripe, Pagopar, Binance) el día que el cliente pagó, o del comprobante de una transferencia directa a la cuenta publicado en los grupos. Cada salida es un movimiento del extracto bancario o un comprobante de transferencia publicado en los grupos, con su monto original en guaraníes. Lo que alguien escribió sin comprobante no entra acá: va a la lista A definir. Los traspasos entre cuentas propias no están.</div></div>`;
+      <div class="info-box info-gray" style="margin-top:8px">Cada cobro viene del procesador de pago (Stripe, Binance) el día que el cliente pagó, o del comprobante de una transferencia directa a la cuenta publicado en los grupos. Cada salida es un movimiento del extracto bancario o un comprobante de transferencia publicado en los grupos, con su monto original en guaraníes. Lo que alguien escribió sin comprobante no entra acá: va a la lista A definir. Los traspasos entre cuentas propias no están.</div></div>`;
   }
   function activarLog() {
     const box = $("log-filtros"), tabla = $("log-tabla"); if (!box || !tabla) return;
@@ -246,7 +224,7 @@
     fin.innerHTML = kpisHoy() + alertas()
       + `<div class="section"><div class="section-title">Libro de caja · ${esc(F.mesLabel)} · entradas y salidas día a día</div>${chartCaja()}${tablaCaja()}
          <div class="info-box info-gray" style="margin-top:8px">Todas las fuentes en una sola moneda (USD a ${F.tc.toLocaleString("es-PY")} ₲/USD, ${esc(F.fuenteTc)}). Las transferencias entre cuentas propias no cuentan. La publicidad se paga con una tarjeta fuera de este circuito y no aparece acá, sí en el P&amp;L.</div></div>`
-      + saldosHistorial() + logMovimientos() + aDefinir() + pagoparPanel() + pnlTabla() + rielesTabla();
+      + saldosHistorial() + logMovimientos() + aDefinir() + pnlTabla() + rielesTabla();
     activarLog();   // después del innerHTML, si no los listeners se pierden
   }
 
