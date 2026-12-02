@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T22:00:06.510Z",
- "tc": 6280,
+ "generated": "2026-12-02T00:30:08.475Z",
+ "tc": 6250,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-12",
  "mesLabel": "Diciembre 2026",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 2194.55,
-  "stripePendiente": 2535.86,
+  "stripeDisponible": 4078.31,
+  "stripePendiente": 652.1,
   "pagoparPendienteUsd": 0,
   "relay": null,
   "binance": null,
@@ -22,14 +22,14 @@
   {
    "fecha": "2026-12-01",
    "in": 148,
-   "out": 985.62,
+   "out": 990.35,
    "n": 10,
    "porFuente": {
     "Stripe": 148,
-    "WhatsApp · Pagos": -985.62
+    "WhatsApp · Pagos": -990.35
    },
-   "neto": -837.62,
-   "acum": -837.62
+   "neto": -842.35,
+   "acum": -842.35
   }
  ],
  "movimientos": [
@@ -43,12 +43,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 65.61,
+   "usd": 65.92,
    "fuente": "WhatsApp · Pagos",
    "det": "Osmar: Resumen de pago – Traslado en Mendoza",
    "gs": 412000,
    "rub": {
-    "chofer": 65.61,
+    "chofer": 65.92,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -57,7 +57,7 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 249.64,
+   "usd": 250.83,
    "fuente": "WhatsApp · Pagos",
    "det": "Enzo: Pago de comisiones a Enzo",
    "gs": 1567712,
@@ -65,18 +65,18 @@
     "chofer": 0,
     "comb": 0,
     "peajes": 0,
-    "otros": 249.64
+    "otros": 250.83
    }
   },
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 14.33,
+   "usd": 14.4,
    "fuente": "WhatsApp · Pagos",
    "det": "Gustavo: Pago a gustavo por trasnfer de aeropuerto Jeremy dia 02/12",
    "gs": 90000,
    "rub": {
-    "chofer": 14.33,
+    "chofer": 14.4,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -85,12 +85,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 12.74,
+   "usd": 12.8,
    "fuente": "WhatsApp · Pagos",
    "det": "Gustavo: pago a gustavo por transferencia extra a gabriel dia 01/12",
    "gs": 80000,
    "rub": {
-    "chofer": 12.74,
+    "chofer": 12.8,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -99,12 +99,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 334.39,
+   "usd": 336,
    "fuente": "WhatsApp · Pagos",
    "det": "Fabio: Pago a fabio CDE por dos dias de servicio con Sandra puzzio dia 03/12 y 05/12",
    "gs": 2100000,
    "rub": {
-    "chofer": 334.39,
+    "chofer": 336,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -113,12 +113,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 143.31,
+   "usd": 144,
    "fuente": "WhatsApp · Pagos",
    "det": "Ricardo: Pago ASU-Alta Gracia Caacupe con higger, traslado Betania dia 30/11",
    "gs": 900000,
    "rub": {
-    "chofer": 143.31,
+    "chofer": 144,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -127,12 +127,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 62.1,
+   "usd": 62.4,
    "fuente": "WhatsApp · Pagos",
    "det": "Hugo: Pago Caacupe-Asuncion",
    "gs": 390000,
    "rub": {
-    "chofer": 62.1,
+    "chofer": 62.4,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -141,12 +141,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 63.69,
+   "usd": 64,
    "fuente": "WhatsApp · Pagos",
    "det": "Ingrid: Traslado Caacupe asunción",
    "gs": 400000,
    "rub": {
-    "chofer": 63.69,
+    "chofer": 64,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -155,12 +155,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 39.81,
+   "usd": 40,
    "fuente": "WhatsApp · Pagos",
    "det": "Gustavo: Pago a gustavo (), traslado de betania con H1, Incluye viáti 200.000",
    "gs": 250000,
    "rub": {
-    "chofer": 39.81,
+    "chofer": 40,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -443,6 +443,10 @@
   {
    "nivel": "crit",
    "texto": "Cuota 2/11 del seguro de la H1 vencida el 12/08, saldo ₲621.258."
+  },
+  {
+   "nivel": "warn",
+   "texto": "$4,078 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [],
