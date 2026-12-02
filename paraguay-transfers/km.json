@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:10:02.272Z",
+ "generated": "2026-12-02T19:10:09.177Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 104459
+   "ultimoKm": 104488
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -97,8 +97,8 @@
   },
   {
    "chofer": "Gustavo",
-   "lecturas": 1,
-   "conFoto": 1
+   "lecturas": 2,
+   "conFoto": 2
   }
  ],
  "viajes": [
@@ -108,7 +108,7 @@
     "Gustavo"
    ],
    "fechaIni": "2026-12-01",
-   "fechaFin": "2026-12-01",
+   "fechaFin": "2026-12-02",
    "horaIni": "16:22",
    "horaFin": null,
    "kmIni": 104459,
@@ -116,8 +116,10 @@
    "km": null,
    "tanqueIni": 0.75,
    "tanqueFin": null,
-   "traslados": [],
-   "kmEsperado": null,
+   "traslados": [
+    "Aeropuerto de Asunción → Los Mburicao"
+   ],
+   "kmEsperado": 40,
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
