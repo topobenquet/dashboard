@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T14:09:35.206Z",
- "tc": 6260,
+ "generated": "2026-12-02T14:30:28.489Z",
+ "tc": 6280,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-12",
  "mesLabel": "Diciembre 2026",
@@ -21,25 +21,26 @@
   {
    "fecha": "2026-12-01",
    "in": 148,
-   "out": 988.77,
+   "out": 985.62,
    "n": 10,
    "porFuente": {
     "Stripe": 148,
-    "WhatsApp · Pagos": -988.77
+    "WhatsApp · Pagos": -985.62
    },
-   "neto": -840.77,
-   "acum": -840.77
+   "neto": -837.62,
+   "acum": -837.62
   },
   {
    "fecha": "2026-12-02",
    "in": 49,
-   "out": 0,
-   "n": 1,
+   "out": 55.73,
+   "n": 2,
    "porFuente": {
-    "Stripe": 49
+    "Stripe": 49,
+    "WhatsApp · Pagos": -55.73
    },
-   "neto": 49,
-   "acum": -791.77
+   "neto": -6.73,
+   "acum": -844.35
   }
  ],
  "movimientos": [
@@ -60,12 +61,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 65.81,
+   "usd": 65.61,
    "fuente": "WhatsApp · Pagos",
    "det": "Osmar: Resumen de pago – Traslado en Mendoza",
    "gs": 412000,
    "rub": {
-    "chofer": 65.81,
+    "chofer": 65.61,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -74,7 +75,7 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 250.43,
+   "usd": 249.64,
    "fuente": "WhatsApp · Pagos",
    "det": "Enzo: Pago de comisiones a Enzo",
    "gs": 1567712,
@@ -82,18 +83,18 @@
     "chofer": 0,
     "comb": 0,
     "peajes": 0,
-    "otros": 250.43
+    "otros": 249.64
    }
   },
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 14.38,
+   "usd": 14.33,
    "fuente": "WhatsApp · Pagos",
    "det": "Gustavo: Pago a gustavo por trasnfer de aeropuerto Jeremy dia 02/12",
    "gs": 90000,
    "rub": {
-    "chofer": 14.38,
+    "chofer": 14.33,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -102,12 +103,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 12.78,
+   "usd": 12.74,
    "fuente": "WhatsApp · Pagos",
    "det": "Gustavo: pago a gustavo por transferencia extra a gabriel dia 01/12",
    "gs": 80000,
    "rub": {
-    "chofer": 12.78,
+    "chofer": 12.74,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -116,12 +117,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 335.46,
+   "usd": 334.39,
    "fuente": "WhatsApp · Pagos",
    "det": "Fabio: Pago a fabio CDE por dos dias de servicio con Sandra puzzio dia 03/12 y 05/12",
    "gs": 2100000,
    "rub": {
-    "chofer": 335.46,
+    "chofer": 334.39,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -130,12 +131,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 143.77,
+   "usd": 143.31,
    "fuente": "WhatsApp · Pagos",
    "det": "Ricardo: Pago ASU-Alta Gracia Caacupe con higger, traslado Betania dia 30/11",
    "gs": 900000,
    "rub": {
-    "chofer": 143.77,
+    "chofer": 143.31,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -144,12 +145,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 62.3,
+   "usd": 62.1,
    "fuente": "WhatsApp · Pagos",
    "det": "Hugo: Pago Caacupe-Asuncion",
    "gs": 390000,
    "rub": {
-    "chofer": 62.3,
+    "chofer": 62.1,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -158,12 +159,12 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 63.9,
+   "usd": 63.69,
    "fuente": "WhatsApp · Pagos",
    "det": "Ingrid: Traslado Caacupe asunción",
    "gs": 400000,
    "rub": {
-    "chofer": 63.9,
+    "chofer": 63.69,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -172,12 +173,26 @@
   {
    "d": "2026-12-01",
    "t": "out",
-   "usd": 39.94,
+   "usd": 39.81,
    "fuente": "WhatsApp · Pagos",
    "det": "Gustavo: Pago a gustavo (), traslado de betania con H1, Incluye viáti 200.000",
    "gs": 250000,
    "rub": {
-    "chofer": 39.94,
+    "chofer": 39.81,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-02",
+   "t": "out",
+   "usd": 55.73,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: Pago a Alfredo Jara traslado de betania. 02/12",
+   "gs": 350000,
+   "rub": {
+    "chofer": 55.73,
     "comb": 0,
     "peajes": 0,
     "otros": 0
@@ -282,6 +297,14 @@
    "comision": 8.53,
    "pct": 4.33,
    "nota": "medido cobro por cobro"
+  },
+  {
+   "riel": "Binance",
+   "cobros": 0,
+   "bruto": 0,
+   "comision": null,
+   "pct": null,
+   "nota": "sin medir"
   }
  ],
  "giros": [
