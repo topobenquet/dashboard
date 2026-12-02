@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T14:30:28.489Z",
+ "generated": "2026-12-02T18:30:13.619Z",
  "tc": 6280,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 4074.85,
-  "stripePendiente": 736.36,
+  "stripeDisponible": 1074.85,
+  "stripePendiente": 802.02,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -32,18 +32,25 @@
   },
   {
    "fecha": "2026-12-02",
-   "in": 49,
+   "in": 118,
    "out": 55.73,
-   "n": 2,
+   "n": 3,
    "porFuente": {
-    "Stripe": 49,
+    "Stripe": 118,
     "WhatsApp · Pagos": -55.73
    },
-   "neto": -6.73,
-   "acum": -844.35
+   "neto": 62.27,
+   "acum": -775.35
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-02",
+   "t": "in",
+   "usd": 69,
+   "fuente": "Stripe",
+   "det": "Malgorzata Borowa"
+  },
   {
    "d": "2026-12-02",
    "t": "in",
@@ -292,10 +299,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 2,
-   "bruto": 197,
-   "comision": 8.53,
-   "pct": 4.33,
+   "cobros": 3,
+   "bruto": 266,
+   "comision": 11.87,
+   "pct": 4.46,
    "nota": "medido cobro por cobro"
   },
   {
@@ -445,16 +452,18 @@
    "monto": 3500,
    "tipo": "standard",
    "fee": 0
+  },
+  {
+   "fecha": "2026-12-02",
+   "monto": 3000,
+   "tipo": "standard",
+   "fee": 0
   }
  ],
  "alertas": [
   {
    "nivel": "crit",
    "texto": "Cuota 2/11 del seguro de la H1 vencida el 12/08, saldo ₲621.258."
-  },
-  {
-   "nivel": "warn",
-   "texto": "$4,075 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [],
