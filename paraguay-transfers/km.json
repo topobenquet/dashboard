@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:10:02.249Z",
+ "generated": "2026-12-03T11:10:04.340Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 104488
+   "ultimoKm": 104505
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -75,10 +75,10 @@
  },
  "resumen": {
   "H1": {
-   "kmViajes": 0,
+   "kmViajes": 46,
    "kmFuera": 37,
-   "viajes": 0,
-   "costoComb": 43475,
+   "viajes": 1,
+   "costoComb": 97525,
    "pagado": 0
   },
   "Voxy": {
@@ -97,8 +97,8 @@
   },
   {
    "chofer": "Gustavo",
-   "lecturas": 2,
-   "conFoto": 2
+   "lecturas": 4,
+   "conFoto": 4
   }
  ],
  "viajes": [
@@ -108,26 +108,27 @@
     "Gustavo"
    ],
    "fechaIni": "2026-12-01",
-   "fechaFin": "2026-12-02",
+   "fechaFin": "2026-12-03",
    "horaIni": "16:22",
-   "horaFin": null,
+   "horaFin": "06:57",
    "kmIni": 104459,
-   "kmFin": null,
-   "km": null,
+   "kmFin": 104505,
+   "km": 46,
    "tanqueIni": 0.75,
-   "tanqueFin": null,
+   "tanqueFin": 0.75,
    "traslados": [
-    "Aeropuerto de Asunción → Los Mburicao"
+    "Aeropuerto de Asunción → Los Mburicao",
+    "Aeropuerto de Asunción ⇄ Holiday Inn Aviadores + Holiday Inn ⇄ Embaixada Brasile"
    ],
    "kmEsperado": 40,
-   "desvio": null,
+   "desvio": 0.15,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": null,
+   "combustibleCorresponde": 54050,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
-   "abierto": true,
+   "abierto": false,
    "inferido": true
   },
   {
@@ -2750,14 +2751,6 @@
  ],
  "proximos": [
   {
-   "fecha": "2026-12-02",
-   "chofer": "Gustavo",
-   "vehiculo": "H1",
-   "ruta": "Aeropuerto de Asunción → Los Mburicao",
-   "km": 40,
-   "adelanto": 52000
-  },
-  {
    "fecha": "2026-12-03",
    "chofer": "Gustavo",
    "vehiculo": "H1",
@@ -2779,13 +2772,6 @@
    "key": "hueco:H1:104422:104459",
    "nivel": "juan",
    "texto": "H1: 37 km sin traslado entre el 29/11 (km 104.422, Gustavo) y el 01/12 (km 104.459, Gustavo).",
-   "ts": 1796152936,
-   "fecha": "2026-12-01"
-  },
-  {
-   "key": "final:H1:104459",
-   "nivel": "grupo",
-   "texto": "🚐 Gustavo, falta el km FINAL del viaje que arrancó el 01/12 a las 16:22 (km inicio 104.459). Mandá la foto del tablero con el número.",
    "ts": 1796152936,
    "fecha": "2026-12-01"
   },
