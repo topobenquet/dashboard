@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:30:08.167Z",
+ "generated": "2026-12-03T20:30:08.092Z",
  "tc": 6340,
  "fuenteTc": "Cambios Chaco, venta del día",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 1726.95,
-  "stripePendiente": 723.41,
+  "stripePendiente": 1114.93,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -41,9 +41,27 @@
    },
    "neto": -798.81,
    "acum": -1627.1
+  },
+  {
+   "fecha": "2026-12-03",
+   "in": 270,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 270
+   },
+   "neto": 270,
+   "acum": -1357.1
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-03",
+   "t": "in",
+   "usd": 270,
+   "fuente": "Stripe",
+   "det": "Julieth Paola Páez Rodriguez"
+  },
   {
    "d": "2026-12-02",
    "t": "in",
@@ -355,10 +373,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 3,
-   "bruto": 266,
-   "comision": 11.87,
-   "pct": 4.46,
+   "cobros": 4,
+   "bruto": 536,
+   "comision": 24.05,
+   "pct": 4.49,
    "nota": "medido cobro por cobro"
   },
   {
