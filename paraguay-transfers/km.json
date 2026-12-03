@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T11:10:04.340Z",
+ "generated": "2026-12-03T23:10:02.056Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -118,7 +118,8 @@
    "tanqueFin": 0.75,
    "traslados": [
     "Aeropuerto de Asunción → Los Mburicao",
-    "Aeropuerto de Asunción ⇄ Holiday Inn Aviadores + Holiday Inn ⇄ Embaixada Brasile"
+    "Aeropuerto de Asunción ⇄ Holiday Inn Aviadores + Holiday Inn ⇄ Embaixada Brasile",
+    "Sheraton-AERO"
    ],
    "kmEsperado": 40,
    "desvio": 0.15,
@@ -2759,10 +2760,18 @@
    "adelanto": 52000
   },
   {
-   "fecha": "2026-12-04",
+   "fecha": "2026-12-03",
    "chofer": "Gustavo",
    "vehiculo": "H1",
    "ruta": "Sheraton-AERO",
+   "km": 40,
+   "adelanto": 52000
+  },
+  {
+   "fecha": "2026-12-05",
+   "chofer": "Alfredo",
+   "vehiculo": "H1",
+   "ruta": "Asunción airport → Fernando de la Mora, Calle Nacunday 180",
    "km": 40,
    "adelanto": 52000
   }
