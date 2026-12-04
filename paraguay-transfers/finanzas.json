@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:30:30.467Z",
+ "generated": "2026-12-04T22:00:35.320Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -56,13 +56,14 @@
   {
    "fecha": "2026-12-04",
    "in": 0,
-   "out": 6.38,
-   "n": 1,
+   "out": 476.87,
+   "n": 4,
    "porFuente": {
-    "WhatsApp · Gustavo": -6.38
+    "WhatsApp · Gustavo": -6.38,
+    "WhatsApp · Pagos": -470.49
    },
-   "neto": -6.38,
-   "acum": -1384.6
+   "neto": -476.87,
+   "acum": -1855.09
   }
  ],
  "movimientos": [
@@ -302,6 +303,48 @@
     "comb": 0,
     "peajes": 0,
     "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-04",
+   "t": "out",
+   "usd": 239.23,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: pago Alfredo jara, transporte de Sandra puzzio 05/12",
+   "gs": 1500000,
+   "rub": {
+    "chofer": 239.23,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-04",
+   "t": "out",
+   "usd": 143.54,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Fatima: pago antonio por minga dia 05 y 06 de diciembre",
+   "gs": 900000,
+   "rub": {
+    "chofer": 143.54,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-04",
+   "t": "out",
+   "usd": 87.72,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Centyneg: pago a contabilidad por honorarios 03/12",
+   "gs": 550000,
+   "rub": {
+    "chofer": 0,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 87.72
    }
   }
  ],
