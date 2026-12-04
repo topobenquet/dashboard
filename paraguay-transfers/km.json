@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:10:09.010Z",
+ "generated": "2026-12-04T23:10:02.292Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -2801,6 +2801,13 @@
   }
  ],
  "alertas": [
+  {
+   "key": "final:H1:104524",
+   "nivel": "grupo",
+   "texto": "🚐 Gustavo, falta el km FINAL del viaje que arrancó el 03/12 a las 23:35 (km inicio 104.524). Mandá la foto del tablero con el número.",
+   "ts": 1796351718,
+   "fecha": "2026-12-03"
+  },
   {
    "key": "hueco:H1:104422:104459",
    "nivel": "juan",
