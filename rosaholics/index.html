@@ -114,6 +114,16 @@ td .sub{display:block;font-size:11px;color:var(--mut)}
 .ad dl{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}
 .ad dt{color:var(--mut)} .ad dd{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .ad .rank{position:relative}
+a.ad{color:inherit;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+a.ad:hover{border-color:var(--ink2);box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.ad .abrir{margin-top:8px;font-size:11px;color:var(--mut)}
+a.ad:hover .abrir{color:var(--ink)}
+.ad .tipo{position:absolute;left:8px;top:8px;font-size:10px;padding:1px 6px;border-radius:8px;background:rgba(0,0,0,.6);color:#fff}
+.ad .img{position:relative}
+a.lnk{color:inherit;text-decoration:none;border-bottom:1px dotted var(--mut)}
+a.lnk:hover{border-bottom:1px solid currentColor}
+a.lnk::after{content:" ↗";font-size:11px;color:var(--mut)}
+select.sel{font:inherit;font-size:13px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);max-width:100%}
 .ad .flag{display:inline-block;margin-top:8px;font-size:11px;padding:2px 7px;border-radius:10px;background:var(--brand-soft);color:var(--ink)}
 .alerta{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:12px 14px;border:1px solid var(--line);border-left-width:4px;border-radius:10px;background:var(--card);margin-bottom:8px}
 .alerta.critico{border-left-color:var(--crit)} .alerta.aviso{border-left-color:var(--warn)} .alerta.info{border-left-color:var(--info)}
@@ -210,6 +220,27 @@ const dsem = (s) => DIAS_SEM[new Date(s + "T12:00:00Z").getUTCDay()];
 const PLATS = ["google", "meta", "tiktok"];
 const NOM = { google: "Google", meta: "Meta", tiktok: "TikTok", shopify: "Shopify", total: "Total" };
 const COL = (p) => `var(--${p})`;
+// Links a las plataformas. Meta: Ads Manager con la cuenta y los IDs seleccionados. Google: ocid de la cuenta 829-965-8315.
+const META_ACT = "340594610285122", GADS_OCID = "246210926";
+function urlMeta({ campana, adset, ad } = {}) {
+  const q = new URLSearchParams({ act: META_ACT });
+  if (campana) q.set("selected_campaign_ids", campana);
+  if (adset) q.set("selected_adset_ids", adset);
+  if (ad) q.set("selected_ad_ids", ad);
+  const vista = ad ? "ads/edit" : adset ? "ads" : campana ? "adsets" : "campaigns";
+  return `https://adsmanager.facebook.com/adsmanager/manage/${vista}?${q}`;
+}
+function urlGoogle({ campana, grupo } = {}) {
+  if (grupo) return `https://ads.google.com/aw/unifiedassetreport/pmaxassetdetails?ocid=${GADS_OCID}&campaignId=${campana}&entityId=${grupo}&isPMax=true&assetGroupId=${grupo}`;
+  return `https://ads.google.com/aw/overview?ocid=${GADS_OCID}` + (campana ? `&campaignId=${campana}` : "");
+}
+const lnk = (href, ...kids) => href ? el("a", { class: "lnk", href, target: "_blank", rel: "noopener", title: href.includes("facebook") ? "Abrir en Meta" : "Abrir en Google Ads" }, ...kids) : el("span", {}, ...kids);
+const cardLink = (href, quien, ...kids) => el("a", { class: "ad", href, target: "_blank", rel: "noopener", title: "Abrir en " + quien }, ...kids);
+const CAMPO = { HEADLINE: "Título", LONG_HEADLINE: "Título largo", DESCRIPTION: "Descripción", MARKETING_IMAGE: "Imagen horizontal",
+  SQUARE_MARKETING_IMAGE: "Imagen cuadrada", PORTRAIT_MARKETING_IMAGE: "Imagen vertical", YOUTUBE_VIDEO: "Video", LOGO: "Logo", LANDSCAPE_LOGO: "Logo horizontal",
+  BUSINESS_NAME: "Marca", CALL_TO_ACTION_SELECTION: "Botón" };
+const FUERZA = { EXCELLENT: "Excelente", GOOD: "Buena", AVERAGE: "Media", POOR: "Baja", PENDING: "Pendiente", UNSPECIFIED: "–", UNKNOWN: "–" };
+const FORMATO_META = { VIDEO: "Video", CATALOGO: "Catálogo", SHARE: "Imagen", PHOTO: "Imagen" };
 const SOC = { google: ["Google"], meta: ["MetaAds", "Meta Shop"], tiktok: ["TikTok"] };
 
 let D, P = { per: "30", tab: "resumen", plat: "google", metrica: "cost" };
@@ -564,7 +595,7 @@ function plataformasPanel() {
   }).filter((f) => f.a[0] > 0 || f.a[2] > 0);
   nodos.push(el("h2", {}, "Campañas", el("small", {}, p === "google" ? "Google no tiene ventas reales por campaña: el tracking manda {campaignname}, que Google no reemplaza" : "Ventas reales = pedidos de Shopify con el ID de la campaña en el UTM")));
   const cols = [
-    { t: "Campaña", v: (f) => f.nombre, f: (v, f) => el("span", {}, v, f.estado && !/ENABLED|ACTIVE/.test(f.estado) ? el("span", { class: "chip" }, f.estado.toLowerCase()) : null) },
+    { t: "Campaña", v: (f) => f.nombre, f: (v, f) => el("span", {}, p === "meta" ? lnk(urlMeta({ campana: f.id }), v) : p === "google" ? lnk(urlGoogle({ campana: f.id }), v) : v, f.estado && !/ENABLED|ACTIVE/.test(f.estado) ? el("span", { class: "chip" }, f.estado.toLowerCase()) : null) },
     { t: "Inversión", v: (f) => f.a[0], f: (v, f) => el("span", {}, usd(v), el("span", { class: "sub" }, deltaTxt(delta(f.a[0], f.b[0], true)))) },
     { t: "CPC", v: (f) => K.cpc(f.a), f: (v, f) => el("span", {}, usd(v, 2), el("span", { class: "sub" }, deltaTxt(delta(v, K.cpc(f.b), true)))) },
     { t: "CTR", v: (f) => K.ctr(f.a), f: (v) => pct(v, 2) },
@@ -628,11 +659,15 @@ function adCard(a, plat, ra, rp, per) {
   if (plat === "tiktok") { filas.push(["Retención 2 s", pct(ratio(ra[5], im))]); filas.push(["Carritos", grp(ra[6])]); }
   const flags = [];
   for (const al of D.alertas?.activas || []) if (al.cat === "Anuncios" && al.plataforma === plat && al.detalle.includes(a.nombre.slice(0, 50))) flags.push(al.titulo.replace(/^\d+ |^Un /, "").replace(/anuncios? de (Meta|TikTok) /, ""));
-  return el("div", { class: "ad" },
-    el("div", { class: "img" + (plat === "tiktok" ? " v" : "") }, a.img ? el("img", { src: a.img, alt: "", loading: "lazy" }) : "sin vista previa"),
+  const v = plat === "tiktok" || (plat === "meta" && a.formato === "VIDEO");
+  const kids = [
+    el("div", { class: "img" + (v ? " v" : "") }, a.img ? el("img", { src: a.img, alt: "", loading: "lazy" }) : "sin vista previa",
+      plat === "meta" && FORMATO_META[a.formato] ? el("span", { class: "tipo" }, FORMATO_META[a.formato]) : null),
     el("div", { class: "b" }, el("div", { class: "n" }, a.nombre), el("div", { class: "c" }, a.campana),
       el("dl", {}, filas.map(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])),
-      flags.map((f) => el("span", { class: "flag" }, "⚠ " + f))));
+      flags.map((f) => el("span", { class: "flag" }, "⚠ " + f)),
+      plat === "meta" ? el("div", { class: "abrir" }, "Abrir en Meta ↗") : null)];
+  return plat === "meta" ? cardLink(urlMeta({ campana: a.campana_id, adset: a.adset_id, ad: a.id }), "Meta", ...kids) : el("div", { class: "ad" }, ...kids);
 }
 function anunciosPanel() {
   const nodos = [];
@@ -666,12 +701,15 @@ function anunciosPanel() {
   const grupos = (g.grupos || []).map((x) => ({ ...x, ra: sumAd(fusion(x.diario, hg[x.id]?.fila), r), rp: sumAd(x.diario, p) })).filter((x) => x.ra[0] > 0);
   nodos.push(el("h2", {}, el("span", { class: "dot", style: `background:${COL("google")}` }), "Google · grupos de recursos de Performance Max"));
   nodos.push(el("div", { class: "card" }, grupos.length ? tabla([
-    { t: "Grupo", v: (f) => f.nombre, f: (v, f) => el("span", {}, v, el("span", { class: "sub" }, f.campana)) },
+    { t: "Grupo", v: (f) => f.nombre, f: (v, f) => el("span", {}, lnk(f.campana_id ? urlGoogle({ campana: f.campana_id, grupo: f.id }) : null, v), el("span", { class: "sub" }, f.campana)) },
+    { t: "Fuerza del anuncio", v: (f) => ["POOR", "AVERAGE", "GOOD", "EXCELLENT"].indexOf(f.fuerza), f: (v, f) => FUERZA[f.fuerza] || "–" },
     { t: "Inversión", v: (f) => f.ra[0], f: (v, f) => el("span", {}, usd(v), el("span", { class: "sub" }, deltaTxt(delta(v, f.rp[0], true)))) },
+    { t: "CTR", v: (f) => ratio(f.ra[1], f.ra[2]), f: (v) => pct(v, 2) },
     { t: "Compras", v: (f) => f.ra[3], f: (v) => grp(v, 1) },
     { t: "Costo/compra", v: (f) => K.cpa(f.ra), f: (v) => usd(v, 2) },
     { t: "ROAS plataforma", v: (f) => K.roas(f.ra), f: (v, f) => el("span", {}, xx(v), el("span", { class: "sub" }, deltaTxt(delta(v, K.roas(f.rp))))) },
-  ], grupos, 1) : el("div", { class: "vacio" }, "Sin inversión en este período.")));
+  ], grupos, 2) : el("div", { class: "vacio" }, "Sin inversión en este período.")));
+  nodos.push(...recursosPmax(g.recursos || [], grupos, r, p));
   nodos.push(el("h2", {}, "Google · productos de Shopping con más inversión"));
   const hp = hoyOk() ? (HOY.google_productos || {}) : {};
   const prods = (g.productos || []).map((x) => ({ ...x, ra: sumAd(fusion(x.diario, hp[x.item]?.fila), r), rp: sumAd(x.diario, p) }))
@@ -683,6 +721,44 @@ function anunciosPanel() {
         el("dl", {}, [["Inversión", el("span", {}, usd(c), dl2(c, pc, true))], ["Clicks", grp(cl)], ["Compras", grp(cv, 1)], ["ROAS plat.", el("span", {}, xx(ratio(va, c)), dl2(ratio(va, c), ratio(pva, pc)))]].map(([k, v]) => [el("dt", {}, k), el("dd", {}, v)]))));
   })) : el("div", { class: "vacio" }, "Sin inversión en este período."));
   nodos.push(el("div", { class: "nota-p" }, "Los productos de Shopping son los 20 con más inversión de los últimos 7 y de los últimos 60 días."));
+  return nodos;
+}
+
+/** Recursos de PMax (imágenes, videos y textos) de los asset groups activos, con el período de la pestaña. */
+function recursosPmax(lista, grupos, r, p) {
+  const nodos = [];
+  const conGasto = new Set(grupos.map((x) => x.id));
+  let sel = P.agRec || "todos";
+  if (sel !== "todos" && !conGasto.has(sel)) sel = "todos";
+  const items = lista.filter((x) => sel === "todos" ? conGasto.has(x.grupo_id) : x.grupo_id === sel)
+    .map((x) => ({ ...x, ra: sumAd(x.diario, r), rp: sumAd(x.diario, p) })).filter((x) => x.ra[2] > 0);
+  const vis = items.filter((x) => x.img).sort((a, b) => b.ra[2] - a.ra[2]);
+  const txt = items.filter((x) => !x.img && x.texto);
+  nodos.push(el("h2", {}, el("span", { class: "dot", style: `background:${COL("google")}` }), "Google · recursos de Performance Max",
+    el("small", {}, `${vis.length} imágenes y videos · ${txt.length} textos con impresiones`)));
+  nodos.push(el("div", { class: "filtros" }, el("span", { class: "nota" }, "Asset group"),
+    el("select", { class: "sel", onchange: (e) => { P.agRec = e.target.value; guardar(); pintar(); } },
+      el("option", { value: "todos", selected: sel === "todos" ? "" : null }, "Todos"),
+      grupos.map((x) => el("option", { value: x.id, selected: sel === x.id ? "" : null }, `${x.nombre} · ${x.campana}`)))));
+  if (!items.length) { nodos.push(el("div", { class: "vacio" }, "Sin recursos con impresiones en este período.")); return nodos; }
+  const met = (m, mp) => [["Impresiones", el("span", {}, grp(m[2]), dl2(m[2], mp[2]))], ["CTR", pct(ratio(m[1], m[2]), 2)], ["Inversión", usd(m[0])],
+    ["Compras", grp(m[3], 1)], ["ROAS plat.", el("span", {}, xx(ratio(m[4], m[0])), dl2(ratio(m[4], m[0]), ratio(mp[4], mp[0])))]];
+  nodos.push(el("div", { class: "ads" }, vis.slice(0, 36).map((x) => cardLink(urlGoogle({ campana: x.campana_id, grupo: x.grupo_id }), "Google Ads",
+    el("div", { class: "img" + (x.campo === "PORTRAIT_MARKETING_IMAGE" ? " v" : "") }, el("img", { src: x.img, alt: "", loading: "lazy" }),
+      el("span", { class: "tipo" }, CAMPO[x.campo] || x.campo)),
+    el("div", { class: "b" }, el("div", { class: "n" }, x.youtube ? x.texto || "Video" : CAMPO[x.campo] || x.campo),
+      el("div", { class: "c" }, x.grupo + (x.estado && x.estado !== "ELIGIBLE" && x.estado !== "ENABLED" ? ` · ${x.estado.toLowerCase()}` : "")),
+      el("dl", {}, met(x.ra, x.rp).map(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])),
+      el("div", { class: "abrir" }, "Abrir en Google Ads ↗"))))));
+  if (txt.length) nodos.push(el("div", { class: "card", style: "margin-top:12px" }, tabla([
+    { t: "Texto", v: (f) => f.texto, f: (v, f) => el("span", {}, v, el("span", { class: "sub" }, CAMPO[f.campo] || f.campo, " · ", lnk(urlGoogle({ campana: f.campana_id, grupo: f.grupo_id }), f.grupo))) },
+    { t: "Impresiones", v: (f) => f.ra[2], f: (v, f) => el("span", {}, grp(v), el("span", { class: "sub" }, deltaTxt(delta(v, f.rp[2])))) },
+    { t: "CTR", v: (f) => ratio(f.ra[1], f.ra[2]), f: (v) => pct(v, 2) },
+    { t: "Inversión", v: (f) => f.ra[0], f: (v) => usd(v) },
+    { t: "Compras", v: (f) => f.ra[3], f: (v) => grp(v, 1) },
+    { t: "ROAS plataforma", v: (f) => ratio(f.ra[4], f.ra[0]), f: (v) => xx(v) },
+  ], txt, 1)));
+  nodos.push(el("div", { class: "nota-p" }, "Las métricas de cada recurso cuentan las veces que Google lo usó para armar un anuncio. Un anuncio combina varios recursos, así que no se suman entre sí ni dan el total del asset group (que además incluye Shopping del feed). Tocá una tarjeta para abrir el asset group en Google Ads."));
   return nodos;
 }
 
@@ -729,12 +805,13 @@ function navidadPanel() {
 
   // 1. Atribución de cada campaña
   nodos.push(el("h2", {}, "Atribución de cada campaña", el("small", {}, "lo que dice la plataforma contra Shopify y Softwareholics")));
-  const filaAtr = (plat, nombre, gasto, nat, sl, sa, sw) => ({ plat, nombre, gasto, nat, sl, sa, sw });
+  const filaAtr = (plat, nombre, gasto, nat, sl, sa, sw) => ({ plat, nombre, gasto, nat, sl, sa, sw,
+    url: plat === "meta" ? (M.campana?.id ? urlMeta({ campana: M.campana.id }) : null) : (G.campana?.id ? urlGoogle({ campana: G.campana.id }) : null) });
   const atr = [];
   if (N.meta) atr.push(filaAtr("meta", M.campana?.nombre, totMeta, filasMeta[4].f[4], SH.meta_tot?.last || [0, 0], SH.meta_tot?.any || [0, 0], SW.meta));
   if (N.google) atr.push(filaAtr("google", G.campana?.nombre, totG[0], totG[4], SH.google?.last || [0, 0], SH.google?.any || [0, 0], SW.google));
   nodos.push(el("div", { class: "card" }, tabla([
-    { t: "Campaña", v: (f) => f.nombre, f: (v, f) => el("span", {}, el("span", { class: "dot", style: `background:${COL(f.plat)}` }), v, el("span", { class: "sub" }, NOM[f.plat])) },
+    { t: "Campaña", v: (f) => f.nombre, f: (v, f) => el("span", {}, el("span", { class: "dot", style: `background:${COL(f.plat)}` }), lnk(f.url, v), el("span", { class: "sub" }, NOM[f.plat])) },
     { t: "Inversión", v: (f) => f.gasto, f: (v) => usd(v) },
     { t: "Nativa", v: (f) => ratio(f.nat, f.gasto), f: (v, f) => el("span", {}, xx(v), el("span", { class: "sub" }, usd(f.nat))) },
     { t: "Shopify último clic", v: (f) => ratio(f.sl[1], f.gasto), f: (v, f) => el("span", {}, xx(v), el("span", { class: "sub" }, `${usd(f.sl[1])} · ${grp(f.sl[0])} ped.`)) },
@@ -745,7 +822,7 @@ function navidadPanel() {
   nodos.push(el("div", { class: "nota-p" }, `ROAS = ventas / inversión. Softwareholics al ${SW.hasta ? fcorta(SW.hasta) : "–"}. En Google, Shopify y Softwareholics no pueden separar LeadFluency de Rosaholics: Performance Max no pasa el asset group en el UTM. Esa comparación es solo con la atribución nativa.`));
 
   // 2. Meta por diseño
-  nodos.push(el("h2", {}, el("span", { class: "dot", style: `background:${COL("meta")}` }), "Meta · comparación por diseño", el("small", {}, M.campana?.nombre || "")));
+  nodos.push(el("h2", {}, el("span", { class: "dot", style: `background:${COL("meta")}` }), "Meta · comparación por diseño", el("small", {}, M.campana?.id ? lnk(urlMeta({ campana: M.campana.id }), M.campana.nombre || "") : "")));
   nodos.push(el("div", { class: "card" }, tabla([
     { t: "Diseño", v: (f) => -f.i, f: (v, f) => el("span", { style: f.o ? "" : "font-weight:600" }, f.o ? chip(f.o) : null, " ", f.nombre.replace(/^(LeadFluency|Rosaholics) · /, "").replace(/^LeadFluency$/, "")) },
     { t: "Inversión", v: (f) => f.f[0], f: (v) => el("span", {}, usd(v), el("span", { class: "sub" }, pct(ratio(v, totMeta), 0) + " del total")) },
@@ -773,7 +850,7 @@ function navidadPanel() {
   nodos.push(el("h2", {}, "Meta · ad sets"));
   const asf = (M.adsets || []).map((s) => ({ ...s, ...grupo(ads.filter((a) => a.adset === s.id)) }));
   nodos.push(el("div", { class: "card" }, tabla([
-    { t: "Ad set", v: (f) => f.nombre, f: (v, f) => el("span", {}, chip(f.origen, f.formato), el("span", { class: "sub" }, `${v} · ${f.estado || ""} · ${usd(f.presupuesto)}/día`)) },
+    { t: "Ad set", v: (f) => f.nombre, f: (v, f) => el("span", {}, chip(f.origen, f.formato), el("span", { class: "sub" }, lnk(urlMeta({ campana: M.campana?.id, adset: f.id }), v), ` · ${f.estado || ""} · ${usd(f.presupuesto)}/día`)) },
     { t: "Inversión", v: (f) => f.f[0], f: (v) => usd(v) },
     { t: "Alcance", v: (f) => f.alcance, f: (v, f) => el("span", {}, grp(v), el("span", { class: "sub" }, "frecuencia " + grp(f.frecuencia, 1))) },
     { t: "CPM", v: (f) => ratio(f.f[0] * 1000, f.f[1]), f: (v) => usd(v, 2) },
@@ -791,16 +868,17 @@ function navidadPanel() {
       const filas = [["Inversión", usd(c)], ["CTR", pct(ratio(cl, im), 2)], ["CPC", usd(ratio(c, cl), 2)], ["ROAS Meta", xx(ratio(va, c))],
         ["Pedidos Shopify", grp(a.sl[0])], ["ROAS Shopify", xx(ratio(a.sl[1], c))]];
       if (a.formato === "Video") filas.push(["Retención 3 s", pct(ratio(v3, im), 1)], ["ThruPlay", pct(ratio(tp, im), 1)]);
-      return el("div", { class: "ad" }, el("div", { class: "img" + (a.formato === "Video" ? " v" : "") }, a.img ? el("img", { src: a.img, alt: "", loading: "lazy" }) : "sin vista previa"),
+      return cardLink(urlMeta({ campana: M.campana?.id, adset: a.adset, ad: a.id }), "Meta",
+        el("div", { class: "img" + (a.formato === "Video" ? " v" : "") }, a.img ? el("img", { src: a.img, alt: "", loading: "lazy" }) : "sin vista previa"),
         el("div", { class: "b" }, el("div", { class: "n" }, a.nombre), el("div", { class: "c" }, `${a.formato} · ${a.adset_nombre}` + (a.estado && a.estado !== "ACTIVE" ? ` · ${a.estado}` : "")),
-          el("dl", {}, filas.map(([k, v]) => [el("dt", {}, k), el("dd", {}, v)]))));
+          el("dl", {}, filas.map(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])), el("div", { class: "abrir" }, "Abrir en Meta ↗")));
     })));
   }
 
   // 5. Google
-  nodos.push(el("h2", {}, el("span", { class: "dot", style: `background:${COL("google")}` }), "Google · asset groups", el("small", {}, `${G.campana?.nombre || ""} · atribución nativa`)));
+  nodos.push(el("h2", {}, el("span", { class: "dot", style: `background:${COL("google")}` }), "Google · asset groups", el("small", {}, G.campana?.id ? lnk(urlGoogle({ campana: G.campana.id }), G.campana.nombre || "") : "", " · atribución nativa")));
   nodos.push(el("div", { class: "card" }, tabla([
-    { t: "Asset group", v: (f) => f.nombre, f: (v, f) => el("span", {}, chip(f.origen), el("span", { class: "sub" }, `${v} · ${f.estado || ""}`)) },
+    { t: "Asset group", v: (f) => f.nombre, f: (v, f) => el("span", {}, chip(f.origen), el("span", { class: "sub" }, lnk(G.campana?.id ? urlGoogle({ campana: G.campana.id, grupo: f.id }) : null, v), ` · ${f.estado || ""}`)) },
     { t: "Inversión", v: (f) => f.f[0], f: (v) => el("span", {}, usd(v), el("span", { class: "sub" }, pct(ratio(v, totG[0]), 0) + " del total")) },
     { t: "Impresiones", v: (f) => f.f[1], f: (v) => grp(v) },
     { t: "CTR", v: (f) => ratio(f.f[2], f.f[1]), f: (v) => pct(v, 2) },
@@ -816,18 +894,19 @@ function navidadPanel() {
     el("div", { class: "card" }, el("h3", {}, "Inversión diaria en Google"), leyenda(gs(() => ({}))), grafico(fechas, gs(gd), { fmt: (n) => usd(n) })),
     el("div", { class: "card" }, el("h3", {}, "Valor de conversión diario (Google)"), leyenda(gs(() => ({}))), grafico(fechas, gs(gv), { fmt: (n) => usd(n) }))));
 
-  const CAMPO = { HEADLINE: "Título", LONG_HEADLINE: "Título largo", DESCRIPTION: "Descripción", MARKETING_IMAGE: "Imagen horizontal",
-    SQUARE_MARKETING_IMAGE: "Imagen cuadrada", PORTRAIT_MARKETING_IMAGE: "Imagen vertical", YOUTUBE_VIDEO: "Video", LOGO: "Logo", BUSINESS_NAME: "Marca", CALL_TO_ACTION_SELECTION: "Botón" };
   const met = (m) => [["Impresiones", grp(m[1])], ["CTR", pct(ratio(m[2], m[1]), 2)], ["Inversión", usd(m[0])], ["Compras", grp(m[3], 1)], ["ROAS Google", xx(ratio(m[4], m[0]))]];
   for (const o of ["LeadFluency", "Rosaholics"]) {
     const rec = (G.recursos || []).filter((r) => r.origen === o);
     const vis = rec.filter((r) => r.img).sort((a, b) => b.m[1] - a.m[1]);
     const txt = rec.filter((r) => !r.img && r.texto != null && r.texto !== "");
     nodos.push(el("h2", {}, chip(o), " Google · recursos", el("small", {}, `${vis.length} imágenes y videos · ${txt.length} textos`)));
-    nodos.push(el("div", { class: "ads" }, vis.map((r) => el("div", { class: "ad" },
-      el("div", { class: "img" + (r.campo === "PORTRAIT_MARKETING_IMAGE" ? " v" : "") }, el("img", { src: r.img, alt: "", loading: "lazy" })),
-      el("div", { class: "b" }, el("div", { class: "n" }, r.youtube ? r.texto || "Video" : CAMPO[r.campo] || r.campo), el("div", { class: "c" }, (r.youtube ? "Video · " : "") + r.grupo),
-        el("dl", {}, met(r.m).map(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])))))));
+    const urlR = (x) => x.grupo_id && G.campana?.id ? urlGoogle({ campana: G.campana.id, grupo: x.grupo_id }) : null;
+    nodos.push(el("div", { class: "ads" }, vis.map((r) => {
+      const kids = [el("div", { class: "img" + (r.campo === "PORTRAIT_MARKETING_IMAGE" ? " v" : "") }, el("img", { src: r.img, alt: "", loading: "lazy" })),
+        el("div", { class: "b" }, el("div", { class: "n" }, r.youtube ? r.texto || "Video" : CAMPO[r.campo] || r.campo), el("div", { class: "c" }, (r.youtube ? "Video · " : "") + r.grupo),
+          el("dl", {}, met(r.m).map(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])), urlR(r) ? el("div", { class: "abrir" }, "Abrir en Google Ads ↗") : null)];
+      return urlR(r) ? cardLink(urlR(r), "Google Ads", ...kids) : el("div", { class: "ad" }, ...kids);
+    })));
     nodos.push(el("div", { class: "card", style: "margin-top:12px" }, tabla([
       { t: "Texto", v: (f) => f.texto, f: (v, f) => el("span", {}, v, el("span", { class: "sub" }, CAMPO[f.campo] || f.campo)) },
       { t: "Impresiones", v: (f) => f.m[1], f: (v) => grp(v) },
@@ -1032,6 +1111,14 @@ const EN = {
   "Sin campañas con gasto en el período.": "No campaigns with spend in this period.",
   "Las compras de los últimos 2 o 3 días siguen llegando por atribución: el ROAS de los días más recientes se lee bajo.": "Purchases from the last 2 to 3 days are still being attributed: the most recent days' ROAS reads low.",
   "ROAS plat.": "Platform ROAS", "Costo/compra": "Cost/purchase", "Frecuencia": "Frequency", "Retención 2 s": "2s retention", "Carritos": "Add to carts",
+  "Google · recursos de Performance Max": "Google · Performance Max assets", "Asset group": "Asset group", "Todos": "All",
+  "Fuerza del anuncio": "Ad strength", "Excelente": "Excellent", "Buena": "Good", "Media": "Average", "Baja": "Poor", "Pendiente": "Pending",
+  "Abrir en Meta ↗": "Open in Meta ↗", "Abrir en Google Ads ↗": "Open in Google Ads ↗", "Abrir en Meta": "Open in Meta", "Abrir en Google Ads": "Open in Google Ads",
+  "Imagen": "Image", "Catálogo": "Catalog", "Imagen horizontal": "Landscape image", "Imagen cuadrada": "Square image", "Imagen vertical": "Portrait image",
+  "Título": "Headline", "Título largo": "Long headline", "Descripción": "Description", "Logo horizontal": "Landscape logo", "Marca": "Business name", "Botón": "Call to action",
+  "Texto": "Text", "Impresiones": "Impressions", " · atribución nativa": " · native attribution",
+  "Sin recursos con impresiones en este período.": "No assets with impressions in this period.",
+  "Las métricas de cada recurso cuentan las veces que Google lo usó para armar un anuncio. Un anuncio combina varios recursos, así que no se suman entre sí ni dan el total del asset group (que además incluye Shopping del feed). Tocá una tarjeta para abrir el asset group en Google Ads.": "Each asset's metrics count the times Google used it to build an ad. An ad combines several assets, so they don't add up to each other or to the asset group total (which also includes Shopping from the feed). Tap a card to open the asset group in Google Ads.",
   "sin vista previa": "no preview", "sin imagen": "no image", "Ordenar por": "Sort by", "Ordenar": "Sort",
   "La frecuencia no se puede sumar entre días: solo está para 7 y 30 días": "Frequency can't be summed across days: only available for 7 and 30 days",
   "Todavía no hay datos de hoy (se actualizan cada 3 horas, de 9 a 23 hora de Lima)": "No data for today yet (updated every 3 hours, 9 am to 11 pm Lima time)",
@@ -1114,6 +1201,7 @@ const EN_RE = [
   [/^(Catálogo|Tienda|Plataformas?|Anuncios|Campañas|Tracking|Presupuesto|Ritmo|Clientes|Medición) · /, (_, c) => (({ "Catálogo": "Catalog", Tienda: "Store", Plataforma: "Platform", Plataformas: "Platforms", Anuncios: "Ads", "Campañas": "Campaigns", Presupuesto: "Budget", Ritmo: "Pacing", Clientes: "Customers", "Medición": "Measurement" })[c] || c) + " · "],
   [/(\d+\/\d+) al (\d+\/\d+)/g, "$1 to $2"],
   [/ · comparado con /, " · vs. "],
+  [/^(\d+) imágenes y videos · (\d+) textos con impresiones$/, "$1 images and videos · $2 texts with impressions"],
   [/^Total (.+)\.$/, "Total $1."],
 ];
 function tr(s) {
