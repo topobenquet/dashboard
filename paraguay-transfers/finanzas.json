@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:30:36.369Z",
+ "generated": "2026-12-04T20:30:30.467Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -52,6 +52,17 @@
    },
    "neto": 270,
    "acum": -1378.22
+  },
+  {
+   "fecha": "2026-12-04",
+   "in": 0,
+   "out": 6.38,
+   "n": 1,
+   "porFuente": {
+    "WhatsApp · Gustavo": -6.38
+   },
+   "neto": -6.38,
+   "acum": -1384.6
   }
  ],
  "movimientos": [
@@ -274,6 +285,20 @@
    "gs": 1470000,
    "rub": {
     "chofer": 234.45,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-04",
+   "t": "out",
+   "usd": 6.38,
+   "fuente": "WhatsApp · Gustavo",
+   "det": "Gustavo: Pago para transfer aeropuerto dia 5/12",
+   "gs": 40000,
+   "rub": {
+    "chofer": 6.38,
     "comb": 0,
     "peajes": 0,
     "otros": 0
