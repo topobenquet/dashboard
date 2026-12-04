@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T23:10:02.056Z",
+ "generated": "2026-12-04T11:10:09.010Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 104505
+   "ultimoKm": 104524
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -76,9 +76,9 @@
  "resumen": {
   "H1": {
    "kmViajes": 46,
-   "kmFuera": 37,
+   "kmFuera": 56,
    "viajes": 1,
-   "costoComb": 97525,
+   "costoComb": 119850,
    "pagado": 0
   },
   "Voxy": {
@@ -97,11 +97,40 @@
   },
   {
    "chofer": "Gustavo",
-   "lecturas": 4,
-   "conFoto": 4
+   "lecturas": 5,
+   "conFoto": 5
   }
  ],
  "viajes": [
+  {
+   "vehiculo": "H1",
+   "choferes": [
+    "Gustavo"
+   ],
+   "fechaIni": "2026-12-03",
+   "fechaFin": "2026-12-03",
+   "horaIni": "23:35",
+   "horaFin": null,
+   "kmIni": 104524,
+   "kmFin": null,
+   "km": null,
+   "tanqueIni": 0.75,
+   "tanqueFin": null,
+   "traslados": [
+    "Aeropuerto de Asunción ⇄ Holiday Inn Aviadores + Holiday Inn ⇄ Embaixada Brasile",
+    "Sheraton-AERO"
+   ],
+   "kmEsperado": 40,
+   "desvio": null,
+   "combustiblePagado": null,
+   "combustibleCargado": null,
+   "combustibleCorresponde": null,
+   "cargas": [],
+   "faltanFotos": [],
+   "sinFinal": false,
+   "abierto": true,
+   "inferido": true
+  },
   {
    "vehiculo": "H1",
    "choferes": [
@@ -1550,6 +1579,17 @@
  "huecos": [
   {
    "vehiculo": "H1",
+   "desde": 104505,
+   "hasta": 104524,
+   "km": 19,
+   "fechaDesde": "2026-12-03",
+   "fechaHasta": "2026-12-03",
+   "choferes": [
+    "Gustavo"
+   ]
+  },
+  {
+   "vehiculo": "H1",
    "desde": 104422,
    "hasta": 104459,
    "km": 37,
@@ -2751,22 +2791,6 @@
   }
  ],
  "proximos": [
-  {
-   "fecha": "2026-12-03",
-   "chofer": "Gustavo",
-   "vehiculo": "H1",
-   "ruta": "Aeropuerto de Asunción ⇄ Holiday Inn Aviadores + Holiday Inn ⇄ Embaixada Brasile",
-   "km": 40,
-   "adelanto": 52000
-  },
-  {
-   "fecha": "2026-12-03",
-   "chofer": "Gustavo",
-   "vehiculo": "H1",
-   "ruta": "Sheraton-AERO",
-   "km": 40,
-   "adelanto": 52000
-  },
   {
    "fecha": "2026-12-05",
    "chofer": "Alfredo",
