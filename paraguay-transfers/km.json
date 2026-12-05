@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:10:02.292Z",
+ "generated": "2026-12-05T00:40:01.889Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -97,7 +97,7 @@
   },
   {
    "chofer": "Gustavo",
-   "lecturas": 5,
+   "lecturas": 6,
    "conFoto": 5
   }
  ],
@@ -2801,6 +2801,20 @@
   }
  ],
  "alertas": [
+  {
+   "key": "salto:AC595044DAF4EFC842071AC67556D60B",
+   "nivel": "juan",
+   "texto": "H1: el km 104.505 (Gustavo, 04/12) no encaja con los de antes y después. ¿Error de tipeo?",
+   "ts": 1796426130,
+   "fecha": "2026-12-04"
+  },
+  {
+   "key": "foto:AC595044DAF4EFC842071AC67556D60B",
+   "nivel": "grupo",
+   "texto": "📸 Gustavo, falta la foto del tablero del km 104.505 (04/12 20:15). En la foto tienen que verse el número del odómetro y la aguja del combustible.",
+   "ts": 1796426130,
+   "fecha": "2026-12-04"
+  },
   {
    "key": "final:H1:104524",
    "nivel": "grupo",
