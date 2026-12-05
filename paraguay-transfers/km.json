@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T00:40:01.889Z",
+ "generated": "2026-12-05T17:10:09.673Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 104524
+   "ultimoKm": 104613
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -75,10 +75,10 @@
  },
  "resumen": {
   "H1": {
-   "kmViajes": 46,
-   "kmFuera": 56,
+   "kmViajes": 154,
+   "kmFuera": 37,
    "viajes": 1,
-   "costoComb": 119850,
+   "costoComb": 224425,
    "pagado": 0
   },
   "Voxy": {
@@ -97,8 +97,8 @@
   },
   {
    "chofer": "Gustavo",
-   "lecturas": 6,
-   "conFoto": 5
+   "lecturas": 7,
+   "conFoto": 6
   }
  ],
  "viajes": [
@@ -107,54 +107,25 @@
    "choferes": [
     "Gustavo"
    ],
-   "fechaIni": "2026-12-03",
-   "fechaFin": "2026-12-03",
-   "horaIni": "23:35",
-   "horaFin": null,
-   "kmIni": 104524,
-   "kmFin": null,
-   "km": null,
-   "tanqueIni": 0.75,
-   "tanqueFin": null,
-   "traslados": [
-    "Aeropuerto de Asunción ⇄ Holiday Inn Aviadores + Holiday Inn ⇄ Embaixada Brasile",
-    "Sheraton-AERO"
-   ],
-   "kmEsperado": 40,
-   "desvio": null,
-   "combustiblePagado": null,
-   "combustibleCargado": null,
-   "combustibleCorresponde": null,
-   "cargas": [],
-   "faltanFotos": [],
-   "sinFinal": false,
-   "abierto": true,
-   "inferido": true
-  },
-  {
-   "vehiculo": "H1",
-   "choferes": [
-    "Gustavo"
-   ],
    "fechaIni": "2026-12-01",
-   "fechaFin": "2026-12-03",
+   "fechaFin": "2026-12-05",
    "horaIni": "16:22",
-   "horaFin": "06:57",
+   "horaFin": "13:42",
    "kmIni": 104459,
-   "kmFin": 104505,
-   "km": 46,
+   "kmFin": 104613,
+   "km": 154,
    "tanqueIni": 0.75,
-   "tanqueFin": 0.75,
+   "tanqueFin": 0.25,
    "traslados": [
     "Aeropuerto de Asunción → Los Mburicao",
     "Aeropuerto de Asunción ⇄ Holiday Inn Aviadores + Holiday Inn ⇄ Embaixada Brasile",
     "Sheraton-AERO"
    ],
    "kmEsperado": 40,
-   "desvio": 0.15,
+   "desvio": 2.85,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 54050,
+   "combustibleCorresponde": 180950,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -1579,17 +1550,6 @@
  "huecos": [
   {
    "vehiculo": "H1",
-   "desde": 104505,
-   "hasta": 104524,
-   "km": 19,
-   "fechaDesde": "2026-12-03",
-   "fechaHasta": "2026-12-03",
-   "choferes": [
-    "Gustavo"
-   ]
-  },
-  {
-   "vehiculo": "H1",
    "desde": 104422,
    "hasta": 104459,
    "km": 37,
@@ -2802,9 +2762,16 @@
  ],
  "alertas": [
   {
-   "key": "salto:AC595044DAF4EFC842071AC67556D60B",
+   "key": "desvio:H1:104459",
    "nivel": "juan",
-   "texto": "H1: el km 104.505 (Gustavo, 04/12) no encaja con los de antes y después. ¿Error de tipeo?",
+   "texto": "H1, Gustavo, 01/12 (Aeropuerto de Asunción → Los Mburicao + Aeropuerto de Asunción ⇄ Holiday Inn Aviadores + Holiday Inn ⇄ Embaixada Brasile + Sheraton-AERO): 154 km reales contra 40 km esperados (+285%).",
+   "ts": 1796488930,
+   "fecha": "2026-12-05"
+  },
+  {
+   "key": "retrocede:AC595044DAF4EFC842071AC67556D60B",
+   "nivel": "juan",
+   "texto": "H1: el km 104.505 (Gustavo, 04/12) es menor que el anterior 104.524.",
    "ts": 1796426130,
    "fecha": "2026-12-04"
   },
@@ -2814,13 +2781,6 @@
    "texto": "📸 Gustavo, falta la foto del tablero del km 104.505 (04/12 20:15). En la foto tienen que verse el número del odómetro y la aguja del combustible.",
    "ts": 1796426130,
    "fecha": "2026-12-04"
-  },
-  {
-   "key": "final:H1:104524",
-   "nivel": "grupo",
-   "texto": "🚐 Gustavo, falta el km FINAL del viaje que arrancó el 03/12 a las 23:35 (km inicio 104.524). Mandá la foto del tablero con el número.",
-   "ts": 1796351718,
-   "fecha": "2026-12-03"
   },
   {
    "key": "hueco:H1:104422:104459",
