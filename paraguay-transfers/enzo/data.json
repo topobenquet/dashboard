@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T10:21:31.945Z",
+ "generated": "2026-12-05T12:30:21.842Z",
  "hoy": "2026-12-05",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,28 +50,45 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 5,
-   "ventas": 0,
-   "facturacion": 0,
-   "proyeccion": 0,
-   "base": 0,
+   "ventas": 1,
+   "facturacion": 44,
+   "proyeccion": 272.8,
+   "base": 0.88,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 18000,
+    "falta": 17956,
     "bono": 100
    },
    "ticketsAltos": 0,
    "bonoTicket": 0,
    "margen": null,
    "margenOk": null,
-   "sinCostos": 0,
+   "sinCostos": 1,
    "bonoAplica": true,
    "bonoTotal": 0,
-   "total": 0,
+   "total": 0.88,
    "pendienteCobro": 0,
-   "semanas": [],
-   "detalle": []
+   "semanas": [
+    {
+     "lunes": "2026-11-30",
+     "monto": 44
+    }
+   ],
+   "detalle": [
+    {
+     "reserva": "2026-12-05",
+     "salida": "2026-12-05",
+     "cliente": "ll",
+     "ruta": "Tour Asunción → Tour Asunción",
+     "tipo": "Tour",
+     "monto": 44,
+     "margen": null,
+     "alto": false,
+     "saldo": 0
+    }
+   ]
   },
   {
    "mes": "2026-11",
@@ -855,11 +872,22 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 0,
-   "facturacion": 0,
-   "comision": 0,
+   "ventas": 1,
+   "facturacion": 44,
+   "comision": 0.88,
    "pendienteCobro": 0,
-   "detalle": []
+   "detalle": [
+    {
+     "reserva": "2026-12-05",
+     "salida": "2026-12-05",
+     "cliente": "ll",
+     "ruta": "Tour Asunción → Tour Asunción",
+     "tipo": "Tour",
+     "monto": 44,
+     "comision": 0.88,
+     "saldo": 0
+    }
+   ]
   },
   {
    "desde": "2026-11-13",
