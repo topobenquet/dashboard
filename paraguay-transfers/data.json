@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T10:21:05.084Z",
+  "generated": "2026-12-05T22:01:23.264Z",
   "lastSyncLabel": "5 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 48,
-      "reservas": 4,
-      "revenue": 536,
+      "leads": 52,
+      "reservas": 5,
+      "revenue": 683,
       "chofer": 1400.96,
       "comb": 0,
       "peajes": 0,
-      "comision": 268.8,
+      "comision": 270.12,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 118,
+      "gAds": 126,
       "meta": 0,
-      "costoSheet": 549.7,
-      "gananciaSheet": 6764.1,
-      "leadsPy": 23,
+      "costoSheet": 551.02,
+      "gananciaSheet": 6806.78,
+      "leadsPy": 25,
       "ventasPy": 2,
-      "ventasExt": 1,
+      "ventasExt": 2,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
       "viajesRealizados": 12,
       "revenueRealizado": 2165,
       "netoRealizado": 839.76,
-      "ganancia": 721.76,
+      "ganancia": 713.76,
       "sinCosto": {
-        "viajes": 2,
-        "usd": 0
+        "viajes": 3,
+        "usd": 44
       }
     }
   ],
@@ -424,10 +424,10 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 117.81,
-      "clicks": 45,
-      "impr": 1571,
-      "conv": 6
+      "spend": 125.52,
+      "clicks": 50,
+      "impr": 1775,
+      "conv": 8
     }
   ],
   "hoy": "2026-12-05",
@@ -7672,6 +7672,21 @@
     },
     {
       "mes": "Diciembre",
+      "route": "Tour Asunción → Tour Asunción",
+      "cliente": "ll",
+      "pais": "México",
+      "conductor": "",
+      "pago": 44,
+      "sena": 44,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 42.68,
+      "fechaReserva": "05/12/26",
+      "fechaSalida": "05/12/26",
+      "estado": "sinCosto"
+    },
+    {
+      "mes": "Diciembre",
       "route": "ASU-FOZ",
       "cliente": "jose fernandez",
       "pais": "USA",
@@ -7823,7 +7838,7 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-05": 2,
+      "2026-12-05": 6,
       "2026-12-04": 13,
       "2026-12-03": 12,
       "2026-12-02": 11,
@@ -7862,7 +7877,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
-      "2026-12-05": 2,
+      "2026-12-05": 4,
       "2026-12-04": 8,
       "2026-12-03": 3,
       "2026-12-02": 6,
@@ -7873,7 +7888,8 @@
       "2026-12-28": 1,
       "2025-12-22": 1,
       "2025-12-29": 1,
-      "2026-12-02": 1
+      "2026-12-02": 1,
+      "2026-12-05": 1
     },
     "gads": {
       "2026-01-01": 19.99,
@@ -8201,7 +8217,7 @@
       "2026-12-02": 38.3,
       "2026-12-03": 25.75,
       "2026-12-04": 29.62,
-      "2026-12-05": 0.61
+      "2026-12-05": 8.32
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8317,7 +8333,7 @@
   "resenas": {
     "count": 98,
     "rating": 5,
-    "actualizado": "2026-12-04T23:10:02.123Z",
+    "actualizado": "2026-12-05T20:10:02.139Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8708,6 +8724,11 @@
         "fecha": "2026-12-04",
         "count": 98,
         "rating": 5
+      },
+      {
+        "fecha": "2026-12-05",
+        "count": 98,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -8751,7 +8772,7 @@
       "2026-11-26": 17,
       "2026-11-20": 25,
       "2026-11-10": 25,
-      "2026-11-05": 22,
+      "2026-11-05": 23,
       "2026-11-03": 32,
       "2026-11-02": 35,
       "2026-10-22": 11,
@@ -8764,7 +8785,7 @@
       "2026-10-08": 19,
       "2026-10-07": 23,
       "2026-10-06": 15,
-      "2026-10-04": 16,
+      "2026-10-04": 17,
       "2026-10-03": 15,
       "2026-10-02": 5,
       "2026-09-24": 13,
@@ -8857,12 +8878,12 @@
       "2026-12-01": 30,
       "2026-12-02": 27,
       "2026-12-04": 25,
-      "2026-12-05": 1
+      "2026-12-05": 20
     },
     "monthly": {
-      "Diciembre": 96,
-      "Noviembre": 562,
-      "Octubre": 509,
+      "Diciembre": 115,
+      "Noviembre": 563,
+      "Octubre": 510,
       "Septiembre": 213,
       "Agosto": 27
     }
