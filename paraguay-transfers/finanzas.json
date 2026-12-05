@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T16:30:06.995Z",
+ "generated": "2026-12-05T18:30:19.298Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -68,13 +68,14 @@
   {
    "fecha": "2026-12-05",
    "in": 147,
-   "out": 0,
-   "n": 2,
+   "out": 31.9,
+   "n": 3,
    "porFuente": {
-    "Stripe": 147
+    "Stripe": 147,
+    "WhatsApp · Gustavo": -31.9
    },
-   "neto": 147,
-   "acum": -1708.09
+   "neto": 115.1,
+   "acum": -1739.99
   }
  ],
  "movimientos": [
@@ -370,6 +371,20 @@
     "comb": 0,
     "peajes": 0,
     "otros": 87.72
+   }
+  },
+  {
+   "d": "2026-12-05",
+   "t": "out",
+   "usd": 31.9,
+   "fuente": "WhatsApp · Gustavo",
+   "det": "Gustavo: pago por city tour de hoy",
+   "gs": 200000,
+   "rub": {
+    "chofer": 31.9,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
    }
   }
  ],
