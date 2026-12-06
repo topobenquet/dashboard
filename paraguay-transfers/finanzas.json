@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:30:29.657Z",
+ "generated": "2026-12-06T22:00:05.920Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 2330,
-  "stripePendiente": 1233.35,
+  "stripePendiente": 1272.25,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -76,9 +76,27 @@
    },
    "neto": 115.1,
    "acum": -1739.99
+  },
+  {
+   "fecha": "2026-12-06",
+   "in": 41,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 41
+   },
+   "neto": 41,
+   "acum": -1698.99
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-06",
+   "t": "in",
+   "usd": 41,
+   "fuente": "Stripe",
+   "det": "Alejandra Benitez"
+  },
   {
    "d": "2026-12-05",
    "t": "in",
@@ -481,10 +499,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 6,
-   "bruto": 683,
-   "comision": 28.92,
-   "pct": 4.23,
+   "cobros": 7,
+   "bruto": 724,
+   "comision": 31.02,
+   "pct": 4.28,
    "nota": "medido cobro por cobro"
   },
   {

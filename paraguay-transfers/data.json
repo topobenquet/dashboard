@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T10:21:24.902Z",
+  "generated": "2026-12-06T22:01:13.527Z",
   "lastSyncLabel": "6 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -316,28 +316,28 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 55,
-      "reservas": 5,
-      "revenue": 683,
+      "leads": 59,
+      "reservas": 6,
+      "revenue": 724,
       "chofer": 1400.96,
       "comb": 0,
       "peajes": 0,
-      "comision": 270.12,
+      "comision": 274.26,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 126,
+      "gAds": 136,
       "meta": 0,
-      "costoSheet": 551.02,
-      "gananciaSheet": 6798.45,
+      "costoSheet": 555.16,
+      "gananciaSheet": 6932.92,
       "leadsPy": 27,
       "ventasPy": 2,
-      "ventasExt": 2,
+      "ventasExt": 3,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
       "viajesRealizados": 12,
       "revenueRealizado": 2165,
       "netoRealizado": 839.76,
-      "ganancia": 713.76,
+      "ganancia": 703.76,
       "sinCosto": {
         "viajes": 3,
         "usd": 44
@@ -424,19 +424,19 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 125.53,
-      "clicks": 51,
-      "impr": 1908,
-      "conv": 8
+      "spend": 136.13,
+      "clicks": 53,
+      "impr": 2153,
+      "conv": 9
     }
   ],
   "hoy": "2026-12-06",
   "porRealizar": {
-    "viajes": 23,
-    "usd": 11134,
+    "viajes": 24,
+    "usd": 11272,
     "reservadosEsteMes": {
-      "viajes": 0,
-      "usd": 0
+      "viajes": 1,
+      "usd": 138
     }
   },
   "trips": [
@@ -7702,6 +7702,21 @@
     },
     {
       "mes": "Diciembre",
+      "route": "Aeropuerto Asunción → 1ero de Agosto 1355",
+      "cliente": "ale",
+      "pais": "Venezuela",
+      "conductor": "",
+      "pago": 138,
+      "sena": 41,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 133.86,
+      "fechaReserva": "06/12/26",
+      "fechaSalida": "07/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
       "route": "Aeropuerto de Asunción → Albor Apartments Felipe Molas López",
       "cliente": "didier pare",
       "pais": "Canadá",
@@ -7838,7 +7853,7 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-06": 1,
+      "2026-12-06": 5,
       "2026-12-05": 8,
       "2026-12-04": 13,
       "2026-12-03": 12,
@@ -7890,7 +7905,8 @@
       "2025-12-22": 1,
       "2025-12-29": 1,
       "2026-12-02": 1,
-      "2026-12-05": 1
+      "2026-12-05": 1,
+      "2026-12-06": 1
     },
     "gads": {
       "2026-01-01": 19.99,
@@ -8218,8 +8234,8 @@
       "2026-12-02": 38.3,
       "2026-12-03": 25.75,
       "2026-12-04": 29.62,
-      "2026-12-05": 8.34,
-      "2026-12-06": 0
+      "2026-12-05": 7.73,
+      "2026-12-06": 11.21
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8335,7 +8351,7 @@
   "resenas": {
     "count": 98,
     "rating": 5,
-    "actualizado": "2026-12-05T23:10:03.259Z",
+    "actualizado": "2026-12-06T20:10:08.960Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8731,6 +8747,11 @@
         "fecha": "2026-12-05",
         "count": 98,
         "rating": 5
+      },
+      {
+        "fecha": "2026-12-06",
+        "count": 98,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -8880,10 +8901,11 @@
       "2026-12-01": 30,
       "2026-12-02": 27,
       "2026-12-04": 25,
-      "2026-12-05": 26
+      "2026-12-05": 26,
+      "2026-12-06": 13
     },
     "monthly": {
-      "Diciembre": 121,
+      "Diciembre": 134,
       "Noviembre": 563,
       "Octubre": 510,
       "Septiembre": 213,
