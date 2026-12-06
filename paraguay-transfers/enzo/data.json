@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:21:54.225Z",
+ "generated": "2026-12-06T22:01:43.750Z",
  "hoy": "2026-12-06",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,33 +50,44 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 6,
-   "ventas": 1,
-   "facturacion": 44,
-   "proyeccion": 227.33,
-   "base": 0.88,
+   "ventas": 2,
+   "facturacion": 182,
+   "proyeccion": 940.33,
+   "base": 3.64,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 17956,
+    "falta": 17818,
     "bono": 100
    },
    "ticketsAltos": 0,
    "bonoTicket": 0,
    "margen": null,
    "margenOk": null,
-   "sinCostos": 1,
+   "sinCostos": 2,
    "bonoAplica": true,
    "bonoTotal": 0,
-   "total": 0.88,
-   "pendienteCobro": 0,
+   "total": 3.64,
+   "pendienteCobro": 97,
    "semanas": [
     {
      "lunes": "2026-11-30",
-     "monto": 44
+     "monto": 182
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-06",
+     "salida": "2026-12-07",
+     "cliente": "ale",
+     "ruta": "Aeropuerto Asunción → 1ero de Agosto 1355",
+     "tipo": "Traslado",
+     "monto": 138,
+     "margen": null,
+     "alto": false,
+     "saldo": 97
+    },
     {
      "reserva": "2026-12-05",
      "salida": "2026-12-05",
@@ -872,10 +883,10 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 1,
-   "facturacion": 44,
-   "comision": 0.88,
-   "pendienteCobro": 0,
+   "ventas": 2,
+   "facturacion": 182,
+   "comision": 3.64,
+   "pendienteCobro": 97,
    "detalle": [
     {
      "reserva": "2026-12-05",
@@ -886,6 +897,16 @@
      "monto": 44,
      "comision": 0.88,
      "saldo": 0
+    },
+    {
+     "reserva": "2026-12-06",
+     "salida": "2026-12-07",
+     "cliente": "ale",
+     "ruta": "Aeropuerto Asunción → 1ero de Agosto 1355",
+     "tipo": "Traslado",
+     "monto": 138,
+     "comision": 2.76,
+     "saldo": 97
     }
    ]
   },
