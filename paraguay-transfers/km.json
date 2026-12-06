@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T17:10:09.673Z",
+ "generated": "2026-12-06T00:40:09.445Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -2761,6 +2761,13 @@
   }
  ],
  "alertas": [
+  {
+   "key": "sinkm:Alfredo:2026-12-05:Asunción airport → Fernando de la Mora, Calle Nacunday 180",
+   "nivel": "grupo",
+   "texto": "🚐 Alfredo, no encontré las fotos del km de INICIO y FINAL del traslado Asunción airport → Fernando de la Mora, Calle Nacunday 180 del 05/12. Mandalas con el número escrito, por favor.",
+   "ts": 1796525999,
+   "fecha": "2026-12-05"
+  },
   {
    "key": "desvio:H1:104459",
    "nivel": "juan",
