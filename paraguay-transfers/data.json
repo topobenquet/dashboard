@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T22:01:13.527Z",
-  "lastSyncLabel": "6 Dic 2026",
+  "generated": "2026-12-07T10:21:10.061Z",
+  "lastSyncLabel": "7 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
     {
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 59,
+      "leads": 62,
       "reservas": 6,
       "revenue": 724,
-      "chofer": 1400.96,
+      "chofer": 1518.7,
       "comb": 0,
       "peajes": 0,
-      "comision": 274.26,
+      "comision": 279.42,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 136,
+      "gAds": 148,
       "meta": 0,
-      "costoSheet": 555.16,
-      "gananciaSheet": 6932.92,
-      "leadsPy": 27,
+      "costoSheet": 649.09,
+      "gananciaSheet": 6114.91,
+      "leadsPy": 29,
       "ventasPy": 2,
       "ventasExt": 3,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 12,
-      "revenueRealizado": 2165,
-      "netoRealizado": 839.76,
-      "ganancia": 703.76,
+      "viajesRealizados": 15,
+      "revenueRealizado": 2381,
+      "netoRealizado": 1004.12,
+      "ganancia": 856.12,
       "sinCosto": {
-        "viajes": 3,
-        "usd": 44
+        "viajes": 2,
+        "usd": 231
       }
     }
   ],
@@ -424,19 +424,19 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 136.13,
-      "clicks": 53,
-      "impr": 2153,
-      "conv": 9
+      "spend": 148.33,
+      "clicks": 57,
+      "impr": 2308,
+      "conv": 10
     }
   ],
-  "hoy": "2026-12-06",
+  "hoy": "2026-12-07",
   "porRealizar": {
-    "viajes": 24,
-    "usd": 11272,
+    "viajes": 21,
+    "usd": 10168,
     "reservadosEsteMes": {
-      "viajes": 1,
-      "usd": 138
+      "viajes": 0,
+      "usd": 0
     }
   },
   "trips": [
@@ -917,6 +917,36 @@
       "choferCost": 0,
       "neto": 90.21,
       "fechaReserva": "28/11/26",
+      "fechaSalida": "",
+      "estado": "sinFecha"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "ASU-FOZ",
+      "cliente": "jose fernandez",
+      "pais": "USA",
+      "conductor": "",
+      "pago": 897,
+      "sena": 269,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 870.09,
+      "fechaReserva": "06/11/26",
+      "fechaSalida": "",
+      "estado": "sinFecha"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Aeropuerto de Asunción → Albor Apartments Felipe Molas López",
+      "cliente": "didier pare",
+      "pais": "Canadá",
+      "conductor": "",
+      "pago": 69,
+      "sena": 69,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 66.93,
+      "fechaReserva": "24/11/26",
       "fechaSalida": "",
       "estado": "sinFecha"
     },
@@ -7649,63 +7679,63 @@
       "pago": 0,
       "sena": 0,
       "restante": 0,
-      "choferCost": 0,
+      "choferCost": 72.58,
       "neto": 0,
       "fechaReserva": "27/11/26",
       "fechaSalida": "05/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
       "route": "Asunción airport → Fernando de la Mora, Calle Nacunday 180",
       "cliente": "bw",
       "pais": "Alemania",
-      "conductor": "Alfredo Sánchez PT",
-      "pago": 0,
+      "conductor": "Gustavo Pereira",
+      "pago": 69,
       "sena": 0,
       "restante": 69,
-      "choferCost": 0,
-      "neto": 0,
+      "choferCost": 12.9,
+      "neto": 54.03,
       "fechaReserva": "02/12/26",
       "fechaSalida": "05/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
       "route": "Tour Asunción → Tour Asunción",
       "cliente": "ll",
       "pais": "México",
-      "conductor": "",
-      "pago": 44,
+      "conductor": "Gustavo Pereira",
+      "pago": 147,
       "sena": 44,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 42.68,
+      "restante": 103,
+      "choferCost": 32.26,
+      "neto": 110.33,
       "fechaReserva": "05/12/26",
       "fechaSalida": "05/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
-      "route": "ASU-FOZ",
-      "cliente": "jose fernandez",
-      "pais": "USA",
-      "conductor": "",
-      "pago": 897,
-      "sena": 269,
-      "restante": 0,
+      "route": "Asunción airport → Garden hill",
+      "cliente": "Nisla",
+      "pais": "Paraguay",
+      "conductor": "Alfredo Sánchez PT",
+      "pago": 93,
+      "sena": 0,
+      "restante": 93,
       "choferCost": 0,
-      "neto": 870.09,
-      "fechaReserva": "06/11/26",
-      "fechaSalida": "07/12/26",
-      "estado": "porRealizar"
+      "neto": 0,
+      "fechaReserva": "",
+      "fechaSalida": "06/12/26",
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
       "route": "Aeropuerto Asunción → 1ero de Agosto 1355",
       "cliente": "ale",
       "pais": "Venezuela",
-      "conductor": "",
+      "conductor": "Alfredo Sánchez PT",
       "pago": 138,
       "sena": 41,
       "restante": 0,
@@ -7713,22 +7743,7 @@
       "neto": 133.86,
       "fechaReserva": "06/12/26",
       "fechaSalida": "07/12/26",
-      "estado": "porRealizar"
-    },
-    {
-      "mes": "Diciembre",
-      "route": "Aeropuerto de Asunción → Albor Apartments Felipe Molas López",
-      "cliente": "didier pare",
-      "pais": "Canadá",
-      "conductor": "Luis Vásquez",
-      "pago": 69,
-      "sena": 69,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 66.93,
-      "fechaReserva": "24/11/26",
-      "fechaSalida": "08/12/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -7853,7 +7868,8 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-06": 5,
+      "2026-12-07": 1,
+      "2026-12-06": 7,
       "2026-12-05": 8,
       "2026-12-04": 13,
       "2026-12-03": 12,
@@ -7893,6 +7909,8 @@
       "2026-11-01": 10
     },
     "leadsPy": {
+      "2026-12-07": 1,
+      "2026-12-06": 1,
       "2026-12-05": 6,
       "2026-12-04": 8,
       "2026-12-03": 3,
@@ -8235,7 +8253,8 @@
       "2026-12-03": 25.75,
       "2026-12-04": 29.62,
       "2026-12-05": 7.73,
-      "2026-12-06": 11.21
+      "2026-12-06": 23.08,
+      "2026-12-07": 0.33
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8351,7 +8370,7 @@
   "resenas": {
     "count": 98,
     "rating": 5,
-    "actualizado": "2026-12-06T20:10:08.960Z",
+    "actualizado": "2026-12-06T23:10:01.930Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8902,10 +8921,10 @@
       "2026-12-02": 27,
       "2026-12-04": 25,
       "2026-12-05": 26,
-      "2026-12-06": 13
+      "2026-12-06": 19
     },
     "monthly": {
-      "Diciembre": 134,
+      "Diciembre": 140,
       "Noviembre": 563,
       "Octubre": 510,
       "Septiembre": 213,
