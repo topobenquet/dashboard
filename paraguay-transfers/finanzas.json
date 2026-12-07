@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T22:00:05.920Z",
+ "generated": "2026-12-07T00:30:25.643Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 2330,
-  "stripePendiente": 1272.25,
+  "stripeDisponible": 2854.75,
+  "stripePendiente": 747.5,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -80,13 +80,14 @@
   {
    "fecha": "2026-12-06",
    "in": 41,
-   "out": 0,
-   "n": 1,
+   "out": 70.02,
+   "n": 3,
    "porFuente": {
-    "Stripe": 41
+    "Stripe": 41,
+    "WhatsApp · Pagos": -70.02
    },
-   "neto": 41,
-   "acum": -1698.99
+   "neto": -29.02,
+   "acum": -1769.01
   }
  ],
  "movimientos": [
@@ -400,6 +401,34 @@
    "gs": 200000,
    "rub": {
     "chofer": 31.9,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-06",
+   "t": "out",
+   "usd": 31.9,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Hugo: Trasalado Ale",
+   "gs": 200000,
+   "rub": {
+    "chofer": 31.9,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-06",
+   "t": "out",
+   "usd": 38.12,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: Pago Nisla y Ale",
+   "gs": 239000,
+   "rub": {
+    "chofer": 38.12,
     "comb": 0,
     "peajes": 0,
     "otros": 0
