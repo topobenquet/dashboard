@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T10:20:09.237Z",
+ "generated": "2026-12-07T12:30:20.056Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 2854.75,
-  "stripePendiente": 747.5,
+  "stripePendiente": 839.93,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -88,9 +88,27 @@
    },
    "neto": -29.02,
    "acum": -1769.01
+  },
+  {
+   "fecha": "2026-12-07",
+   "in": 97,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 97
+   },
+   "neto": 97,
+   "acum": -1672.01
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-07",
+   "t": "in",
+   "usd": 97,
+   "fuente": "Stripe",
+   "det": "Alejandra Benitez"
+  },
   {
    "d": "2026-12-06",
    "t": "in",
@@ -528,10 +546,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 7,
-   "bruto": 724,
-   "comision": 31.02,
-   "pct": 4.28,
+   "cobros": 8,
+   "bruto": 821,
+   "comision": 35.59,
+   "pct": 4.33,
    "nota": "medido cobro por cobro"
   },
   {
@@ -695,6 +713,15 @@
    "texto": "Cuota 2/11 del seguro de la H1 vencida el 12/08, saldo ₲621.258."
   }
  ],
- "aDefinir": [],
+ "aDefinir": [
+  {
+   "fecha": "2026-12-07",
+   "grupo": "Alfredo",
+   "gs": 24000,
+   "usd": 3.83,
+   "concepto": "Hoy el parking alcanzó por el tempo ... Fueron de yro de las",
+   "motivo": "mencionado en el chat, sin comprobante"
+  }
+ ],
  "saldosHistorial": []
 }
