@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:10:11.144Z",
+ "generated": "2026-12-07T13:10:16.916Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 104631
+   "ultimoKm": 104656
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -75,10 +75,10 @@
  },
  "resumen": {
   "H1": {
-   "kmViajes": 172,
+   "kmViajes": 197,
    "kmFuera": 37,
-   "viajes": 2,
-   "costoComb": 245575,
+   "viajes": 3,
+   "costoComb": 274950,
    "pagado": 0
   },
   "Voxy": {
@@ -92,8 +92,8 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 3,
-   "conFoto": 3
+   "lecturas": 4,
+   "conFoto": 4
   },
   {
    "chofer": "Gustavo",
@@ -110,24 +110,24 @@
    "fechaIni": "2026-12-07",
    "fechaFin": "2026-12-07",
    "horaIni": "05:15",
-   "horaFin": null,
+   "horaFin": "08:53",
    "kmIni": 104631,
-   "kmFin": null,
-   "km": null,
+   "kmFin": 104656,
+   "km": 25,
    "tanqueIni": 0.3,
-   "tanqueFin": null,
+   "tanqueFin": 0.5,
    "traslados": [
     "Aeropuerto Asunción → 1ero de Agosto 1355"
    ],
    "kmEsperado": 40,
-   "desvio": null,
+   "desvio": -0.375,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": null,
+   "combustibleCorresponde": 29375,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
-   "abierto": true,
+   "abierto": false,
    "inferido": false
   },
   {
