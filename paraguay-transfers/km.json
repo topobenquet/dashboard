@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T11:10:10.759Z",
+ "generated": "2026-12-07T11:10:11.144Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -92,8 +92,8 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 2,
-   "conFoto": 2
+   "lecturas": 3,
+   "conFoto": 3
   },
   {
    "chofer": "Gustavo",
@@ -102,6 +102,34 @@
   }
  ],
  "viajes": [
+  {
+   "vehiculo": "H1",
+   "choferes": [
+    "Alfredo"
+   ],
+   "fechaIni": "2026-12-07",
+   "fechaFin": "2026-12-07",
+   "horaIni": "05:15",
+   "horaFin": null,
+   "kmIni": 104631,
+   "kmFin": null,
+   "km": null,
+   "tanqueIni": 0.3,
+   "tanqueFin": null,
+   "traslados": [
+    "Aeropuerto Asunción → 1ero de Agosto 1355"
+   ],
+   "kmEsperado": 40,
+   "desvio": null,
+   "combustiblePagado": null,
+   "combustibleCargado": null,
+   "combustibleCorresponde": null,
+   "cargas": [],
+   "faltanFotos": [],
+   "sinFinal": false,
+   "abierto": true,
+   "inferido": false
+  },
   {
    "vehiculo": "H1",
    "choferes": [
@@ -116,9 +144,11 @@
    "km": 18,
    "tanqueIni": 0.3,
    "tanqueFin": 0.5,
-   "traslados": [],
-   "kmEsperado": null,
-   "desvio": null,
+   "traslados": [
+    "Asunción airport → Garden hill"
+   ],
+   "kmEsperado": 40,
+   "desvio": -0.55,
    "combustiblePagado": null,
    "combustibleCargado": null,
    "combustibleCorresponde": 21150,
@@ -145,10 +175,12 @@
    "traslados": [
     "Aeropuerto de Asunción → Los Mburicao",
     "Aeropuerto de Asunción ⇄ Holiday Inn Aviadores + Holiday Inn ⇄ Embaixada Brasile",
-    "Sheraton-AERO"
+    "Sheraton-AERO",
+    "Asunción airport → Fernando de la Mora, Calle Nacunday 180",
+    "Tour Asunción → Tour Asunción"
    ],
-   "kmEsperado": 40,
-   "desvio": 2.85,
+   "kmEsperado": null,
+   "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
    "combustibleCorresponde": 180950,
@@ -2776,21 +2808,23 @@
    "odo": 93309
   }
  ],
- "proximos": [],
+ "proximos": [
+  {
+   "fecha": "2026-12-07",
+   "chofer": "Alfredo",
+   "vehiculo": "H1",
+   "ruta": "Aeropuerto Asunción → 1ero de Agosto 1355",
+   "km": 40,
+   "adelanto": 52000
+  }
+ ],
  "alertas": [
   {
-   "key": "sinkm:Alfredo:2026-12-05:Asunción airport → Fernando de la Mora, Calle Nacunday 180",
-   "nivel": "grupo",
-   "texto": "🚐 Alfredo, no encontré las fotos del km de INICIO y FINAL del traslado Asunción airport → Fernando de la Mora, Calle Nacunday 180 del 05/12. Mandalas con el número escrito, por favor.",
-   "ts": 1796525999,
-   "fecha": "2026-12-05"
-  },
-  {
-   "key": "desvio:H1:104459",
+   "key": "desvio:H1:104613",
    "nivel": "juan",
-   "texto": "H1, Gustavo, 01/12 (Aeropuerto de Asunción → Los Mburicao + Aeropuerto de Asunción ⇄ Holiday Inn Aviadores + Holiday Inn ⇄ Embaixada Brasile + Sheraton-AERO): 154 km reales contra 40 km esperados (+285%).",
-   "ts": 1796488930,
-   "fecha": "2026-12-05"
+   "texto": "H1, Alfredo, 06/12 (Asunción airport → Garden hill): 18 km reales contra 40 km esperados (-55%).",
+   "ts": 1796548877,
+   "fecha": "2026-12-06"
   },
   {
    "key": "retrocede:AC595044DAF4EFC842071AC67556D60B",
