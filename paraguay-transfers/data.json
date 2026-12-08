@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T22:01:37.106Z",
-  "lastSyncLabel": "7 Dic 2026",
+  "generated": "2026-12-08T10:21:10.218Z",
+  "lastSyncLabel": "8 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
     {
@@ -316,28 +316,28 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 67,
-      "reservas": 6,
-      "revenue": 821,
+      "leads": 73,
+      "reservas": 7,
+      "revenue": 869,
       "chofer": 1518.7,
       "comb": 0,
       "peajes": 0,
-      "comision": 279.42,
+      "comision": 280.86,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 166,
+      "gAds": 167,
       "meta": 0,
-      "costoSheet": 649.09,
-      "gananciaSheet": 6114.91,
-      "leadsPy": 30,
+      "costoSheet": 650.53,
+      "gananciaSheet": 6142.43,
+      "leadsPy": 32,
       "ventasPy": 2,
-      "ventasExt": 3,
+      "ventasExt": 4,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
       "viajesRealizados": 15,
       "revenueRealizado": 2381,
       "netoRealizado": 1004.12,
-      "ganancia": 838.12,
+      "ganancia": 837.12,
       "sinCosto": {
         "viajes": 2,
         "usd": 231
@@ -424,19 +424,19 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 166.01,
-      "clicks": 61,
-      "impr": 2516,
+      "spend": 167.04,
+      "clicks": 64,
+      "impr": 2621,
       "conv": 11
     }
   ],
-  "hoy": "2026-12-07",
+  "hoy": "2026-12-08",
   "porRealizar": {
-    "viajes": 21,
-    "usd": 10168,
+    "viajes": 22,
+    "usd": 10216,
     "reservadosEsteMes": {
-      "viajes": 0,
-      "usd": 0
+      "viajes": 1,
+      "usd": 48
     }
   },
   "trips": [
@@ -7762,6 +7762,21 @@
     },
     {
       "mes": "Diciembre",
+      "route": "ASU-Formosa",
+      "cliente": "susana",
+      "pais": "RD",
+      "conductor": "",
+      "pago": 48,
+      "sena": 48,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 46.56,
+      "fechaReserva": "07/12/26",
+      "fechaSalida": "14/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
       "route": "AERO-Encarnacion-ASU",
       "cliente": "melissa",
       "pais": "Paraguay",
@@ -7868,7 +7883,8 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-07": 6,
+      "2026-12-08": 1,
+      "2026-12-07": 11,
       "2026-12-06": 7,
       "2026-12-05": 8,
       "2026-12-04": 13,
@@ -7909,7 +7925,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
-      "2026-12-07": 2,
+      "2026-12-07": 4,
       "2026-12-06": 1,
       "2026-12-05": 6,
       "2026-12-04": 8,
@@ -7924,7 +7940,8 @@
       "2025-12-29": 1,
       "2026-12-02": 1,
       "2026-12-05": 1,
-      "2026-12-06": 1
+      "2026-12-06": 1,
+      "2026-12-07": 1
     },
     "gads": {
       "2026-01-01": 19.99,
@@ -8254,7 +8271,8 @@
       "2026-12-04": 29.62,
       "2026-12-05": 7.73,
       "2026-12-06": 23.08,
-      "2026-12-07": 18.01
+      "2026-12-07": 19.04,
+      "2026-12-08": 0
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8370,7 +8388,7 @@
   "resenas": {
     "count": 98,
     "rating": 5,
-    "actualizado": "2026-12-07T20:10:01.685Z",
+    "actualizado": "2026-12-07T23:10:09.071Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8927,10 +8945,11 @@
       "2026-12-04": 25,
       "2026-12-05": 26,
       "2026-12-06": 19,
-      "2026-12-07": 12
+      "2026-12-07": 17,
+      "2026-12-08": 2
     },
     "monthly": {
-      "Diciembre": 152,
+      "Diciembre": 159,
       "Noviembre": 564,
       "Octubre": 510,
       "Septiembre": 213,
