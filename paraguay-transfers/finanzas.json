@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:20:14.938Z",
+ "generated": "2026-12-08T20:30:20.807Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 3080.1,
-  "stripePendiente": 717.95,
+  "stripePendiente": 766.2,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -99,6 +99,17 @@
    },
    "neto": 145,
    "acum": -1624.01
+  },
+  {
+   "fecha": "2026-12-08",
+   "in": 138.76,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Transferencia": 138.76
+   },
+   "neto": 138.76,
+   "acum": -1485.25
   }
  ],
  "movimientos": [
@@ -458,6 +469,14 @@
     "peajes": 0,
     "otros": 0
    }
+  },
+  {
+   "d": "2026-12-08",
+   "t": "in",
+   "usd": 138.76,
+   "fuente": "Transferencia",
+   "det": "MEDINA ROA, NOELIA (comprobante en GHL)",
+   "gs": 870000
   }
  ],
  "pnl": [
