@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T10:20:07.511Z",
+ "generated": "2026-12-09T14:30:31.449Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 3798.05,
-  "stripePendiente": 48.25,
+  "stripePendiente": 94.79,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -110,9 +110,27 @@
    },
    "neto": 138.76,
    "acum": -1485.25
+  },
+  {
+   "fecha": "2026-12-09",
+   "in": 49,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 49
+   },
+   "neto": 49,
+   "acum": -1436.25
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-09",
+   "t": "in",
+   "usd": 49,
+   "fuente": "Stripe",
+   "det": "Susan Gehringer"
+  },
   {
    "d": "2026-12-07",
    "t": "in",
@@ -572,10 +590,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 9,
-   "bruto": 869,
-   "comision": 37.28,
-   "pct": 4.29,
+   "cobros": 10,
+   "bruto": 918,
+   "comision": 39.74,
+   "pct": 4.33,
    "nota": "medido cobro por cobro"
   },
   {
