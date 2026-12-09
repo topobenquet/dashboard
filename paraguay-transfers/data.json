@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T10:21:06.356Z",
+  "generated": "2026-12-09T22:01:20.016Z",
   "lastSyncLabel": "9 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 82,
-      "reservas": 7,
-      "revenue": 1007.76,
-      "chofer": 1518.7,
+      "leads": 86,
+      "reservas": 8,
+      "revenue": 1056.76,
+      "chofer": 1580.31,
       "comb": 0,
       "peajes": 0,
-      "comision": 280.86,
+      "comision": 282.33,
       "reembolsos": 0,
       "otros": 0,
       "gAds": 169,
       "meta": 0,
-      "costoSheet": 650.53,
-      "gananciaSheet": 6140.66,
+      "costoSheet": 717.48,
+      "gananciaSheet": 6122.71,
       "leadsPy": 34,
       "ventasPy": 2,
-      "ventasExt": 4,
+      "ventasExt": 5,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 15,
-      "revenueRealizado": 2381,
-      "netoRealizado": 1004.12,
-      "ganancia": 835.12,
+      "viajesRealizados": 16,
+      "revenueRealizado": 2519,
+      "netoRealizado": 1072.5,
+      "ganancia": 903.5,
       "sinCosto": {
         "viajes": 2,
-        "usd": 231
+        "usd": 142
       }
     }
   ],
@@ -426,7 +426,7 @@
       "mes": "Diciembre",
       "spend": 168.81,
       "clicks": 68,
-      "impr": 3078,
+      "impr": 3361,
       "conv": 12
     }
   ],
@@ -7739,10 +7739,25 @@
       "pago": 138,
       "sena": 41,
       "restante": 97,
-      "choferCost": 0,
-      "neto": 133.86,
+      "choferCost": 61.61,
+      "neto": 68.38,
       "fechaReserva": "06/12/26",
       "fechaSalida": "07/12/26",
+      "estado": "realizado"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "ASU-AERO",
+      "cliente": "susan",
+      "pais": "Suiza",
+      "conductor": "Gustavo Pereira",
+      "pago": 49,
+      "sena": 49,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 47.53,
+      "fechaReserva": "09/12/26",
+      "fechaSalida": "09/12/26",
       "estado": "sinCosto"
     },
     {
@@ -7883,6 +7898,7 @@
   ],
   "daily": {
     "leads": {
+      "2026-12-09": 4,
       "2026-12-08": 10,
       "2026-12-07": 11,
       "2026-12-06": 7,
@@ -7942,6 +7958,7 @@
       "2026-12-02": 1,
       "2026-12-05": 1,
       "2026-12-06": 1,
+      "2026-12-09": 1,
       "2026-12-07": 1
     },
     "gads": {
@@ -8390,7 +8407,7 @@
   "resenas": {
     "count": 98,
     "rating": 5,
-    "actualizado": "2026-12-08T23:10:02.409Z",
+    "actualizado": "2026-12-09T20:10:12.254Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8801,6 +8818,11 @@
         "fecha": "2026-12-08",
         "count": 98,
         "rating": 5
+      },
+      {
+        "fecha": "2026-12-09",
+        "count": 98,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -8954,10 +8976,10 @@
       "2026-12-06": 19,
       "2026-12-07": 17,
       "2026-12-08": 20,
-      "2026-12-09": 3
+      "2026-12-09": 12
     },
     "monthly": {
-      "Diciembre": 180,
+      "Diciembre": 189,
       "Noviembre": 564,
       "Octubre": 510,
       "Septiembre": 213,
