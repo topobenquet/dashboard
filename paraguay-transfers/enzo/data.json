@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:30:25.627Z",
+ "generated": "2026-12-09T18:30:33.246Z",
  "hoy": "2026-12-09",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -63,9 +63,9 @@
    },
    "ticketsAltos": 0,
    "bonoTicket": 0,
-   "margen": 0.7506,
+   "margen": 0.627,
    "margenOk": true,
-   "sinCostos": 1,
+   "sinCostos": 0,
    "bonoAplica": true,
    "bonoTotal": 0,
    "total": 5.7,
@@ -84,7 +84,7 @@
      "ruta": "Aeropuerto Asunción → 1ero de Agosto 1355",
      "tipo": "Traslado",
      "monto": 138,
-     "margen": null,
+     "margen": 0.5,
      "alto": false,
      "saldo": 0
     },
