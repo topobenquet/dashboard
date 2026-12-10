@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:30:19.532Z",
+ "generated": "2026-12-10T20:30:12.142Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 3842.14,
-  "stripePendiente": 1666.86,
+  "stripeDisponible": 3764.14,
+  "stripePendiente": 1954.95,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -125,13 +125,15 @@
   {
    "fecha": "2026-12-10",
    "in": 293,
-   "out": 0,
-   "n": 2,
+   "out": 1049.48,
+   "n": 8,
    "porFuente": {
-    "Stripe": 293
+    "Stripe": 293,
+    "WhatsApp · Pagos": -1045.65,
+    "WhatsApp · Alfredo": -3.83
    },
-   "neto": 293,
-   "acum": -1090.93
+   "neto": -756.48,
+   "acum": -2140.41
   }
  ],
  "movimientos": [
@@ -521,6 +523,90 @@
    }
   },
   {
+   "d": "2026-12-10",
+   "t": "out",
+   "usd": 558.21,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Ruben: Traslado asu CDE sprinter",
+   "gs": 3500000,
+   "rub": {
+    "chofer": 558.21,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-10",
+   "t": "out",
+   "usd": 7.97,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Hugo: Ajuste de pago a hugo",
+   "gs": 50000,
+   "rub": {
+    "chofer": 7.97,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-10",
+   "t": "out",
+   "usd": 14.35,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Osmar: Pago transfer Liliana dia 10/12",
+   "gs": 90000,
+   "rub": {
+    "chofer": 14.35,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-10",
+   "t": "out",
+   "usd": 287.08,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Fatima: Pago a Antonio CDE por traslado de Laura cubillo dia 9,10, 11 y 12 de diciembre",
+   "gs": 1800000,
+   "rub": {
+    "chofer": 287.08,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-10",
+   "t": "out",
+   "usd": 3.83,
+   "fuente": "WhatsApp · Alfredo",
+   "det": "Alfredo: pago alfredo por estacionamiento por 3 horas dia 7/12",
+   "gs": 24000,
+   "rub": {
+    "chofer": 3.83,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-10",
+   "t": "out",
+   "usd": 178.04,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Osmar: Resumen de pago – Traslado Argentina → Chile",
+   "gs": 1116300,
+   "rub": {
+    "chofer": 178.04,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-08",
    "t": "in",
    "usd": 138.76,
@@ -790,7 +876,7 @@
   },
   {
    "nivel": "warn",
-   "texto": "$3,842 disponibles en Stripe sin girar."
+   "texto": "$3,764 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [
