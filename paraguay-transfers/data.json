@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T10:21:10.535Z",
+  "generated": "2026-12-10T22:01:06.377Z",
   "lastSyncLabel": "10 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 88,
-      "reservas": 9,
-      "revenue": 1109.08,
-      "chofer": 1580.31,
+      "leads": 93,
+      "reservas": 11,
+      "revenue": 1402.08,
+      "chofer": 2185.16,
       "comb": 0,
       "peajes": 0,
-      "comision": 283.91,
+      "comision": 308.39,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 169,
+      "gAds": 170,
       "meta": 0,
-      "costoSheet": 719.06,
-      "gananciaSheet": 6173.39,
-      "leadsPy": 34,
+      "costoSheet": 1349.66,
+      "gananciaSheet": 6358.78,
+      "leadsPy": 35,
       "ventasPy": 2,
-      "ventasExt": 6,
+      "ventasExt": 8,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 16,
-      "revenueRealizado": 2519,
-      "netoRealizado": 1072.5,
-      "ganancia": 903.5,
+      "viajesRealizados": 19,
+      "revenueRealizado": 2668.5,
+      "netoRealizado": 1145.15,
+      "ganancia": 975.15,
       "sinCosto": {
-        "viajes": 3,
-        "usd": 194.5
+        "viajes": 0,
+        "usd": 0
       }
     }
   ],
@@ -424,19 +424,19 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 169.06,
-      "clicks": 69,
-      "impr": 3481,
+      "spend": 170,
+      "clicks": 70,
+      "impr": 3749,
       "conv": 12
     }
   ],
   "hoy": "2026-12-10",
   "porRealizar": {
-    "viajes": 22,
-    "usd": 10216,
+    "viajes": 27,
+    "usd": 11574,
     "reservadosEsteMes": {
-      "viajes": 1,
-      "usd": 48
+      "viajes": 3,
+      "usd": 864
     }
   },
   "trips": [
@@ -6726,14 +6726,14 @@
       "estado": "porRealizar"
     },
     {
-      "mes": "Diciembre",
+      "mes": "Octubre",
       "route": "ASU-FOZ-Hotel.Loi",
       "cliente": "farooq sheikh",
       "pais": "USA",
       "conductor": "",
       "pago": 497,
       "sena": 149,
-      "restante": 0,
+      "restante": 348,
       "choferCost": 0,
       "neto": 482.09,
       "fechaReserva": "28/10/26",
@@ -7721,14 +7721,14 @@
       "cliente": "Nisla",
       "pais": "Paraguay",
       "conductor": "Alfredo Sánchez PT",
-      "pago": 93,
+      "pago": 48,
       "sena": 0,
-      "restante": 93,
-      "choferCost": 0,
+      "restante": 48,
+      "choferCost": 14.52,
       "neto": 0,
       "fechaReserva": "",
       "fechaSalida": "06/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -7754,26 +7754,56 @@
       "pago": 49,
       "sena": 49,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 47.53,
+      "choferCost": 11.29,
+      "neto": 36.24,
       "fechaReserva": "09/12/26",
       "fechaSalida": "09/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
       "route": "Hotel.Le-AERO",
       "cliente": "liliana",
       "pais": "Argentina",
-      "conductor": "",
+      "conductor": "Osmar Espinola",
       "pago": 52.5,
       "sena": 52.5,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 50.93,
+      "choferCost": 14.52,
+      "neto": 36.41,
       "fechaReserva": "09/12/26",
       "fechaSalida": "10/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "ASU-CDE",
+      "cliente": "maks",
+      "pais": "Ucrania",
+      "conductor": "Dario Centurion",
+      "pago": 747,
+      "sena": 224,
+      "restante": 0,
+      "choferCost": 564.52,
+      "neto": 160.07,
+      "fechaReserva": "10/12/26",
+      "fechaSalida": "11/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Asunción aeropuerto → Fernando de la Mora, Calle Nacunday 180",
+      "cliente": "bw",
+      "pais": "Alemania",
+      "conductor": "",
+      "pago": 69,
+      "sena": 69,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 66.93,
+      "fechaReserva": "10/12/26",
+      "fechaSalida": "12/12/26",
+      "estado": "porRealizar"
     },
     {
       "mes": "Diciembre",
@@ -7787,6 +7817,21 @@
       "choferCost": 0,
       "neto": 579.09,
       "fechaReserva": "06/11/26",
+      "fechaSalida": "13/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Asunción airport → Garden hill",
+      "cliente": "Nisla",
+      "pais": "Paraguay",
+      "conductor": "Alfredo Sánchez PT",
+      "pago": 45,
+      "sena": 0,
+      "restante": 45,
+      "choferCost": 0,
+      "neto": 0,
+      "fechaReserva": "",
       "fechaSalida": "13/12/26",
       "estado": "porRealizar"
     },
@@ -7833,6 +7878,36 @@
       "neto": 0,
       "fechaReserva": "20/11/26",
       "fechaSalida": "21/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "ASU-FOZ",
+      "cliente": "joann",
+      "pais": "USA",
+      "conductor": "",
+      "pago": 0,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 0,
+      "fechaReserva": "13/10/26",
+      "fechaSalida": "25/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "FOZ-Hotel.Loi",
+      "cliente": "farooq sheikh",
+      "pais": "USA",
+      "conductor": "",
+      "pago": 497,
+      "sena": 149,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 482.09,
+      "fechaReserva": "28/10/26",
+      "fechaSalida": "26/12/26",
       "estado": "porRealizar"
     },
     {
@@ -7913,6 +7988,7 @@
   ],
   "daily": {
     "leads": {
+      "2026-12-10": 5,
       "2026-12-09": 6,
       "2026-12-08": 10,
       "2026-12-07": 11,
@@ -7956,6 +8032,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
+      "2026-12-10": 1,
       "2026-12-08": 2,
       "2026-12-07": 4,
       "2026-12-06": 1,
@@ -7974,6 +8051,7 @@
       "2026-12-05": 1,
       "2026-12-06": 1,
       "2026-12-09": 2,
+      "2026-12-10": 2,
       "2026-12-07": 1
     },
     "gads": {
@@ -8307,7 +8385,7 @@
       "2026-12-07": 19.04,
       "2026-12-08": 1.78,
       "2026-12-09": 0.25,
-      "2026-12-10": 0
+      "2026-12-10": 0.94
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8423,7 +8501,7 @@
   "resenas": {
     "count": 98,
     "rating": 5,
-    "actualizado": "2026-12-09T23:10:29.842Z",
+    "actualizado": "2026-12-10T20:10:27.382Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8837,6 +8915,11 @@
       },
       {
         "fecha": "2026-12-09",
+        "count": 98,
+        "rating": 5
+      },
+      {
+        "fecha": "2026-12-10",
         "count": 98,
         "rating": 5
       }
