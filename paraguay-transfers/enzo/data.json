@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T14:30:03.600Z",
+ "generated": "2026-12-10T16:30:13.969Z",
  "hoy": "2026-12-10",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,33 +50,48 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 10,
-   "ventas": 2,
-   "facturacion": 285,
-   "proyeccion": 883.5,
-   "base": 5.7,
+   "ventas": 3,
+   "facturacion": 354,
+   "proyeccion": 1097.4,
+   "base": 7.08,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 17715,
+    "falta": 17646,
     "bono": 100
    },
    "ticketsAltos": 0,
    "bonoTicket": 0,
    "margen": 0.627,
    "margenOk": true,
-   "sinCostos": 0,
+   "sinCostos": 1,
    "bonoAplica": true,
    "bonoTotal": 0,
-   "total": 5.7,
+   "total": 7.08,
    "pendienteCobro": 0,
    "semanas": [
     {
      "lunes": "2026-11-30",
      "monto": 285
+    },
+    {
+     "lunes": "2026-12-07",
+     "monto": 69
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-10",
+     "salida": "2026-12-12",
+     "cliente": "bw",
+     "ruta": "Asunción aeropuerto → Fernando de la Mora, Calle Nacunday 18",
+     "tipo": "Traslado",
+     "monto": 69,
+     "margen": null,
+     "alto": false,
+     "saldo": 0
+    },
     {
      "reserva": "2026-12-06",
      "salida": "2026-12-07",
@@ -883,9 +898,9 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 2,
-   "facturacion": 285,
-   "comision": 5.7,
+   "ventas": 3,
+   "facturacion": 354,
+   "comision": 7.08,
    "pendienteCobro": 0,
    "detalle": [
     {
@@ -906,6 +921,16 @@
      "tipo": "Traslado",
      "monto": 138,
      "comision": 2.76,
+     "saldo": 0
+    },
+    {
+     "reserva": "2026-12-10",
+     "salida": "2026-12-12",
+     "cliente": "bw",
+     "ruta": "Asunción aeropuerto → Fernando de la Mora, Calle Nacunday 18",
+     "tipo": "Traslado",
+     "monto": 69,
+     "comision": 1.38,
      "saldo": 0
     }
    ]
