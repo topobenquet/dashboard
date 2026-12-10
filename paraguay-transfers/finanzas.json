@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T22:00:16.957Z",
+ "generated": "2026-12-10T00:30:07.281Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 3798.05,
-  "stripePendiente": 670.97,
+  "stripeDisponible": 3846.3,
+  "stripePendiente": 671.92,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -113,17 +113,24 @@
   },
   {
    "fecha": "2026-12-09",
-   "in": 49,
+   "in": 101.32,
    "out": 0,
-   "n": 1,
+   "n": 2,
    "porFuente": {
-    "Stripe": 49
+    "Stripe": 101.32
    },
-   "neto": 49,
-   "acum": -1436.25
+   "neto": 101.32,
+   "acum": -1383.93
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-09",
+   "t": "in",
+   "usd": 52.32,
+   "fuente": "Stripe",
+   "det": "Liliana Sanz"
+  },
   {
    "d": "2026-12-09",
    "t": "in",
@@ -590,10 +597,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 10,
-   "bruto": 918,
-   "comision": 39.74,
-   "pct": 4.33,
+   "cobros": 11,
+   "bruto": 970.32,
+   "comision": 42.86,
+   "pct": 4.42,
    "nota": "medido cobro por cobro"
   },
   {
@@ -758,7 +765,7 @@
   },
   {
    "nivel": "warn",
-   "texto": "$3,798 disponibles en Stripe sin girar."
+   "texto": "$3,846 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [
