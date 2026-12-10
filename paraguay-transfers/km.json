@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T23:10:29.687Z",
+ "generated": "2026-12-10T00:40:12.419Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -2819,6 +2819,13 @@
   }
  ],
  "alertas": [
+  {
+   "key": "sinkm:Gustavo:2026-12-09:ASU-AERO",
+   "nivel": "grupo",
+   "texto": "🚐 Gustavo, no encontré las fotos del km de INICIO y FINAL del traslado ASU-AERO del 09/12. Mandalas con el número escrito, por favor.",
+   "ts": 1796871599,
+   "fecha": "2026-12-09"
+  },
   {
    "key": "desvio:H1:104613",
    "nivel": "juan",
