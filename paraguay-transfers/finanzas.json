@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:30:08.996Z",
+ "generated": "2026-12-11T20:30:10.989Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 4384.78,
-  "stripePendiente": 1055.32,
+  "stripePendiente": 1412.19,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -134,6 +134,19 @@
    },
    "neto": -756.48,
    "acum": -2140.41
+  },
+  {
+   "fecha": "2026-12-11",
+   "in": 306.51,
+   "out": 458.1,
+   "n": 4,
+   "porFuente": {
+    "WhatsApp · Alfredo": -21.05,
+    "WhatsApp · Pagos": -437.05,
+    "Transferencia": 306.51
+   },
+   "neto": -151.59,
+   "acum": -2292
   }
  ],
  "movimientos": [
@@ -607,12 +620,62 @@
    }
   },
   {
+   "d": "2026-12-11",
+   "t": "out",
+   "usd": 21.05,
+   "fuente": "WhatsApp · Alfredo",
+   "det": "Alfredo: Transfer aeropuerto Fernando",
+   "gs": 132000,
+   "rub": {
+    "chofer": 21.05,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-11",
+   "t": "out",
+   "usd": 35.89,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Gabriel: pagado la seña",
+   "gs": 225000,
+   "rub": {
+    "chofer": 35.89,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-11",
+   "t": "out",
+   "usd": 401.16,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Osmar: ⚠️se pago solo el 50% el resto se pagara luego",
+   "gs": 2515300,
+   "rub": {
+    "chofer": 401.16,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-08",
    "t": "in",
    "usd": 138.76,
    "fuente": "Transferencia",
    "det": "MEDINA ROA, NOELIA (comprobante en GHL)",
    "gs": 870000
+  },
+  {
+   "d": "2026-12-11",
+   "t": "in",
+   "usd": 306.51,
+   "fuente": "Transferencia",
+   "det": "TERMINALES PORTUARIAS S.A. (comprobante en GHL)",
+   "gs": 1921798
   }
  ],
  "pnl": [
@@ -886,6 +949,14 @@
    "gs": 24000,
    "usd": 3.83,
    "concepto": "Hoy el parking alcanzó por el tempo ... Fueron de yro de las",
+   "motivo": "mencionado en el chat, sin comprobante"
+  },
+  {
+   "fecha": "2026-12-11",
+   "grupo": "Alfredo",
+   "gs": 8000,
+   "usd": 1.28,
+   "concepto": "parking si no me pasó una hora esperando...",
    "motivo": "mencionado en el chat, sin comprobante"
   }
  ],
