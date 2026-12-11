@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T22:01:40.405Z",
-  "lastSyncLabel": "10 Dic 2026",
+  "generated": "2026-12-11T10:21:35.418Z",
+  "lastSyncLabel": "11 Dic 2026",
   "year": 2026,
   "currentMonth": "Diciembre",
   "account": {
@@ -334,22 +334,22 @@
     {
       "mes": "Diciembre",
       "ym": "2026-12",
-      "spend": 2022.4,
-      "clicks": 732,
-      "impr": 5835,
+      "spend": 2071.66,
+      "clicks": 756,
+      "impr": 6044,
       "actions": {
-        "Calls from ads": 14,
-        "Chat Lead": 185,
+        "Calls from ads": 15,
+        "Chat Lead": 197,
         "Clicks to call": 6,
-        "Get a Callback": 213,
+        "Get a Callback": 228,
         "Local actions - Directions": 5,
         "Local actions - Website visits": 4,
         "MAP referral pending": 15,
         "Not Qualified/Not Interested": 16,
         "Local actions - Other engagements": 2,
-        "Number Pool Calls": 2
+        "Number Pool Calls": 3
       },
-      "contacto": 420,
+      "contacto": 449,
       "descartados": 16,
       "assessment": 0,
       "pipeline": 15,
@@ -6276,13 +6276,13 @@
       "actions": {
         "Calls from ads": 3,
         "Chat Lead": 20,
-        "Get a Callback": 20,
+        "Get a Callback": 20.01,
         "Local actions - Other engagements": 1,
         "MAP referral pending": 2.01,
         "Not Qualified/Not Interested": 2,
         "Number Pool Calls": 1
       },
-      "contacto": 44,
+      "contacto": 44.01,
       "descartados": 2,
       "assessment": 0,
       "pipeline": 2.01,
@@ -6314,12 +6314,12 @@
       "actions": {
         "Calls from ads": 1,
         "Chat Lead": 25,
-        "Get a Callback": 35.99,
+        "Get a Callback": 36.99,
         "Local actions - Website visits": 2,
         "MAP referral pending": 2.99,
         "Not Qualified/Not Interested": 2
       },
-      "contacto": 61.99,
+      "contacto": 62.99,
       "descartados": 2,
       "assessment": 0,
       "pipeline": 2.99,
@@ -6417,16 +6417,31 @@
       "leads": 0
     },
     "2026-12-10": {
-      "spend": 179.9,
-      "clicks": 70,
-      "impr": 609,
+      "spend": 226.96,
+      "clicks": 93,
+      "impr": 803,
       "actions": {
-        "Calls from ads": 2,
-        "Chat Lead": 12,
-        "Get a Callback": 13,
-        "Number Pool Calls": 0.98
+        "Calls from ads": 3,
+        "Chat Lead": 23,
+        "Get a Callback": 24.99,
+        "Number Pool Calls": 1.98
       },
-      "contacto": 27.98,
+      "contacto": 52.97,
+      "descartados": 0,
+      "assessment": 0,
+      "pipeline": 0,
+      "admit": 0,
+      "leads": 0
+    },
+    "2026-12-11": {
+      "spend": 2.2,
+      "clicks": 1,
+      "impr": 15,
+      "actions": {
+        "Chat Lead": 1,
+        "Get a Callback": 2
+      },
+      "contacto": 3,
       "descartados": 0,
       "assessment": 0,
       "pipeline": 0,
@@ -6439,10 +6454,10 @@
       "name": "Search Campaign Maryland",
       "status": "ENABLED",
       "tipo": "SEARCH",
-      "spend": 1453.83,
-      "clicks": 454,
-      "impr": 3660,
-      "contacto": 257,
+      "spend": 1456.14,
+      "clicks": 455,
+      "impr": 3678,
+      "contacto": 270,
       "descartados": 7,
       "assessment": 0,
       "pipeline": 10,
@@ -6453,10 +6468,10 @@
       "name": "Search Campaign Maryland (evenings/weekends)",
       "status": "ENABLED",
       "tipo": "SEARCH",
-      "spend": 568.56,
-      "clicks": 278,
-      "impr": 2175,
-      "contacto": 163,
+      "spend": 615.51,
+      "clicks": 301,
+      "impr": 2366,
+      "contacto": 179,
       "descartados": 9,
       "assessment": 0,
       "pipeline": 5,
@@ -6659,26 +6674,31 @@
       {
         "name": "Search Campaign Maryland",
         "status": "ENABLED",
-        "spend": 1453.83,
-        "clicks": 454,
-        "impr": 3660
+        "spend": 1456.14,
+        "clicks": 455,
+        "impr": 3678
       },
       {
         "name": "Search Campaign Maryland (evenings/weekends)",
         "status": "ENABLED",
-        "spend": 568.56,
-        "clicks": 278,
-        "impr": 2175
+        "spend": 615.51,
+        "clicks": 301,
+        "impr": 2366
       }
     ]
   },
   "crm": {
     "source": "GHL",
     "daily": {
+      "2026-12-11": {
+        "contacts": 5,
+        "paid": 5,
+        "opps": 5
+      },
       "2026-12-10": {
-        "contacts": 13,
-        "paid": 13,
-        "opps": 13
+        "contacts": 14,
+        "paid": 14,
+        "opps": 14
       },
       "2026-12-09": {
         "contacts": 13,
@@ -8455,14 +8475,14 @@
       },
       {
         "ym": "2026-12",
-        "contacts": 131,
-        "paid": 125,
-        "opps": 125
+        "contacts": 137,
+        "paid": 131,
+        "opps": 131
       }
     ],
     "stages": {
       "2026-12": {
-        "New Leads": 125
+        "New Leads": 131
       },
       "2026-11": {
         "New Leads": 326
@@ -8542,7 +8562,7 @@
       "POS Developed",
       "Not Qualified/Not Interested"
     ],
-    "lastContact": "2026-12-10",
+    "lastContact": "2026-12-11",
     "totals": {
       "contactos": 3000,
       "opps": 3000,
@@ -8730,7 +8750,7 @@
       },
       {
         "ym": "2026-12",
-        "items": 129,
+        "items": 135,
         "assessments": 7,
         "cohortAssessed": 0
       }
@@ -8804,7 +8824,7 @@
         "Not qualified/not interested": 27,
         "Additional information needed": 60,
         "MAP referral pending": 20,
-        "New Leads": 22
+        "New Leads": 28
       }
     },
     "passed": {
@@ -8899,7 +8919,7 @@
         "Not qualified/not interested": 28,
         "Additional information needed": 74,
         "MAP referral pending": 29,
-        "New Leads": 24
+        "New Leads": 30
       }
     },
     "stageOrder": [
@@ -8913,8 +8933,8 @@
       "Not qualified/not interested"
     ],
     "totals": {
-      "items": 2334,
-      "paid": 1990,
+      "items": 2341,
+      "paid": 1996,
       "logs": 4783
     }
   }
