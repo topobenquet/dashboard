@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T10:21:07.506Z",
+  "generated": "2026-12-11T22:01:39.543Z",
   "lastSyncLabel": "11 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -316,9 +316,9 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 94,
+      "leads": 97,
       "reservas": 11,
-      "revenue": 1402.08,
+      "revenue": 1708.59,
       "chofer": 2185.16,
       "comb": 0,
       "peajes": 0,
@@ -327,8 +327,8 @@
       "otros": 0,
       "gAds": 170,
       "meta": 0,
-      "costoSheet": 1349.66,
-      "gananciaSheet": 6357.84,
+      "costoSheet": 1376.57,
+      "gananciaSheet": 7227.93,
       "leadsPy": 36,
       "ventasPy": 2,
       "ventasExt": 8,
@@ -424,16 +424,16 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 170,
-      "clicks": 70,
-      "impr": 3932,
+      "spend": 170.31,
+      "clicks": 72,
+      "impr": 4181,
       "conv": 12
     }
   ],
   "hoy": "2026-12-11",
   "porRealizar": {
-    "viajes": 26,
-    "usd": 10827,
+    "viajes": 27,
+    "usd": 11724,
     "reservadosEsteMes": {
       "viajes": 2,
       "usd": 117
@@ -917,21 +917,6 @@
       "choferCost": 0,
       "neto": 90.21,
       "fechaReserva": "28/11/26",
-      "fechaSalida": "",
-      "estado": "sinFecha"
-    },
-    {
-      "mes": "Diciembre",
-      "route": "ASU-FOZ",
-      "cliente": "jose fernandez",
-      "pais": "USA",
-      "conductor": "",
-      "pago": 897,
-      "sena": 269,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 870.09,
-      "fechaReserva": "06/11/26",
       "fechaSalida": "",
       "estado": "sinFecha"
     },
@@ -7783,7 +7768,7 @@
       "conductor": "Dario Centurion",
       "pago": 747,
       "sena": 224,
-      "restante": 0,
+      "restante": 523,
       "choferCost": 564.52,
       "neto": 160.07,
       "fechaReserva": "10/12/26",
@@ -7795,7 +7780,7 @@
       "route": "Asunción aeropuerto → Fernando de la Mora, Calle Nacunday 180",
       "cliente": "bw",
       "pais": "Alemania",
-      "conductor": "",
+      "conductor": "Alfredo Sánchez PT",
       "pago": 69,
       "sena": 69,
       "restante": 0,
@@ -7816,6 +7801,21 @@
       "restante": 0,
       "choferCost": 0,
       "neto": 579.09,
+      "fechaReserva": "06/11/26",
+      "fechaSalida": "13/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "ASU-FOZ",
+      "cliente": "jose fernandez",
+      "pais": "USA",
+      "conductor": "",
+      "pago": 897,
+      "sena": 269,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 870.09,
       "fechaReserva": "06/11/26",
       "fechaSalida": "13/12/26",
       "estado": "porRealizar"
@@ -7988,6 +7988,7 @@
   ],
   "daily": {
     "leads": {
+      "2026-12-11": 3,
       "2026-12-10": 6,
       "2026-12-09": 6,
       "2026-12-08": 10,
@@ -8386,7 +8387,7 @@
       "2026-12-08": 1.78,
       "2026-12-09": 0.25,
       "2026-12-10": 0.94,
-      "2026-12-11": 0
+      "2026-12-11": 0.31
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8502,7 +8503,7 @@
   "resenas": {
     "count": 98,
     "rating": 5,
-    "actualizado": "2026-12-10T23:10:04.704Z",
+    "actualizado": "2026-12-11T20:10:12.062Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8921,6 +8922,11 @@
       },
       {
         "fecha": "2026-12-10",
+        "count": 98,
+        "rating": 5
+      },
+      {
+        "fecha": "2026-12-11",
         "count": 98,
         "rating": 5
       }
