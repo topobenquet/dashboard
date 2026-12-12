@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T12:30:08.384Z",
+ "generated": "2026-12-12T16:30:35.809Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -152,13 +152,14 @@
   {
    "fecha": "2026-12-12",
    "in": 273,
-   "out": 0,
-   "n": 2,
+   "out": 57.74,
+   "n": 3,
    "porFuente": {
-    "Stripe": 273
+    "Stripe": 273,
+    "WhatsApp · Pagos": -57.74
    },
-   "neto": 273,
-   "acum": -1674.33
+   "neto": 215.26,
+   "acum": -1732.07
   }
  ],
  "movimientos": [
@@ -703,6 +704,20 @@
    "gs": 140000,
    "rub": {
     "chofer": 22.33,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-12",
+   "t": "out",
+   "usd": 57.74,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Ruben: pago sprinter",
+   "gs": 362000,
+   "rub": {
+    "chofer": 57.74,
     "comb": 0,
     "peajes": 0,
     "otros": 0
