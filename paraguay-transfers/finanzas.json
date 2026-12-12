@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:20:06.940Z",
+ "generated": "2026-12-12T12:30:08.384Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 4384.78,
-  "stripePendiente": 1809.28,
+  "stripePendiente": 2023.12,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -151,17 +151,24 @@
   },
   {
    "fecha": "2026-12-12",
-   "in": 49,
+   "in": 273,
    "out": 0,
-   "n": 1,
+   "n": 2,
    "porFuente": {
-    "Stripe": 49
+    "Stripe": 273
    },
-   "neto": 49,
-   "acum": -1898.33
+   "neto": 273,
+   "acum": -1674.33
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-12",
+   "t": "in",
+   "usd": 224,
+   "fuente": "Stripe",
+   "det": "Traslado privado Paraguay Transfers (link fijo USD 224)"
+  },
   {
    "d": "2026-12-12",
    "t": "in",
@@ -811,10 +818,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 15,
-   "bruto": 1679.32,
-   "comision": 75.27,
-   "pct": 4.48,
+   "cobros": 16,
+   "bruto": 1903.32,
+   "comision": 85.43,
+   "pct": 4.49,
    "nota": "medido cobro por cobro"
   },
   {
