@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T16:30:35.809Z",
+ "generated": "2026-12-12T18:30:36.365Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 4384.78,
-  "stripePendiente": 2023.12,
+  "stripeDisponible": 4336.78,
+  "stripePendiente": 2270.13,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -91,14 +91,14 @@
   },
   {
    "fecha": "2026-12-07",
-   "in": 145,
+   "in": 97,
    "out": 0,
-   "n": 2,
+   "n": 1,
    "porFuente": {
-    "Stripe": 145
+    "Stripe": 97
    },
-   "neto": 145,
-   "acum": -1624.01
+   "neto": 97,
+   "acum": -1672.01
   },
   {
    "fecha": "2026-12-08",
@@ -109,7 +109,7 @@
     "Transferencia": 138.76
    },
    "neto": 138.76,
-   "acum": -1485.25
+   "acum": -1533.25
   },
   {
    "fecha": "2026-12-09",
@@ -120,7 +120,7 @@
     "Stripe": 101.32
    },
    "neto": 101.32,
-   "acum": -1383.93
+   "acum": -1431.93
   },
   {
    "fecha": "2026-12-10",
@@ -133,7 +133,7 @@
     "WhatsApp · Alfredo": -3.83
    },
    "neto": -756.48,
-   "acum": -2140.41
+   "acum": -2188.41
   },
   {
    "fecha": "2026-12-11",
@@ -147,7 +147,7 @@
     "Transferencia": 306.51
    },
    "neto": 193.08,
-   "acum": -1947.33
+   "acum": -1995.33
   },
   {
    "fecha": "2026-12-12",
@@ -159,7 +159,7 @@
     "WhatsApp · Pagos": -57.74
    },
    "neto": 215.26,
-   "acum": -1732.07
+   "acum": -1780.07
   }
  ],
  "movimientos": [
@@ -211,13 +211,6 @@
    "usd": 49,
    "fuente": "Stripe",
    "det": "Susan Gehringer"
-  },
-  {
-   "d": "2026-12-07",
-   "t": "in",
-   "usd": 48,
-   "fuente": "Stripe",
-   "det": "Susana Triviño"
   },
   {
    "d": "2026-12-07",
@@ -833,10 +826,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 16,
-   "bruto": 1903.32,
-   "comision": 85.43,
-   "pct": 4.49,
+   "cobros": 15,
+   "bruto": 1855.32,
+   "comision": 83.74,
+   "pct": 4.51,
    "nota": "medido cobro por cobro"
   },
   {
@@ -1001,7 +994,7 @@
   },
   {
    "nivel": "warn",
-   "texto": "$4,385 disponibles en Stripe sin girar."
+   "texto": "$4,337 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [
