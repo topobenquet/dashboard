@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:30:30.873Z",
+ "generated": "2026-12-12T22:02:23.116Z",
  "hoy": "2026-12-12",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,25 +50,25 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 12,
-   "ventas": 4,
-   "facturacion": 721,
-   "proyeccion": 1862.58,
-   "base": 14.42,
+   "ventas": 5,
+   "facturacion": 1468,
+   "proyeccion": 3792.33,
+   "base": 29.36,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 17279,
+    "falta": 16532,
     "bono": 100
    },
-   "ticketsAltos": 1,
-   "bonoTicket": 10,
-   "margen": 0.627,
+   "ticketsAltos": 2,
+   "bonoTicket": 20,
+   "margen": 0.6356,
    "margenOk": true,
    "sinCostos": 2,
    "bonoAplica": true,
-   "bonoTotal": 10,
-   "total": 24.42,
+   "bonoTotal": 20,
+   "total": 49.36,
    "pendienteCobro": 0,
    "semanas": [
     {
@@ -77,10 +77,21 @@
     },
     {
      "lunes": "2026-12-07",
-     "monto": 436
+     "monto": 1183
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-12",
+     "salida": "2026-12-12",
+     "cliente": "maks",
+     "ruta": "ASU-CDE",
+     "tipo": "Traslado",
+     "monto": 747,
+     "margen": null,
+     "alto": true,
+     "saldo": 0
+    },
     {
      "reserva": "2026-12-11",
      "salida": "2026-12-15",
@@ -99,7 +110,7 @@
      "ruta": "Asunción aeropuerto → Fernando de la Mora, Calle Nacunday 18",
      "tipo": "Traslado",
      "monto": 69,
-     "margen": null,
+     "margen": 0.67,
      "alto": false,
      "saldo": 0
     },
@@ -909,9 +920,9 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 4,
-   "facturacion": 721,
-   "comision": 14.42,
+   "ventas": 5,
+   "facturacion": 1468,
+   "comision": 29.36,
    "pendienteCobro": 0,
    "detalle": [
     {
@@ -952,6 +963,16 @@
      "tipo": "Traslado",
      "monto": 367,
      "comision": 7.34,
+     "saldo": 0
+    },
+    {
+     "reserva": "2026-12-12",
+     "salida": "2026-12-12",
+     "cliente": "maks",
+     "ruta": "ASU-CDE",
+     "tipo": "Traslado",
+     "monto": 747,
+     "comision": 14.94,
      "saldo": 0
     }
    ]
