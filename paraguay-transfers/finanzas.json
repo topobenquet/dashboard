@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T22:00:33.107Z",
+ "generated": "2026-12-12T00:30:20.993Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 4384.78,
-  "stripePendiente": 1412.19,
+  "stripePendiente": 1762.74,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -137,19 +137,27 @@
   },
   {
    "fecha": "2026-12-11",
-   "in": 306.51,
-   "out": 458.1,
-   "n": 4,
+   "in": 673.51,
+   "out": 480.43,
+   "n": 6,
    "porFuente": {
+    "Stripe": 367,
     "WhatsApp · Alfredo": -21.05,
-    "WhatsApp · Pagos": -437.05,
+    "WhatsApp · Pagos": -459.38,
     "Transferencia": 306.51
    },
-   "neto": -151.59,
-   "acum": -2292
+   "neto": 193.08,
+   "acum": -1947.33
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-11",
+   "t": "in",
+   "usd": 367,
+   "fuente": "Stripe",
+   "det": "Lucio Tortosa"
+  },
   {
    "d": "2026-12-10",
    "t": "in",
@@ -662,6 +670,20 @@
    }
   },
   {
+   "d": "2026-12-11",
+   "t": "out",
+   "usd": 22.33,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Luis: Transferencia local a beneficiario",
+   "gs": 140000,
+   "rub": {
+    "chofer": 22.33,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-08",
    "t": "in",
    "usd": 138.76,
@@ -771,10 +793,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 13,
-   "bruto": 1263.32,
-   "comision": 56.36,
-   "pct": 4.46,
+   "cobros": 14,
+   "bruto": 1630.32,
+   "comision": 72.81,
+   "pct": 4.47,
    "nota": "medido cobro por cobro"
   },
   {
