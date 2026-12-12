@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:21:39.532Z",
+ "generated": "2026-12-12T00:30:13.759Z",
  "hoy": "2026-12-11",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,25 +50,25 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 11,
-   "ventas": 3,
-   "facturacion": 354,
-   "proyeccion": 997.64,
-   "base": 7.08,
+   "ventas": 4,
+   "facturacion": 721,
+   "proyeccion": 2031.91,
+   "base": 14.42,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 17646,
+    "falta": 17279,
     "bono": 100
    },
-   "ticketsAltos": 0,
-   "bonoTicket": 0,
+   "ticketsAltos": 1,
+   "bonoTicket": 10,
    "margen": 0.627,
    "margenOk": true,
-   "sinCostos": 1,
+   "sinCostos": 2,
    "bonoAplica": true,
-   "bonoTotal": 0,
-   "total": 7.08,
+   "bonoTotal": 10,
+   "total": 24.42,
    "pendienteCobro": 0,
    "semanas": [
     {
@@ -77,10 +77,21 @@
     },
     {
      "lunes": "2026-12-07",
-     "monto": 69
+     "monto": 436
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-11",
+     "salida": "2026-12-15",
+     "cliente": "gisselle",
+     "ruta": "AERO-Hotel./",
+     "tipo": "Traslado",
+     "monto": 367,
+     "margen": null,
+     "alto": true,
+     "saldo": 0
+    },
     {
      "reserva": "2026-12-10",
      "salida": "2026-12-12",
@@ -898,9 +909,9 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 3,
-   "facturacion": 354,
-   "comision": 7.08,
+   "ventas": 4,
+   "facturacion": 721,
+   "comision": 14.42,
    "pendienteCobro": 0,
    "detalle": [
     {
@@ -931,6 +942,16 @@
      "tipo": "Traslado",
      "monto": 69,
      "comision": 1.38,
+     "saldo": 0
+    },
+    {
+     "reserva": "2026-12-11",
+     "salida": "2026-12-15",
+     "cliente": "gisselle",
+     "ruta": "AERO-Hotel./",
+     "tipo": "Traslado",
+     "monto": 367,
+     "comision": 7.34,
      "saldo": 0
     }
    ]
