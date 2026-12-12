@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T22:01:39.543Z",
-  "lastSyncLabel": "11 Dic 2026",
+  "generated": "2026-12-12T10:20:58.759Z",
+  "lastSyncLabel": "12 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
     {
@@ -316,21 +316,21 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 97,
-      "reservas": 11,
-      "revenue": 1708.59,
+      "leads": 102,
+      "reservas": 12,
+      "revenue": 2124.59,
       "chofer": 2185.16,
       "comb": 0,
       "peajes": 0,
-      "comision": 308.39,
+      "comision": 319.4,
       "reembolsos": 0,
       "otros": 0,
       "gAds": 170,
       "meta": 0,
-      "costoSheet": 1376.57,
-      "gananciaSheet": 7227.93,
-      "leadsPy": 36,
-      "ventasPy": 2,
+      "costoSheet": 1387.58,
+      "gananciaSheet": 7583.61,
+      "leadsPy": 38,
+      "ventasPy": 3,
       "ventasExt": 8,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
@@ -339,8 +339,8 @@
       "netoRealizado": 1305.22,
       "ganancia": 1135.22,
       "sinCosto": {
-        "viajes": 0,
-        "usd": 0
+        "viajes": 1,
+        "usd": 69
       }
     }
   ],
@@ -426,17 +426,17 @@
       "mes": "Diciembre",
       "spend": 170.31,
       "clicks": 72,
-      "impr": 4181,
+      "impr": 4301,
       "conv": 12
     }
   ],
-  "hoy": "2026-12-11",
+  "hoy": "2026-12-12",
   "porRealizar": {
     "viajes": 27,
-    "usd": 11724,
+    "usd": 12022,
     "reservadosEsteMes": {
       "viajes": 2,
-      "usd": 117
+      "usd": 415
     }
   },
   "trips": [
@@ -7420,7 +7420,7 @@
       "route": "Asunción → Aero",
       "cliente": "sean",
       "pais": "USA",
-      "conductor": "Gustavo Pereira",
+      "conductor": "Luis Vásquez",
       "pago": 54,
       "sena": 54,
       "restante": 0,
@@ -7735,7 +7735,7 @@
       "route": "ASU-AERO",
       "cliente": "susan",
       "pais": "Suiza",
-      "conductor": "Gustavo Pereira",
+      "conductor": "Luis Vásquez",
       "pago": 49,
       "sena": 49,
       "restante": 0,
@@ -7783,12 +7783,12 @@
       "conductor": "Alfredo Sánchez PT",
       "pago": 69,
       "sena": 69,
-      "restante": 0,
+      "restante": 49,
       "choferCost": 0,
       "neto": 66.93,
       "fechaReserva": "10/12/26",
       "fechaSalida": "12/12/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -7848,6 +7848,21 @@
       "neto": 46.56,
       "fechaReserva": "07/12/26",
       "fechaSalida": "14/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "AERO-Hotel./",
+      "cliente": "gisselle",
+      "pais": "Paraguay",
+      "conductor": "",
+      "pago": 367,
+      "sena": 367,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 355.99,
+      "fechaReserva": "11/12/26",
+      "fechaSalida": "15/12/26",
       "estado": "porRealizar"
     },
     {
@@ -7988,7 +8003,8 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-11": 3,
+      "2026-12-12": 1,
+      "2026-12-11": 7,
       "2026-12-10": 6,
       "2026-12-09": 6,
       "2026-12-08": 10,
@@ -8033,6 +8049,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
+      "2026-12-11": 2,
       "2026-12-10": 2,
       "2026-12-08": 2,
       "2026-12-07": 4,
@@ -8053,7 +8070,8 @@
       "2026-12-06": 1,
       "2026-12-09": 2,
       "2026-12-10": 2,
-      "2026-12-07": 1
+      "2026-12-07": 1,
+      "2026-12-11": 1
     },
     "gads": {
       "2026-01-01": 19.99,
@@ -8387,7 +8405,8 @@
       "2026-12-08": 1.78,
       "2026-12-09": 0.25,
       "2026-12-10": 0.94,
-      "2026-12-11": 0.31
+      "2026-12-11": 0.31,
+      "2026-12-12": 0
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8503,7 +8522,7 @@
   "resenas": {
     "count": 98,
     "rating": 5,
-    "actualizado": "2026-12-11T20:10:12.062Z",
+    "actualizado": "2026-12-11T23:10:12.452Z",
     "historia": [
       {
         "fecha": "2026-09-18",

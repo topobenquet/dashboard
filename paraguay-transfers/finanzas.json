@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-12T00:30:20.993Z",
+ "generated": "2026-12-12T10:20:06.940Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
  "mesLabel": "Diciembre 2026",
  "saldos": {
-  "fecha": "2026-12-11",
+  "fecha": "2026-12-12",
   "itauGs": 43605,
   "uenoGs": 4673836,
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 4384.78,
-  "stripePendiente": 1762.74,
+  "stripePendiente": 1809.28,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -148,9 +148,27 @@
    },
    "neto": 193.08,
    "acum": -1947.33
+  },
+  {
+   "fecha": "2026-12-12",
+   "in": 49,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 49
+   },
+   "neto": 49,
+   "acum": -1898.33
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-12",
+   "t": "in",
+   "usd": 49,
+   "fuente": "Stripe",
+   "det": "Bastian Wieser"
+  },
   {
    "d": "2026-12-11",
    "t": "in",
@@ -793,10 +811,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 14,
-   "bruto": 1630.32,
-   "comision": 72.81,
-   "pct": 4.47,
+   "cobros": 15,
+   "bruto": 1679.32,
+   "comision": 75.27,
+   "pct": 4.48,
    "nota": "medido cobro por cobro"
   },
   {
