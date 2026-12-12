@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T10:20:58.759Z",
+  "generated": "2026-12-12T22:01:51.260Z",
   "lastSyncLabel": "12 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 102,
+      "leads": 107,
       "reservas": 12,
-      "revenue": 2124.59,
-      "chofer": 2185.16,
+      "revenue": 2823.59,
+      "chofer": 3454.52,
       "comb": 0,
       "peajes": 0,
-      "comision": 319.4,
+      "comision": 362.78,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 170,
+      "gAds": 172,
       "meta": 0,
-      "costoSheet": 1387.58,
-      "gananciaSheet": 7583.61,
-      "leadsPy": 38,
+      "costoSheet": 2701.61,
+      "gananciaSheet": 7715.58,
+      "leadsPy": 39,
       "ventasPy": 3,
       "ventasExt": 8,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 20,
-      "revenueRealizado": 3415.5,
-      "netoRealizado": 1305.22,
-      "ganancia": 1135.22,
+      "viajesRealizados": 22,
+      "revenueRealizado": 4231.5,
+      "netoRealizado": 1511.57,
+      "ganancia": 1339.57,
       "sinCosto": {
-        "viajes": 1,
-        "usd": 69
+        "viajes": 0,
+        "usd": 0
       }
     }
   ],
@@ -424,19 +424,19 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 170.31,
-      "clicks": 72,
-      "impr": 4301,
+      "spend": 172.02,
+      "clicks": 75,
+      "impr": 4547,
       "conv": 12
     }
   ],
   "hoy": "2026-12-12",
   "porRealizar": {
-    "viajes": 27,
-    "usd": 12022,
+    "viajes": 26,
+    "usd": 11974,
     "reservadosEsteMes": {
-      "viajes": 2,
-      "usd": 415
+      "viajes": 1,
+      "usd": 367
     }
   },
   "trips": [
@@ -7784,23 +7784,38 @@
       "pago": 69,
       "sena": 69,
       "restante": 49,
-      "choferCost": 0,
-      "neto": 66.93,
+      "choferCost": 19.35,
+      "neto": 46.28,
       "fechaReserva": "10/12/26",
       "fechaSalida": "12/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "ASU-CDE",
+      "cliente": "maks",
+      "pais": "Ucrania",
+      "conductor": "Dario Centurion",
+      "pago": 747,
+      "sena": 224,
+      "restante": 523,
+      "choferCost": 564.52,
+      "neto": 160.07,
+      "fechaReserva": "10/12/26",
+      "fechaSalida": "12/12/26",
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
       "route": "Aeroporto de Foz do Iguaçu ao hotel Rio by Bourbon",
       "cliente": "rita buoro",
       "pais": "Brasil",
-      "conductor": "",
+      "conductor": "Gabriel Correa",
       "pago": 597,
       "sena": 179,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 579.09,
+      "choferCost": 120.97,
+      "neto": 458.12,
       "fechaReserva": "06/11/26",
       "fechaSalida": "13/12/26",
       "estado": "porRealizar"
@@ -7810,12 +7825,12 @@
       "route": "ASU-FOZ",
       "cliente": "jose fernandez",
       "pais": "USA",
-      "conductor": "",
+      "conductor": "HUGO FERNANDEZ",
       "pago": 897,
       "sena": 269,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 870.09,
+      "choferCost": 564.52,
+      "neto": 305.57,
       "fechaReserva": "06/11/26",
       "fechaSalida": "13/12/26",
       "estado": "porRealizar"
@@ -7833,21 +7848,6 @@
       "neto": 0,
       "fechaReserva": "",
       "fechaSalida": "13/12/26",
-      "estado": "porRealizar"
-    },
-    {
-      "mes": "Diciembre",
-      "route": "ASU-Formosa",
-      "cliente": "susana",
-      "pais": "RD",
-      "conductor": "",
-      "pago": 48,
-      "sena": 48,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 46.56,
-      "fechaReserva": "07/12/26",
-      "fechaSalida": "14/12/26",
       "estado": "porRealizar"
     },
     {
@@ -8003,7 +8003,7 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-12": 1,
+      "2026-12-12": 6,
       "2026-12-11": 7,
       "2026-12-10": 6,
       "2026-12-09": 6,
@@ -8049,6 +8049,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
+      "2026-12-12": 1,
       "2026-12-11": 2,
       "2026-12-10": 2,
       "2026-12-08": 2,
@@ -8070,7 +8071,7 @@
       "2026-12-06": 1,
       "2026-12-09": 2,
       "2026-12-10": 2,
-      "2026-12-07": 1,
+      "2026-12-12": 1,
       "2026-12-11": 1
     },
     "gads": {
@@ -8406,7 +8407,7 @@
       "2026-12-09": 0.25,
       "2026-12-10": 0.94,
       "2026-12-11": 0.31,
-      "2026-12-12": 0
+      "2026-12-12": 1.71
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8522,7 +8523,7 @@
   "resenas": {
     "count": 98,
     "rating": 5,
-    "actualizado": "2026-12-11T23:10:12.452Z",
+    "actualizado": "2026-12-12T20:10:01.993Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8948,6 +8949,11 @@
         "fecha": "2026-12-11",
         "count": 98,
         "rating": 5
+      },
+      {
+        "fecha": "2026-12-12",
+        "count": 98,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -9101,10 +9107,13 @@
       "2026-12-06": 19,
       "2026-12-07": 17,
       "2026-12-08": 20,
-      "2026-12-09": 12
+      "2026-12-09": 19,
+      "2026-12-10": 13,
+      "2026-12-11": 15,
+      "2026-12-12": 15
     },
     "monthly": {
-      "Diciembre": 189,
+      "Diciembre": 239,
       "Noviembre": 564,
       "Octubre": 510,
       "Septiembre": 213,

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T20:30:19.248Z",
+ "generated": "2026-12-12T22:00:36.327Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 4336.78,
-  "stripePendiente": 2270.13,
+  "stripePendiente": 3057.91,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -151,18 +151,25 @@
   },
   {
    "fecha": "2026-12-12",
-   "in": 273,
-   "out": 281.03,
-   "n": 4,
+   "in": 796,
+   "out": 1184.09,
+   "n": 9,
    "porFuente": {
-    "Stripe": 273,
-    "WhatsApp · Pagos": -281.03
+    "Stripe": 796,
+    "WhatsApp · Pagos": -1184.09
    },
-   "neto": -8.03,
-   "acum": -2003.36
+   "neto": -388.09,
+   "acum": -2383.42
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-12",
+   "t": "in",
+   "usd": 523,
+   "fuente": "Stripe",
+   "det": "Traslado privado Paraguay Transfers (link fijo USD 523)"
+  },
   {
    "d": "2026-12-12",
    "t": "in",
@@ -731,6 +738,62 @@
    }
   },
   {
+   "d": "2026-12-12",
+   "t": "out",
+   "usd": 99.55,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Osmar: Resumen de pago/transferencia – Mendoza → Los Penitentes (14/12)",
+   "gs": 624200,
+   "rub": {
+    "chofer": 99.55,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-12",
+   "t": "out",
+   "usd": 287.08,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Hugo: Pagado @57496861470816",
+   "gs": 1800000,
+   "rub": {
+    "chofer": 287.08,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-12",
+   "t": "out",
+   "usd": 15.95,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: Pago a Alfredo por traslado a nisla",
+   "gs": 100000,
+   "rub": {
+    "chofer": 15.95,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-12",
+   "t": "out",
+   "usd": 500.48,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Ruben: Pago restante traslado maks con sprinter",
+   "gs": 3138000,
+   "rub": {
+    "chofer": 500.48,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-08",
    "t": "in",
    "usd": 138.76,
@@ -840,10 +903,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 15,
-   "bruto": 1855.32,
-   "comision": 83.74,
-   "pct": 4.51,
+   "cobros": 16,
+   "bruto": 2378.32,
+   "comision": 107.05,
+   "pct": 4.5,
    "nota": "medido cobro por cobro"
   },
   {
