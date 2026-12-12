@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:30:36.365Z",
+ "generated": "2026-12-12T20:30:19.248Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -152,14 +152,14 @@
   {
    "fecha": "2026-12-12",
    "in": 273,
-   "out": 57.74,
-   "n": 3,
+   "out": 281.03,
+   "n": 4,
    "porFuente": {
     "Stripe": 273,
-    "WhatsApp · Pagos": -57.74
+    "WhatsApp · Pagos": -281.03
    },
-   "neto": 215.26,
-   "acum": -1780.07
+   "neto": -8.03,
+   "acum": -2003.36
   }
  ],
  "movimientos": [
@@ -711,6 +711,20 @@
    "gs": 362000,
    "rub": {
     "chofer": 57.74,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-12",
+   "t": "out",
+   "usd": 223.29,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Ingrid: Transferencia a Ingrid Noguera",
+   "gs": 1400000,
+   "rub": {
+    "chofer": 223.29,
     "comb": 0,
     "peajes": 0,
     "otros": 0
