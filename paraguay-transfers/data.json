@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T22:01:51.260Z",
-  "lastSyncLabel": "12 Dic 2026",
+  "generated": "2026-12-13T10:21:16.881Z",
+  "lastSyncLabel": "13 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
     {
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 107,
-      "reservas": 12,
-      "revenue": 2823.59,
+      "leads": 108,
+      "reservas": 13,
+      "revenue": 3379.59,
       "chofer": 3454.52,
       "comb": 0,
       "peajes": 0,
-      "comision": 362.78,
+      "comision": 366.92,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 172,
+      "gAds": 173,
       "meta": 0,
-      "costoSheet": 2701.61,
-      "gananciaSheet": 7715.58,
+      "costoSheet": 2705.75,
+      "gananciaSheet": 7847.22,
       "leadsPy": 39,
       "ventasPy": 3,
-      "ventasExt": 8,
+      "ventasExt": 9,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 22,
-      "revenueRealizado": 4231.5,
-      "netoRealizado": 1511.57,
-      "ganancia": 1339.57,
+      "viajesRealizados": 24,
+      "revenueRealizado": 5725.5,
+      "netoRealizado": 2275.26,
+      "ganancia": 2102.26,
       "sinCosto": {
-        "viajes": 0,
-        "usd": 0
+        "viajes": 2,
+        "usd": 183
       }
     }
   ],
@@ -424,16 +424,16 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 172.02,
-      "clicks": 75,
-      "impr": 4547,
-      "conv": 12
+      "spend": 172.53,
+      "clicks": 76,
+      "impr": 4741,
+      "conv": 13
     }
   ],
-  "hoy": "2026-12-12",
+  "hoy": "2026-12-13",
   "porRealizar": {
-    "viajes": 26,
-    "usd": 11974,
+    "viajes": 23,
+    "usd": 10435,
     "reservadosEsteMes": {
       "viajes": 1,
       "usd": 367
@@ -7813,12 +7813,12 @@
       "conductor": "Gabriel Correa",
       "pago": 597,
       "sena": 179,
-      "restante": 0,
+      "restante": 418,
       "choferCost": 120.97,
       "neto": 458.12,
       "fechaReserva": "06/11/26",
       "fechaSalida": "13/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -7833,7 +7833,7 @@
       "neto": 305.57,
       "fechaReserva": "06/11/26",
       "fechaSalida": "13/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -7848,7 +7848,22 @@
       "neto": 0,
       "fechaReserva": "",
       "fechaSalida": "13/12/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Hotel.Vivarium-AERO",
+      "cliente": "ale",
+      "pais": "Venezuela",
+      "conductor": "",
+      "pago": 138,
+      "sena": 41,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 133.86,
+      "fechaReserva": "13/12/26",
+      "fechaSalida": "13/12/26",
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -8003,6 +8018,7 @@
   ],
   "daily": {
     "leads": {
+      "2026-12-13": 1,
       "2026-12-12": 6,
       "2026-12-11": 7,
       "2026-12-10": 6,
@@ -8072,6 +8088,7 @@
       "2026-12-09": 2,
       "2026-12-10": 2,
       "2026-12-12": 1,
+      "2026-12-13": 1,
       "2026-12-11": 1
     },
     "gads": {
@@ -8407,7 +8424,8 @@
       "2026-12-09": 0.25,
       "2026-12-10": 0.94,
       "2026-12-11": 0.31,
-      "2026-12-12": 1.71
+      "2026-12-12": 2.22,
+      "2026-12-13": 0
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8521,9 +8539,9 @@
     }
   },
   "resenas": {
-    "count": 98,
+    "count": 100,
     "rating": 5,
-    "actualizado": "2026-12-12T20:10:01.993Z",
+    "actualizado": "2026-12-12T23:10:31.176Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8952,7 +8970,7 @@
       },
       {
         "fecha": "2026-12-12",
-        "count": 98,
+        "count": 100,
         "rating": 5
       }
     ],
@@ -9110,10 +9128,10 @@
       "2026-12-09": 19,
       "2026-12-10": 13,
       "2026-12-11": 15,
-      "2026-12-12": 15
+      "2026-12-12": 18
     },
     "monthly": {
-      "Diciembre": 239,
+      "Diciembre": 242,
       "Noviembre": 564,
       "Octubre": 510,
       "Septiembre": 213,

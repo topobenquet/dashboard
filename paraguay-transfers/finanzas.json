@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-13T00:30:07.367Z",
+ "generated": "2026-12-13T10:20:14.547Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
  "mesLabel": "Diciembre 2026",
  "saldos": {
-  "fecha": "2026-12-12",
+  "fecha": "2026-12-13",
   "itauGs": 43605,
   "uenoGs": 4673836,
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 4336.78,
-  "stripePendiente": 3076.93,
+  "stripeDisponible": 4334.56,
+  "stripePendiente": 3898.57,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -151,18 +151,50 @@
   },
   {
    "fecha": "2026-12-12",
-   "in": 796,
+   "in": 1214,
    "out": 1184.09,
-   "n": 9,
+   "n": 10,
    "porFuente": {
-    "Stripe": 796,
+    "Stripe": 1214,
     "WhatsApp · Pagos": -1184.09
    },
-   "neto": -388.09,
-   "acum": -2383.42
+   "neto": 29.91,
+   "acum": -1965.42
+  },
+  {
+   "fecha": "2026-12-13",
+   "in": 138,
+   "out": 0,
+   "n": 2,
+   "porFuente": {
+    "Stripe": 138
+   },
+   "neto": 138,
+   "acum": -1827.42
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-13",
+   "t": "in",
+   "usd": 97,
+   "fuente": "Stripe",
+   "det": "Alejandra Benitez"
+  },
+  {
+   "d": "2026-12-13",
+   "t": "in",
+   "usd": 41,
+   "fuente": "Stripe",
+   "det": "Alejandra Benitez"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "in",
+   "usd": 418,
+   "fuente": "Stripe",
+   "det": "Rita de Cássia Buoro Cosenza"
+  },
   {
    "d": "2026-12-12",
    "t": "in",
@@ -903,10 +935,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 16,
-   "bruto": 2378.32,
-   "comision": 107.05,
-   "pct": 4.5,
+   "cobros": 19,
+   "bruto": 2934.32,
+   "comision": 132.41,
+   "pct": 4.51,
    "nota": "medido cobro por cobro"
   },
   {
@@ -1071,7 +1103,7 @@
   },
   {
    "nivel": "warn",
-   "texto": "$4,337 disponibles en Stripe sin girar."
+   "texto": "$4,335 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [
