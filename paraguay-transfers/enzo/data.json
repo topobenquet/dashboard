@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T22:02:23.116Z",
- "hoy": "2026-12-12",
+ "generated": "2026-12-13T10:21:47.641Z",
+ "hoy": "2026-12-13",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
   "desde": "2026-10",
@@ -49,27 +49,27 @@
    "mes": "2026-12",
    "enCurso": true,
    "diasMes": 31,
-   "diasPasados": 12,
-   "ventas": 5,
-   "facturacion": 1468,
-   "proyeccion": 3792.33,
-   "base": 29.36,
+   "diasPasados": 13,
+   "ventas": 6,
+   "facturacion": 1606,
+   "proyeccion": 3829.69,
+   "base": 32.12,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 16532,
+    "falta": 16394,
     "bono": 100
    },
    "ticketsAltos": 2,
    "bonoTicket": 20,
    "margen": 0.6356,
    "margenOk": true,
-   "sinCostos": 2,
+   "sinCostos": 3,
    "bonoAplica": true,
    "bonoTotal": 20,
-   "total": 49.36,
-   "pendienteCobro": 0,
+   "total": 52.12,
+   "pendienteCobro": 97,
    "semanas": [
     {
      "lunes": "2026-11-30",
@@ -77,10 +77,21 @@
     },
     {
      "lunes": "2026-12-07",
-     "monto": 1183
+     "monto": 1321
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-13",
+     "salida": "2026-12-13",
+     "cliente": "ale",
+     "ruta": "Hotel.Vivarium-AERO",
+     "tipo": "Traslado",
+     "monto": 138,
+     "margen": null,
+     "alto": false,
+     "saldo": 97
+    },
     {
      "reserva": "2026-12-12",
      "salida": "2026-12-12",
@@ -920,10 +931,10 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 5,
-   "facturacion": 1468,
-   "comision": 29.36,
-   "pendienteCobro": 0,
+   "ventas": 6,
+   "facturacion": 1606,
+   "comision": 32.12,
+   "pendienteCobro": 97,
    "detalle": [
     {
      "reserva": "2026-12-05",
@@ -974,6 +985,16 @@
      "monto": 747,
      "comision": 14.94,
      "saldo": 0
+    },
+    {
+     "reserva": "2026-12-13",
+     "salida": "2026-12-13",
+     "cliente": "ale",
+     "ruta": "Hotel.Vivarium-AERO",
+     "tipo": "Traslado",
+     "monto": 138,
+     "comision": 2.76,
+     "saldo": 97
     }
    ]
   },
