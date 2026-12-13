@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T15:10:10.319Z",
+ "generated": "2026-12-13T11:10:18.165Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 104691
+   "ultimoKm": 104692
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -76,9 +76,9 @@
  "resumen": {
   "H1": {
    "kmViajes": 232,
-   "kmFuera": 37,
+   "kmFuera": 38,
    "viajes": 4,
-   "costoComb": 316075,
+   "costoComb": 317250,
    "pagado": 0
   },
   "Voxy": {
@@ -92,8 +92,8 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 6,
-   "conFoto": 6
+   "lecturas": 7,
+   "conFoto": 7
   },
   {
    "chofer": "Gustavo",
@@ -102,6 +102,34 @@
   }
  ],
  "viajes": [
+  {
+   "vehiculo": "H1",
+   "choferes": [
+    "Alfredo"
+   ],
+   "fechaIni": "2026-12-13",
+   "fechaFin": "2026-12-13",
+   "horaIni": "04:04",
+   "horaFin": null,
+   "kmIni": 104692,
+   "kmFin": null,
+   "km": null,
+   "tanqueIni": 0.65,
+   "tanqueFin": null,
+   "traslados": [
+    "Asunción airport → Garden hill"
+   ],
+   "kmEsperado": 40,
+   "desvio": null,
+   "combustiblePagado": null,
+   "combustibleCargado": null,
+   "combustibleCorresponde": null,
+   "cargas": [],
+   "faltanFotos": [],
+   "sinFinal": false,
+   "abierto": true,
+   "inferido": false
+  },
   {
    "vehiculo": "H1",
    "choferes": [
@@ -1635,6 +1663,17 @@
  "huecos": [
   {
    "vehiculo": "H1",
+   "desde": 104691,
+   "hasta": 104692,
+   "km": 1,
+   "fechaDesde": "2026-12-12",
+   "fechaHasta": "2026-12-13",
+   "choferes": [
+    "Alfredo"
+   ]
+  },
+  {
+   "vehiculo": "H1",
    "desde": 104422,
    "hasta": 104459,
    "km": 37,
@@ -2836,14 +2875,6 @@
   }
  ],
  "proximos": [
-  {
-   "fecha": "2026-12-12",
-   "chofer": "Alfredo",
-   "vehiculo": "H1",
-   "ruta": "Asunción aeropuerto → Fernando de la Mora, Calle Nacunday 180",
-   "km": 40,
-   "adelanto": 52000
-  },
   {
    "fecha": "2026-12-13",
    "chofer": "Alfredo",
