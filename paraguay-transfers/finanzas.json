@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T10:20:14.547Z",
+ "generated": "2026-12-13T18:30:10.296Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -164,13 +164,14 @@
   {
    "fecha": "2026-12-13",
    "in": 138,
-   "out": 0,
-   "n": 2,
+   "out": 83.73,
+   "n": 3,
    "porFuente": {
-    "Stripe": 138
+    "Stripe": 138,
+    "WhatsApp · Pagos": -83.73
    },
-   "neto": 138,
-   "acum": -1827.42
+   "neto": 54.27,
+   "acum": -1911.15
   }
  ],
  "movimientos": [
@@ -820,6 +821,20 @@
    "gs": 3138000,
    "rub": {
     "chofer": 500.48,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-13",
+   "t": "out",
+   "usd": 83.73,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Gabriel: Transferencia local a beneficiario",
+   "gs": 525000,
+   "rub": {
+    "chofer": 83.73,
     "comb": 0,
     "peajes": 0,
     "otros": 0
