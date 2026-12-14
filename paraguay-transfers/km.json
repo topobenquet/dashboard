@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T11:10:18.165Z",
+ "generated": "2026-12-14T11:10:03.106Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -117,7 +117,8 @@
    "tanqueIni": 0.65,
    "tanqueFin": null,
    "traslados": [
-    "Asunción airport → Garden hill"
+    "Asunción airport → Garden hill",
+    "Hotel.Vivarium-AERO"
    ],
    "kmEsperado": 40,
    "desvio": null,
@@ -2874,17 +2875,15 @@
    "odo": 93309
   }
  ],
- "proximos": [
-  {
-   "fecha": "2026-12-13",
-   "chofer": "Alfredo",
-   "vehiculo": "H1",
-   "ruta": "Asunción airport → Garden hill",
-   "km": 40,
-   "adelanto": 52000
-  }
- ],
+ "proximos": [],
  "alertas": [
+  {
+   "key": "final:H1:104692",
+   "nivel": "grupo",
+   "texto": "🚐 Alfredo, falta el km FINAL del viaje que arrancó el 13/12 a las 04:04 (km inicio 104.692). Mandá la foto del tablero con el número.",
+   "ts": 1797145468,
+   "fecha": "2026-12-13"
+  },
   {
    "key": "desvio:H1:104613",
    "nivel": "juan",
