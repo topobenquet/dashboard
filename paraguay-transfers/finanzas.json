@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:30:11.964Z",
+ "generated": "2026-12-14T22:00:05.852Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 1369.79,
-  "stripePendiente": 4858.05,
+  "stripePendiente": 4987.77,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -175,19 +175,26 @@
   },
   {
    "fecha": "2026-12-14",
-   "in": 1033.51,
-   "out": 2392.35,
-   "n": 5,
+   "in": 1169.51,
+   "out": 3035.57,
+   "n": 8,
    "porFuente": {
-    "Stripe": 681,
-    "WhatsApp · Pagos": -2392.35,
+    "Stripe": 817,
+    "WhatsApp · Pagos": -3035.57,
     "Transferencia": 352.51
    },
-   "neto": -1358.84,
-   "acum": -3164.73
+   "neto": -1866.06,
+   "acum": -3671.95
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-14",
+   "t": "in",
+   "usd": 136,
+   "fuente": "Stripe",
+   "det": "Nazareno Jorgealém Wolff"
+  },
   {
    "d": "2026-12-14",
    "t": "in",
@@ -897,6 +904,34 @@
   },
   {
    "d": "2026-12-14",
+   "t": "out",
+   "usd": 111.64,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Ruben: pago para mañana",
+   "gs": 700000,
+   "rub": {
+    "chofer": 111.64,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-14",
+   "t": "out",
+   "usd": 531.58,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Osmar: 🚐 Traslado El Calafate → Aeropuerto de Puerto Natales (Andr 513.000 · 🚐 Traslado ",
+   "gs": 3333000,
+   "rub": {
+    "chofer": 531.58,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
    "fuente": "Transferencia",
@@ -1021,10 +1056,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 21,
-   "bruto": 3615.32,
-   "comision": 153.55,
-   "pct": 4.25,
+   "cobros": 22,
+   "bruto": 3751.32,
+   "comision": 159.83,
+   "pct": 4.26,
    "nota": "medido cobro por cobro"
   },
   {
