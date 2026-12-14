@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T22:02:03.322Z",
+ "generated": "2026-12-14T22:30:03.246Z",
  "hoy": "2026-12-14",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -63,9 +63,9 @@
    },
    "ticketsAltos": 1,
    "bonoTicket": 10,
-   "margen": 0.5281,
+   "margen": 0.579,
    "margenOk": true,
-   "sinCostos": 1,
+   "sinCostos": 0,
    "bonoAplica": true,
    "bonoTotal": 10,
    "total": 29.34,
@@ -114,7 +114,7 @@
      "ruta": "AERO-Hotel./",
      "tipo": "Traslado",
      "monto": 367,
-     "margen": null,
+     "margen": 0.66,
      "alto": true,
      "saldo": 0
     },
