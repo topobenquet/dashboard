@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T16:30:18.684Z",
+ "generated": "2026-12-14T18:30:11.964Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 1369.79,
-  "stripePendiente": 4209.23,
+  "stripePendiente": 4858.05,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -175,14 +175,16 @@
   },
   {
    "fecha": "2026-12-14",
-   "in": 681,
-   "out": 0,
-   "n": 2,
+   "in": 1033.51,
+   "out": 2392.35,
+   "n": 5,
    "porFuente": {
-    "Stripe": 681
+    "Stripe": 681,
+    "WhatsApp · Pagos": -2392.35,
+    "Transferencia": 352.51
    },
-   "neto": 681,
-   "acum": -1124.89
+   "neto": -1358.84,
+   "acum": -3164.73
   }
  ],
  "movimientos": [
@@ -866,6 +868,42 @@
    }
   },
   {
+   "d": "2026-12-14",
+   "t": "out",
+   "usd": 2272.73,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Inflight Aviation: pago, vuelo ppc a asunción 14/12",
+   "gs": 14250000,
+   "rub": {
+    "chofer": 2272.73,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-14",
+   "t": "out",
+   "usd": 119.62,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Hugo: pago a Hugo por vehículo a disposición dia 14/12",
+   "gs": 750000,
+   "rub": {
+    "chofer": 119.62,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-14",
+   "t": "in",
+   "usd": 352.51,
+   "fuente": "Transferencia",
+   "det": "Hector Espinola Lomaquis (comprobante en Pagos)",
+   "gs": 2210240
+  },
+  {
    "d": "2026-12-08",
    "t": "in",
    "usd": 138.76,
@@ -1171,6 +1209,14 @@
    "gs": 8000,
    "usd": 1.28,
    "concepto": "parking si no me pasó una hora esperando...",
+   "motivo": "mencionado en el chat, sin comprobante"
+  },
+  {
+   "fecha": "2026-12-14",
+   "grupo": "Pagos",
+   "gs": 1400000,
+   "usd": 223.29,
+   "concepto": "Este pago al final nunca se concretó. Los no salieron de la ",
    "motivo": "mencionado en el chat, sin comprobante"
   }
  ],
