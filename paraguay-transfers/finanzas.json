@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T14:30:10.702Z",
+ "generated": "2026-12-14T16:30:18.684Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -137,17 +137,17 @@
   },
   {
    "fecha": "2026-12-11",
-   "in": 673.51,
+   "in": 778.77,
    "out": 480.43,
-   "n": 6,
+   "n": 7,
    "porFuente": {
     "Stripe": 367,
     "WhatsApp · Alfredo": -21.05,
     "WhatsApp · Pagos": -459.38,
-    "Transferencia": 306.51
+    "Transferencia": 411.77
    },
-   "neto": 193.08,
-   "acum": -1995.33
+   "neto": 298.34,
+   "acum": -1890.07
   },
   {
    "fecha": "2026-12-12",
@@ -159,7 +159,7 @@
     "WhatsApp · Pagos": -1184.09
    },
    "neto": 29.91,
-   "acum": -1965.42
+   "acum": -1860.16
   },
   {
    "fecha": "2026-12-13",
@@ -171,7 +171,7 @@
     "WhatsApp · Pagos": -83.73
    },
    "neto": 54.27,
-   "acum": -1911.15
+   "acum": -1805.89
   },
   {
    "fecha": "2026-12-14",
@@ -182,7 +182,7 @@
     "Stripe": 681
    },
    "neto": 681,
-   "acum": -1230.15
+   "acum": -1124.89
   }
  ],
  "movimientos": [
@@ -880,6 +880,14 @@
    "fuente": "Transferencia",
    "det": "TERMINALES PORTUARIAS S.A. (comprobante en GHL)",
    "gs": 1921798
+  },
+  {
+   "d": "2026-12-11",
+   "t": "in",
+   "usd": 105.26,
+   "fuente": "Transferencia",
+   "det": "Estela Beatriz Estigarribia Morel (comprobante en GHL)",
+   "gs": 660000
   }
  ],
  "pnl": [
