@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:30:03.467Z",
+ "generated": "2026-12-14T22:02:03.322Z",
  "hoy": "2026-12-14",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -63,13 +63,13 @@
    },
    "ticketsAltos": 1,
    "bonoTicket": 10,
-   "margen": 0.6444,
+   "margen": 0.5281,
    "margenOk": true,
-   "sinCostos": 2,
+   "sinCostos": 1,
    "bonoAplica": true,
    "bonoTotal": 10,
    "total": 29.34,
-   "pendienteCobro": 124,
+   "pendienteCobro": 0,
    "semanas": [
     {
      "lunes": "2026-11-30",
@@ -92,9 +92,9 @@
      "ruta": "Asunción (Marriott) → Clorinda / Vila Hayes / Benjamín Aceva",
      "tipo": "Tour",
      "monto": 177,
-     "margen": null,
+     "margen": 0.25,
      "alto": false,
-     "saldo": 124
+     "saldo": 0
     },
     {
      "reserva": "2026-12-13",
@@ -938,7 +938,7 @@
    "ventas": 1,
    "facturacion": 177,
    "comision": 3.54,
-   "pendienteCobro": 124,
+   "pendienteCobro": 0,
    "detalle": [
     {
      "reserva": "2026-12-14",
@@ -948,7 +948,7 @@
      "tipo": "Tour",
      "monto": 177,
      "comision": 3.54,
-     "saldo": 124
+     "saldo": 0
     }
    ]
   },
