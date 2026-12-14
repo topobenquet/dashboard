@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:20:06.435Z",
+ "generated": "2026-12-14T14:30:10.702Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 1369.79,
-  "stripePendiente": 2881.43,
+  "stripePendiente": 4209.23,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -172,9 +172,34 @@
    },
    "neto": 54.27,
    "acum": -1911.15
+  },
+  {
+   "fecha": "2026-12-14",
+   "in": 681,
+   "out": 0,
+   "n": 2,
+   "porFuente": {
+    "Stripe": 681
+   },
+   "neto": 681,
+   "acum": -1230.15
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-14",
+   "t": "in",
+   "usd": 628,
+   "fuente": "Stripe",
+   "det": "Traslado privado Paraguay Transfers (link fijo USD 628)"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "in",
+   "usd": 53,
+   "fuente": "Stripe",
+   "det": "Nazareno Jorgealém Wolff"
+  },
   {
    "d": "2026-12-13",
    "t": "in",
@@ -950,10 +975,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 19,
-   "bruto": 2934.32,
-   "comision": 132.41,
-   "pct": 4.51,
+   "cobros": 21,
+   "bruto": 3615.32,
+   "comision": 153.55,
+   "pct": 4.25,
    "nota": "medido cobro por cobro"
   },
   {
