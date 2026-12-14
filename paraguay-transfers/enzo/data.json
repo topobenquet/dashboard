@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T10:21:06.822Z",
+ "generated": "2026-12-14T14:30:04.310Z",
  "hoy": "2026-12-14",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,26 +50,26 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 14,
-   "ventas": 5,
-   "facturacion": 790,
-   "proyeccion": 1749.29,
-   "base": 15.8,
+   "ventas": 6,
+   "facturacion": 967,
+   "proyeccion": 2141.21,
+   "base": 19.34,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 17210,
+    "falta": 17033,
     "bono": 100
    },
    "ticketsAltos": 1,
    "bonoTicket": 10,
    "margen": 0.6356,
    "margenOk": true,
-   "sinCostos": 2,
+   "sinCostos": 3,
    "bonoAplica": true,
    "bonoTotal": 10,
-   "total": 25.8,
-   "pendienteCobro": 0,
+   "total": 29.34,
+   "pendienteCobro": 124,
    "semanas": [
     {
      "lunes": "2026-11-30",
@@ -78,9 +78,24 @@
     {
      "lunes": "2026-12-07",
      "monto": 505
+    },
+    {
+     "lunes": "2026-12-14",
+     "monto": 177
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-14",
+     "salida": "2026-12-14",
+     "cliente": "nazareno",
+     "ruta": "Asunción (Marriott) → Clorinda / Vila Hayes / Benjamín Aceva",
+     "tipo": "Tour",
+     "monto": 177,
+     "margen": null,
+     "alto": false,
+     "saldo": 124
+    },
     {
      "reserva": "2026-12-13",
      "salida": "2026-12-13",
@@ -920,11 +935,22 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 0,
-   "facturacion": 0,
-   "comision": 0,
-   "pendienteCobro": 0,
-   "detalle": []
+   "ventas": 1,
+   "facturacion": 177,
+   "comision": 3.54,
+   "pendienteCobro": 124,
+   "detalle": [
+    {
+     "reserva": "2026-12-14",
+     "salida": "2026-12-14",
+     "cliente": "nazareno",
+     "ruta": "Asunción (Marriott) → Clorinda / Vila Hayes / Benjamín Aceva",
+     "tipo": "Tour",
+     "monto": 177,
+     "comision": 3.54,
+     "saldo": 124
+    }
+   ]
   },
   {
    "desde": "2026-11-30",
