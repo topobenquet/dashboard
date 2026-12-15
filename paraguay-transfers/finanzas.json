@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T16:30:19.374Z",
+ "generated": "2026-12-15T20:30:29.883Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 2097.3,
-  "stripePendiente": 4304.89,
+  "stripePendiente": 4410.13,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -188,15 +188,16 @@
   },
   {
    "fecha": "2026-12-15",
-   "in": 47,
+   "in": 82.09,
    "out": 215.31,
-   "n": 2,
+   "n": 3,
    "porFuente": {
     "Stripe": 47,
-    "WhatsApp · Pagos": -215.31
+    "WhatsApp · Pagos": -215.31,
+    "Transferencia": 35.09
    },
-   "neto": -168.31,
-   "acum": -3840.26
+   "neto": -133.22,
+   "acum": -3805.17
   }
  ],
  "movimientos": [
@@ -994,6 +995,14 @@
    "fuente": "Transferencia",
    "det": "Estela Beatriz Estigarribia Morel (comprobante en GHL)",
    "gs": 660000
+  },
+  {
+   "d": "2026-12-15",
+   "t": "in",
+   "usd": 35.09,
+   "fuente": "Transferencia",
+   "det": "MOLINAS, HUMBERTO (comprobante en GHL)",
+   "gs": 220000
   }
  ],
  "pnl": [
