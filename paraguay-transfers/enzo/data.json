@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T10:21:49.277Z",
+ "generated": "2026-12-15T16:30:09.730Z",
  "hoy": "2026-12-15",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,25 +50,25 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 15,
-   "ventas": 6,
-   "facturacion": 967,
-   "proyeccion": 1998.47,
-   "base": 19.34,
+   "ventas": 7,
+   "facturacion": 1014,
+   "proyeccion": 2095.6,
+   "base": 20.28,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 17033,
+    "falta": 16986,
     "bono": 100
    },
    "ticketsAltos": 1,
    "bonoTicket": 10,
    "margen": 0.579,
    "margenOk": true,
-   "sinCostos": 0,
+   "sinCostos": 1,
    "bonoAplica": true,
    "bonoTotal": 10,
-   "total": 29.34,
+   "total": 30.28,
    "pendienteCobro": 0,
    "semanas": [
     {
@@ -81,10 +81,21 @@
     },
     {
      "lunes": "2026-12-14",
-     "monto": 177
+     "monto": 224
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-15",
+     "salida": "2026-12-19",
+     "cliente": "gabriel",
+     "ruta": "Aeropuerto de Asunción → Terminal de ómnibus de Clorinda",
+     "tipo": "Traslado",
+     "monto": 47,
+     "margen": null,
+     "alto": false,
+     "saldo": 0
+    },
     {
      "reserva": "2026-12-14",
      "salida": "2026-12-14",
@@ -158,34 +169,34 @@
    "enCurso": false,
    "diasMes": 30,
    "diasPasados": 30,
-   "ventas": 24,
-   "facturacion": 11570,
-   "proyeccion": 11570,
-   "base": 231.4,
+   "ventas": 22,
+   "facturacion": 9464,
+   "proyeccion": 9464,
+   "base": 189.28,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 6430,
+    "falta": 8536,
     "bono": 100
    },
-   "ticketsAltos": 13,
-   "bonoTicket": 130,
+   "ticketsAltos": 11,
+   "bonoTicket": 110,
    "margen": 0.3968,
    "margenOk": true,
-   "sinCostos": 5,
+   "sinCostos": 3,
    "bonoAplica": true,
-   "bonoTotal": 130,
-   "total": 361.4,
-   "pendienteCobro": 1791,
+   "bonoTotal": 110,
+   "total": 299.28,
+   "pendienteCobro": 317,
    "semanas": [
     {
      "lunes": "2026-11-02",
-     "monto": 4064
+     "monto": 3617
     },
     {
      "lunes": "2026-11-09",
-     "monto": 3829
+     "monto": 2170
     },
     {
      "lunes": "2026-11-16",
@@ -352,17 +363,6 @@
      "saldo": 0
     },
     {
-     "reserva": "2026-11-10",
-     "salida": "2027-01-01",
-     "cliente": "taryn",
-     "ruta": "ASU-FOZ-ASU",
-     "tipo": "Traslado",
-     "monto": 1659,
-     "margen": null,
-     "alto": true,
-     "saldo": 1161
-    },
-    {
      "reserva": "2026-11-07",
      "salida": "2026-11-08",
      "cliente": "cathy",
@@ -383,17 +383,6 @@
      "margen": 0.5,
      "alto": true,
      "saldo": 0
-    },
-    {
-     "reserva": "2026-11-07",
-     "salida": "2027-03-07",
-     "cliente": "diane",
-     "ruta": "Areguá → Foz do Iguaçu",
-     "tipo": "Traslado",
-     "monto": 447,
-     "margen": null,
-     "alto": true,
-     "saldo": 313
     },
     {
      "reserva": "2026-11-06",
@@ -487,7 +476,7 @@
    "bonoAplica": false,
    "bonoTotal": 150,
    "total": 257.9,
-   "pendienteCobro": 0,
+   "pendienteCobro": 37,
    "semanas": [
     {
      "lunes": "2026-10-05",
@@ -890,7 +879,7 @@
      "monto": 137,
      "margen": null,
      "alto": false,
-     "saldo": 0
+     "saldo": 37
     },
     {
      "reserva": "2026-10-07",
@@ -935,9 +924,9 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 1,
-   "facturacion": 177,
-   "comision": 3.54,
+   "ventas": 2,
+   "facturacion": 224,
+   "comision": 4.48,
    "pendienteCobro": 0,
    "detalle": [
     {
@@ -948,6 +937,16 @@
      "tipo": "Tour",
      "monto": 177,
      "comision": 3.54,
+     "saldo": 0
+    },
+    {
+     "reserva": "2026-12-15",
+     "salida": "2026-12-19",
+     "cliente": "gabriel",
+     "ruta": "Aeropuerto de Asunción → Terminal de ómnibus de Clorinda",
+     "tipo": "Traslado",
+     "monto": 47,
+     "comision": 0.94,
      "saldo": 0
     }
    ]
@@ -1144,10 +1143,10 @@
    "corte": true,
    "cerrada": true,
    "pagada": false,
-   "ventas": 13,
-   "facturacion": 7496,
-   "comision": 149.92,
-   "pendienteCobro": 1791,
+   "ventas": 11,
+   "facturacion": 5390,
+   "comision": 107.8,
+   "pendienteCobro": 317,
    "detalle": [
     {
      "reserva": "2026-11-02",
@@ -1230,16 +1229,6 @@
      "saldo": 0
     },
     {
-     "reserva": "2026-11-07",
-     "salida": "2027-03-07",
-     "cliente": "diane",
-     "ruta": "Areguá → Foz do Iguaçu",
-     "tipo": "Traslado",
-     "monto": 447,
-     "comision": 8.94,
-     "saldo": 313
-    },
-    {
      "reserva": "2026-11-10",
      "salida": "2026-11-10",
      "cliente": "petra",
@@ -1258,16 +1247,6 @@
      "monto": 197,
      "comision": 3.94,
      "saldo": 0
-    },
-    {
-     "reserva": "2026-11-10",
-     "salida": "2027-01-01",
-     "cliente": "taryn",
-     "ruta": "ASU-FOZ-ASU",
-     "tipo": "Traslado",
-     "monto": 1659,
-     "comision": 33.18,
-     "saldo": 1161
     },
     {
      "reserva": "2026-11-11",
