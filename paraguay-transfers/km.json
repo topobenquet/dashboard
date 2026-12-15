@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:10:13.876Z",
+ "generated": "2026-12-15T23:10:02.439Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -116,9 +116,11 @@
    "km": 25,
    "tanqueIni": 0.55,
    "tanqueFin": 0.5,
-   "traslados": [],
-   "kmEsperado": null,
-   "desvio": null,
+   "traslados": [
+    "Asunción → Aeropuerto Silvio Pettirossi"
+   ],
+   "kmEsperado": 40,
+   "desvio": -0.375,
    "combustiblePagado": null,
    "combustibleCargado": null,
    "combustibleCorresponde": 29375,
@@ -2895,7 +2897,24 @@
    "odo": 93309
   }
  ],
- "proximos": [],
+ "proximos": [
+  {
+   "fecha": "2026-12-15",
+   "chofer": "Alfredo",
+   "vehiculo": "H1",
+   "ruta": "Asunción → Aeropuerto Silvio Pettirossi",
+   "km": 40,
+   "adelanto": 52000
+  },
+  {
+   "fecha": "2026-12-16",
+   "chofer": "Alfredo",
+   "vehiculo": "H1",
+   "ruta": "Fernando de la Mora → Aeropuerto Silvio Pettirossi",
+   "km": 40,
+   "adelanto": 52000
+  }
+ ],
  "alertas": [
   {
    "key": "hueco:H1:104692:104731",
