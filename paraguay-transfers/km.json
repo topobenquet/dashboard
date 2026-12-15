@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T11:10:03.106Z",
+ "generated": "2026-12-15T11:10:06.748Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 104692
+   "ultimoKm": 104756
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -75,10 +75,10 @@
  },
  "resumen": {
   "H1": {
-   "kmViajes": 232,
-   "kmFuera": 38,
-   "viajes": 4,
-   "costoComb": 317250,
+   "kmViajes": 257,
+   "kmFuera": 77,
+   "viajes": 5,
+   "costoComb": 392450,
    "pagado": 0
   },
   "Voxy": {
@@ -92,8 +92,8 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 7,
-   "conFoto": 7
+   "lecturas": 9,
+   "conFoto": 9
   },
   {
    "chofer": "Gustavo",
@@ -107,28 +107,25 @@
    "choferes": [
     "Alfredo"
    ],
-   "fechaIni": "2026-12-13",
-   "fechaFin": "2026-12-13",
-   "horaIni": "04:04",
-   "horaFin": null,
-   "kmIni": 104692,
-   "kmFin": null,
-   "km": null,
-   "tanqueIni": 0.65,
-   "tanqueFin": null,
-   "traslados": [
-    "Asunción airport → Garden hill",
-    "Hotel.Vivarium-AERO"
-   ],
-   "kmEsperado": 40,
+   "fechaIni": "2026-12-14",
+   "fechaFin": "2026-12-15",
+   "horaIni": "23:06",
+   "horaFin": "00:33",
+   "kmIni": 104731,
+   "kmFin": 104756,
+   "km": 25,
+   "tanqueIni": 0.55,
+   "tanqueFin": 0.5,
+   "traslados": [],
+   "kmEsperado": null,
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": null,
+   "combustibleCorresponde": 29375,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
-   "abierto": true,
+   "abierto": false,
    "inferido": false
   },
   {
@@ -1664,6 +1661,18 @@
  "huecos": [
   {
    "vehiculo": "H1",
+   "desde": 104692,
+   "hasta": 104731,
+   "km": 39,
+   "fechaDesde": "2026-12-13",
+   "fechaHasta": "2026-12-14",
+   "choferes": [
+    "Alfredo"
+   ],
+   "sinFinal": true
+  },
+  {
+   "vehiculo": "H1",
    "desde": 104691,
    "hasta": 104692,
    "km": 1,
@@ -2878,11 +2887,11 @@
  "proximos": [],
  "alertas": [
   {
-   "key": "final:H1:104692",
-   "nivel": "grupo",
-   "texto": "🚐 Alfredo, falta el km FINAL del viaje que arrancó el 13/12 a las 04:04 (km inicio 104.692). Mandá la foto del tablero con el número.",
-   "ts": 1797145468,
-   "fecha": "2026-12-13"
+   "key": "hueco:H1:104692:104731",
+   "nivel": "juan",
+   "texto": "H1: 39 km sin traslado entre el 13/12 (km 104.692, Alfredo) y el 14/12 (km 104.731, Alfredo); no hubo km final.",
+   "ts": 1797300407,
+   "fecha": "2026-12-14"
   },
   {
    "key": "desvio:H1:104613",
