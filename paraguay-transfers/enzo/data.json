@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:30:05.689Z",
+ "generated": "2026-12-15T20:30:24.004Z",
  "hoy": "2026-12-15",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,25 +50,25 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 15,
-   "ventas": 7,
-   "facturacion": 1014,
-   "proyeccion": 2095.6,
-   "base": 20.28,
+   "ventas": 8,
+   "facturacion": 1049.48,
+   "proyeccion": 2168.93,
+   "base": 20.99,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 16986,
+    "falta": 16950.52,
     "bono": 100
    },
    "ticketsAltos": 1,
    "bonoTicket": 10,
    "margen": 0.579,
    "margenOk": true,
-   "sinCostos": 1,
+   "sinCostos": 2,
    "bonoAplica": true,
    "bonoTotal": 10,
-   "total": 30.28,
+   "total": 30.99,
    "pendienteCobro": 0,
    "semanas": [
     {
@@ -81,10 +81,21 @@
     },
     {
      "lunes": "2026-12-14",
-     "monto": 224
+     "monto": 259.48
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-15",
+     "salida": "2026-12-16",
+     "cliente": "fm",
+     "ruta": "Fernando de la Mora → Aeropuerto Silvio Pettirossi",
+     "tipo": "Traslado",
+     "monto": 35.48,
+     "margen": null,
+     "alto": false,
+     "saldo": 0
+    },
     {
      "reserva": "2026-12-15",
      "salida": "2026-12-19",
@@ -924,9 +935,9 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 2,
-   "facturacion": 224,
-   "comision": 4.48,
+   "ventas": 3,
+   "facturacion": 259.48,
+   "comision": 5.19,
    "pendienteCobro": 0,
    "detalle": [
     {
@@ -937,6 +948,16 @@
      "tipo": "Tour",
      "monto": 177,
      "comision": 3.54,
+     "saldo": 0
+    },
+    {
+     "reserva": "2026-12-15",
+     "salida": "2026-12-16",
+     "cliente": "fm",
+     "ruta": "Fernando de la Mora → Aeropuerto Silvio Pettirossi",
+     "tipo": "Traslado",
+     "monto": 35.48,
+     "comision": 0.71,
      "saldo": 0
     },
     {
