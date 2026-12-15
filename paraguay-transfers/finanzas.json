@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:30:29.883Z",
+ "generated": "2026-12-15T22:00:13.895Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -188,16 +188,17 @@
   },
   {
    "fecha": "2026-12-15",
-   "in": 82.09,
-   "out": 215.31,
-   "n": 3,
+   "in": 1676.99,
+   "out": 379.26,
+   "n": 8,
    "porFuente": {
     "Stripe": 47,
-    "WhatsApp · Pagos": -215.31,
-    "Transferencia": 35.09
+    "WhatsApp · Pagos": -357.25,
+    "WhatsApp · Alfredo": -22.01,
+    "Transferencia": 1629.99
    },
-   "neto": -133.22,
-   "acum": -3805.17
+   "neto": 1297.73,
+   "acum": -2374.22
   }
  ],
  "movimientos": [
@@ -965,12 +966,76 @@
    }
   },
   {
+   "d": "2026-12-15",
+   "t": "out",
+   "usd": 95.69,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Ingrid: pago a ingrid por traslado a formosa 16/12",
+   "gs": 600000,
+   "rub": {
+    "chofer": 95.69,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-15",
+   "t": "out",
+   "usd": 6.38,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Hugo: pago por 8 km extra Nazareno 14/12",
+   "gs": 40000,
+   "rub": {
+    "chofer": 6.38,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-15",
+   "t": "out",
+   "usd": 22.01,
+   "fuente": "WhatsApp · Alfredo",
+   "det": "Alfredo: pago traslado a alfredo, trasnfer  francisco 15/12",
+   "gs": 138000,
+   "rub": {
+    "chofer": 22.01,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-15",
+   "t": "out",
+   "usd": 39.87,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: pago alfredo jara transfer 16/12 00:15hs",
+   "gs": 250000,
+   "rub": {
+    "chofer": 39.87,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
    "fuente": "Transferencia",
    "det": "Hector Espinola Lomaquis (comprobante en Pagos)",
    "gs": 2210240
+  },
+  {
+   "d": "2026-12-15",
+   "t": "in",
+   "usd": 1594.9,
+   "fuente": "Transferencia",
+   "det": "cliente (comprobante en Pagos)",
+   "gs": 10000000
   },
   {
    "d": "2026-12-08",
