@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:10:06.748Z",
+ "generated": "2026-12-15T19:10:13.876Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 104756
+   "ultimoKm": 104763
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -76,9 +76,9 @@
  "resumen": {
   "H1": {
    "kmViajes": 257,
-   "kmFuera": 77,
+   "kmFuera": 84,
    "viajes": 5,
-   "costoComb": 392450,
+   "costoComb": 400675,
    "pagado": 0
   },
   "Voxy": {
@@ -92,8 +92,8 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 9,
-   "conFoto": 9
+   "lecturas": 10,
+   "conFoto": 10
   },
   {
    "chofer": "Gustavo",
@@ -1659,6 +1659,17 @@
   }
  ],
  "huecos": [
+  {
+   "vehiculo": "H1",
+   "desde": 104756,
+   "hasta": 104763,
+   "km": 7,
+   "fechaDesde": "2026-12-15",
+   "fechaHasta": "2026-12-15",
+   "choferes": [
+    "Alfredo"
+   ]
+  },
   {
    "vehiculo": "H1",
    "desde": 104692,
