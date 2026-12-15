@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T22:01:23.293Z",
-  "lastSyncLabel": "14 Dic 2026",
+  "generated": "2026-12-15T10:21:19.107Z",
+  "lastSyncLabel": "15 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
     {
@@ -316,10 +316,10 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 129,
+      "leads": 138,
       "reservas": 13,
       "revenue": 4654.36,
-      "chofer": 3341.61,
+      "chofer": 3454.51,
       "comb": 0,
       "peajes": 0,
       "comision": 347.75,
@@ -327,17 +327,17 @@
       "otros": 0,
       "gAds": 177,
       "meta": 0,
-      "costoSheet": 2574.97,
-      "gananciaSheet": 7336.27,
-      "leadsPy": 52,
+      "costoSheet": 2687.87,
+      "gananciaSheet": 7221.17,
+      "leadsPy": 57,
       "ventasPy": 5,
       "ventasExt": 7,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 27,
-      "revenueRealizado": 6016.5,
-      "netoRealizado": 2641.31,
-      "ganancia": 2464.31,
+      "viajesRealizados": 28,
+      "revenueRealizado": 6383.5,
+      "netoRealizado": 2884.4,
+      "ganancia": 2707.4,
       "sinCosto": {
         "viajes": 0,
         "usd": 0
@@ -424,19 +424,19 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 177.46,
-      "clicks": 88,
-      "impr": 5476,
+      "spend": 177.49,
+      "clicks": 89,
+      "impr": 5704,
       "conv": 14
     }
   ],
-  "hoy": "2026-12-14",
+  "hoy": "2026-12-15",
   "porRealizar": {
-    "viajes": 23,
-    "usd": 10435,
+    "viajes": 22,
+    "usd": 10068,
     "reservadosEsteMes": {
-      "viajes": 1,
-      "usd": 367
+      "viajes": 0,
+      "usd": 0
     }
   },
   "trips": [
@@ -7885,15 +7885,15 @@
       "route": "AERO-Hotel./",
       "cliente": "gisselle",
       "pais": "Paraguay",
-      "conductor": "",
+      "conductor": "Dario Centurion",
       "pago": 367,
       "sena": 367,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 355.99,
+      "choferCost": 112.9,
+      "neto": 243.09,
       "fechaReserva": "11/12/26",
       "fechaSalida": "15/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8033,7 +8033,8 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-14": 13,
+      "2026-12-15": 2,
+      "2026-12-14": 20,
       "2026-12-13": 9,
       "2026-12-12": 6,
       "2026-12-11": 7,
@@ -8081,7 +8082,8 @@
       "2026-11-01": 10
     },
     "leadsPy": {
-      "2026-12-14": 9,
+      "2026-12-15": 2,
+      "2026-12-14": 12,
       "2026-12-13": 4,
       "2026-12-12": 1,
       "2026-12-11": 2,
@@ -8444,7 +8446,8 @@
       "2026-12-11": 0.31,
       "2026-12-12": 2.22,
       "2026-12-13": 2.73,
-      "2026-12-14": 2.2
+      "2026-12-14": 2.2,
+      "2026-12-15": 0.03
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8560,7 +8563,7 @@
   "resenas": {
     "count": 100,
     "rating": 5,
-    "actualizado": "2026-12-14T20:10:12.158Z",
+    "actualizado": "2026-12-14T23:10:27.875Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -9039,7 +9042,7 @@
   "argentina": {
     "desde": "2026-08-01",
     "daily": {
-      "2026-12-14": 14,
+      "2026-12-14": 17,
       "2026-12-03": 14,
       "2026-11-27": 22,
       "2026-11-26": 17,
@@ -9159,10 +9162,11 @@
       "2026-12-10": 13,
       "2026-12-11": 15,
       "2026-12-12": 22,
-      "2026-12-13": 12
+      "2026-12-13": 12,
+      "2026-12-15": 1
     },
     "monthly": {
-      "Diciembre": 273,
+      "Diciembre": 277,
       "Noviembre": 564,
       "Octubre": 510,
       "Septiembre": 213,
