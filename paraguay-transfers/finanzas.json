@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T10:20:10.376Z",
+ "generated": "2026-12-15T14:30:08.635Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -185,6 +185,17 @@
    },
    "neto": -1866.06,
    "acum": -3671.95
+  },
+  {
+   "fecha": "2026-12-15",
+   "in": 0,
+   "out": 215.31,
+   "n": 1,
+   "porFuente": {
+    "WhatsApp · Pagos": -215.31
+   },
+   "neto": -215.31,
+   "acum": -3887.26
   }
  ],
  "movimientos": [
@@ -925,6 +936,20 @@
    "gs": 3333000,
    "rub": {
     "chofer": 531.58,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-15",
+   "t": "out",
+   "usd": 215.31,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Fatima: Pago por traslados de Laura cubillo dia 14,15 y 16",
+   "gs": 1350000,
+   "rub": {
+    "chofer": 215.31,
     "comb": 0,
     "peajes": 0,
     "otros": 0
