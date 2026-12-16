@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T14:30:12.083Z",
+ "generated": "2026-12-16T20:30:10.599Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6357.56,
-  "stripePendiente": 869.81,
+  "stripePendiente": 931.65,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -202,17 +202,25 @@
   },
   {
    "fecha": "2026-12-16",
-   "in": 192.83,
+   "in": 257.83,
    "out": 0,
-   "n": 2,
+   "n": 3,
    "porFuente": {
+    "Stripe": 65,
     "Transferencia": 192.83
    },
-   "neto": 192.83,
-   "acum": -2618.71
+   "neto": 257.83,
+   "acum": -2553.71
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-16",
+   "t": "in",
+   "usd": 65,
+   "fuente": "Stripe",
+   "det": "Lucio Tortosa"
+  },
   {
    "d": "2026-12-15",
    "t": "in",
@@ -1204,10 +1212,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 23,
-   "bruto": 3798.32,
-   "comision": 162.2,
-   "pct": 4.27,
+   "cobros": 24,
+   "bruto": 3863.32,
+   "comision": 165.36,
+   "pct": 4.28,
    "nota": "medido cobro por cobro"
   },
   {
