@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T22:30:05.872Z",
- "hoy": "2026-12-15",
+ "generated": "2026-12-16T10:21:51.014Z",
+ "hoy": "2026-12-16",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
   "desde": "2026-10",
@@ -49,16 +49,16 @@
    "mes": "2026-12",
    "enCurso": true,
    "diasMes": 31,
-   "diasPasados": 15,
+   "diasPasados": 16,
    "ventas": 8,
-   "facturacion": 1083,
-   "proyeccion": 2238.2,
-   "base": 21.66,
+   "facturacion": 1193,
+   "proyeccion": 2311.44,
+   "base": 23.86,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 16917,
+    "falta": 16807,
     "bono": 100
    },
    "ticketsAltos": 1,
@@ -68,8 +68,8 @@
    "sinCostos": 1,
    "bonoAplica": true,
    "bonoTotal": 10,
-   "total": 31.66,
-   "pendienteCobro": 33.52,
+   "total": 33.86,
+   "pendienteCobro": 110,
    "semanas": [
     {
      "lunes": "2026-11-30",
@@ -81,7 +81,7 @@
     },
     {
      "lunes": "2026-12-14",
-     "monto": 293
+     "monto": 403
     }
    ],
    "detalle": [
@@ -94,7 +94,7 @@
      "monto": 69,
      "margen": 0.39,
      "alto": false,
-     "saldo": 33.52
+     "saldo": 0
     },
     {
      "reserva": "2026-12-15",
@@ -102,10 +102,10 @@
      "cliente": "gabriel",
      "ruta": "Aeropuerto de Asunción → Terminal de ómnibus de Clorinda",
      "tipo": "Traslado",
-     "monto": 47,
+     "monto": 157,
      "margen": null,
      "alto": false,
-     "saldo": 0
+     "saldo": 110
     },
     {
      "reserva": "2026-12-14",
@@ -181,29 +181,29 @@
    "diasMes": 30,
    "diasPasados": 30,
    "ventas": 22,
-   "facturacion": 9464,
-   "proyeccion": 9464,
-   "base": 189.28,
+   "facturacion": 9847,
+   "proyeccion": 9847,
+   "base": 196.94,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 8536,
+    "falta": 8153,
     "bono": 100
    },
-   "ticketsAltos": 11,
-   "bonoTicket": 110,
+   "ticketsAltos": 12,
+   "bonoTicket": 120,
    "margen": 0.3968,
    "margenOk": true,
    "sinCostos": 3,
    "bonoAplica": true,
-   "bonoTotal": 110,
-   "total": 299.28,
-   "pendienteCobro": 317,
+   "bonoTotal": 120,
+   "total": 316.94,
+   "pendienteCobro": 700,
    "semanas": [
     {
      "lunes": "2026-11-02",
-     "monto": 3617
+     "monto": 4000
     },
     {
      "lunes": "2026-11-09",
@@ -408,14 +408,14 @@
     },
     {
      "reserva": "2026-11-05",
-     "salida": "2026-12-28",
+     "salida": "2026-12-31",
      "cliente": "jacques",
      "ruta": "Encarnacion-ASU",
      "tipo": "Traslado",
-     "monto": 164,
+     "monto": 547,
      "margen": null,
-     "alto": false,
-     "saldo": 0
+     "alto": true,
+     "saldo": 383
     },
     {
      "reserva": "2026-11-04",
@@ -469,25 +469,25 @@
    "diasMes": 31,
    "diasPasados": 31,
    "ventas": 38,
-   "facturacion": 12895.05,
-   "proyeccion": 12895.05,
-   "base": 257.9,
+   "facturacion": 13544.05,
+   "proyeccion": 13544.05,
+   "base": 270.88,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 5104.95,
+    "falta": 4455.95,
     "bono": 100
    },
-   "ticketsAltos": 15,
-   "bonoTicket": 150,
-   "margen": 0.42840000000000006,
+   "ticketsAltos": 16,
+   "bonoTicket": 160,
+   "margen": 0.48869999999999997,
    "margenOk": true,
-   "sinCostos": 20,
+   "sinCostos": 19,
    "bonoAplica": false,
-   "bonoTotal": 150,
-   "total": 257.9,
-   "pendienteCobro": 37,
+   "bonoTotal": 160,
+   "total": 270.88,
+   "pendienteCobro": 686,
    "semanas": [
     {
      "lunes": "2026-10-05",
@@ -495,7 +495,7 @@
     },
     {
      "lunes": "2026-10-12",
-     "monto": 3187
+     "monto": 3836
     },
     {
      "lunes": "2026-10-19",
@@ -755,10 +755,10 @@
      "cliente": "pedro",
      "ruta": "FOZ-ASU",
      "tipo": "Traslado",
-     "monto": 278,
-     "margen": null,
-     "alto": false,
-     "saldo": 0
+     "monto": 927,
+     "margen": 0.93,
+     "alto": true,
+     "saldo": 649
     },
     {
      "reserva": "2026-10-13",
@@ -936,9 +936,9 @@
    "cerrada": false,
    "pagada": false,
    "ventas": 3,
-   "facturacion": 293,
-   "comision": 5.86,
-   "pendienteCobro": 33.52,
+   "facturacion": 403,
+   "comision": 8.06,
+   "pendienteCobro": 110,
    "detalle": [
     {
      "reserva": "2026-12-14",
@@ -958,7 +958,7 @@
      "tipo": "Traslado",
      "monto": 69,
      "comision": 1.38,
-     "saldo": 33.52
+     "saldo": 0
     },
     {
      "reserva": "2026-12-15",
@@ -966,9 +966,9 @@
      "cliente": "gabriel",
      "ruta": "Aeropuerto de Asunción → Terminal de ómnibus de Clorinda",
      "tipo": "Traslado",
-     "monto": 47,
-     "comision": 0.94,
-     "saldo": 0
+     "monto": 157,
+     "comision": 3.14,
+     "saldo": 110
     }
    ]
   },
@@ -1165,9 +1165,9 @@
    "cerrada": true,
    "pagada": false,
    "ventas": 11,
-   "facturacion": 5390,
-   "comision": 107.8,
-   "pendienteCobro": 317,
+   "facturacion": 5773,
+   "comision": 115.46,
+   "pendienteCobro": 700,
    "detalle": [
     {
      "reserva": "2026-11-02",
@@ -1211,13 +1211,13 @@
     },
     {
      "reserva": "2026-11-05",
-     "salida": "2026-12-28",
+     "salida": "2026-12-31",
      "cliente": "jacques",
      "ruta": "Encarnacion-ASU",
      "tipo": "Traslado",
-     "monto": 164,
-     "comision": 3.28,
-     "saldo": 0
+     "monto": 547,
+     "comision": 10.94,
+     "saldo": 383
     },
     {
      "reserva": "2026-11-06",
