@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-16T00:30:07.638Z",
+ "generated": "2026-12-16T10:20:05.979Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
  "mesLabel": "Diciembre 2026",
  "saldos": {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-16",
   "itauGs": 43605,
   "uenoGs": 4673836,
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6357.56,
-  "stripePendiente": 149.87,
+  "stripePendiente": 869.81,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -189,16 +189,27 @@
   {
    "fecha": "2026-12-15",
    "in": 1676.99,
-   "out": 379.26,
-   "n": 8,
+   "out": 816.58,
+   "n": 9,
    "porFuente": {
     "Stripe": 47,
-    "WhatsApp · Pagos": -357.25,
+    "WhatsApp · Pagos": -794.57,
     "WhatsApp · Alfredo": -22.01,
     "Transferencia": 1629.99
    },
-   "neto": 1297.73,
-   "acum": -2374.22
+   "neto": 860.41,
+   "acum": -2811.54
+  },
+  {
+   "fecha": "2026-12-16",
+   "in": 35.09,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Transferencia": 35.09
+   },
+   "neto": 35.09,
+   "acum": -2776.45
   }
  ],
  "movimientos": [
@@ -1022,6 +1033,20 @@
    }
   },
   {
+   "d": "2026-12-15",
+   "t": "out",
+   "usd": 437.32,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Enzo: pago comisiones",
+   "gs": 2742000,
+   "rub": {
+    "chofer": 0,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 437.32
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1067,6 +1092,14 @@
    "usd": 35.09,
    "fuente": "Transferencia",
    "det": "MOLINAS, HUMBERTO (comprobante en GHL)",
+   "gs": 220000
+  },
+  {
+   "d": "2026-12-16",
+   "t": "in",
+   "usd": 35.09,
+   "fuente": "Transferencia",
+   "det": "MOLINAS GARABANO, HUMBERTO FABIAN (comprobante en GHL)",
    "gs": 220000
   }
  ],
@@ -1363,6 +1396,22 @@
    "gs": 1400000,
    "usd": 223.29,
    "concepto": "Este pago al final nunca se concretó. Los no salieron de la ",
+   "motivo": "mencionado en el chat, sin comprobante"
+  },
+  {
+   "fecha": "2026-12-15",
+   "grupo": "Alfredo",
+   "gs": 300000,
+   "usd": 47.85,
+   "concepto": "+ 80.000 Viático: 380.000.",
+   "motivo": "mencionado en el chat, sin comprobante"
+  },
+  {
+   "fecha": "2026-12-15",
+   "grupo": "Alfredo",
+   "gs": 180000,
+   "usd": 28.71,
+   "concepto": "City Tour: + 80.000 viático",
    "motivo": "mencionado en el chat, sin comprobante"
   }
  ],
