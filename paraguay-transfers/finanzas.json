@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T10:20:05.979Z",
+ "generated": "2026-12-16T14:30:12.083Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -202,14 +202,14 @@
   },
   {
    "fecha": "2026-12-16",
-   "in": 35.09,
+   "in": 192.83,
    "out": 0,
-   "n": 1,
+   "n": 2,
    "porFuente": {
-    "Transferencia": 35.09
+    "Transferencia": 192.83
    },
-   "neto": 35.09,
-   "acum": -2776.45
+   "neto": 192.83,
+   "acum": -2618.71
   }
  ],
  "movimientos": [
@@ -1061,6 +1061,14 @@
    "fuente": "Transferencia",
    "det": "cliente (comprobante en Pagos)",
    "gs": 10000000
+  },
+  {
+   "d": "2026-12-16",
+   "t": "in",
+   "usd": 157.74,
+   "fuente": "Transferencia",
+   "det": "HECTOR ESPINOLA LOMAQUIS (comprobante en Pagos)",
+   "gs": 989000
   },
   {
    "d": "2026-12-08",
