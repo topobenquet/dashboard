@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T10:21:20.558Z",
+  "generated": "2026-12-17T22:02:06.655Z",
   "lastSyncLabel": "17 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 168,
-      "reservas": 19,
-      "revenue": 6849.18,
-      "chofer": 8683.54,
+      "leads": 177,
+      "reservas": 20,
+      "revenue": 8688.18,
+      "chofer": 9675.48,
       "comb": 0,
-      "peajes": 21.94,
-      "comision": 504.59,
+      "peajes": 0,
+      "comision": 508.88,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 180,
+      "gAds": 182,
       "meta": 0,
-      "costoSheet": 9217.64,
-      "gananciaSheet": 13646.83,
-      "leadsPy": 71,
+      "costoSheet": 10171.46,
+      "gananciaSheet": 12584,
+      "leadsPy": 73,
       "ventasPy": 9,
-      "ventasExt": 9,
+      "ventasExt": 10,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
       "viajesRealizados": 32,
-      "revenueRealizado": 13794.5,
-      "netoRealizado": 4947.79,
-      "ganancia": 4767.79,
+      "revenueRealizado": 13376.53,
+      "netoRealizado": 4381.07,
+      "ganancia": 4199.07,
       "sinCosto": {
-        "viajes": 1,
-        "usd": 879.03
+        "viajes": 0,
+        "usd": 0
       }
     }
   ],
@@ -424,9 +424,9 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 180.07,
-      "clicks": 96,
-      "impr": 6728,
+      "spend": 181.85,
+      "clicks": 98,
+      "impr": 7011,
       "conv": 15
     }
   ],
@@ -937,16 +937,16 @@
     },
     {
       "mes": "Diciembre",
-      "route": "Aeropuerto → Factoría hotel → Sheraton",
-      "cliente": "gisselle",
-      "pais": "Paraguay",
+      "route": "",
+      "cliente": "maksym storoshchuk",
+      "pais": "Países Bajos",
       "conductor": "",
-      "pago": 367,
-      "sena": 65,
+      "pago": 619,
+      "sena": 619,
       "restante": 0,
       "choferCost": 0,
-      "neto": 355.99,
-      "fechaReserva": "16/12/26",
+      "neto": 600.43,
+      "fechaReserva": "17/12/26",
       "fechaSalida": "",
       "estado": "sinFecha"
     },
@@ -6703,9 +6703,9 @@
       "conductor": "Alfredo Sánchez PT",
       "pago": 927,
       "sena": 278,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 864.35,
+      "restante": 649,
+      "choferCost": 129.03,
+      "neto": 770.16,
       "fechaReserva": "14/10/26",
       "fechaSalida": "24/12/26",
       "estado": "porRealizar"
@@ -7958,32 +7958,17 @@
     {
       "mes": "Diciembre",
       "route": "CDE-ASU",
-      "cliente": "maks",
-      "pais": "Ucrania",
-      "conductor": "Dario Centurion",
-      "pago": 1297,
-      "sena": 0,
-      "restante": 0,
-      "choferCost": 564.52,
-      "neto": 693.57,
-      "fechaReserva": "10/12/26",
-      "fechaSalida": "17/12/26",
-      "estado": "realizado"
-    },
-    {
-      "mes": "Diciembre",
-      "route": "CDE-ASU",
       "cliente": "pablo alzate",
       "pais": "Colombia",
-      "conductor": "",
+      "conductor": "Juan Vera CDE",
       "pago": 879.03,
-      "sena": 0,
+      "sena": 260,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 852.66,
+      "choferCost": 725.81,
+      "neto": 126.85,
       "fechaReserva": "16/12/26",
       "fechaSalida": "17/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -7994,8 +7979,8 @@
       "pago": 157,
       "sena": 47,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 152.29,
+      "choferCost": 64.52,
+      "neto": 87.77,
       "fechaReserva": "15/12/26",
       "fechaSalida": "19/12/26",
       "estado": "porRealizar"
@@ -8009,8 +7994,8 @@
       "pago": 667,
       "sena": 199,
       "restante": 0,
-      "choferCost": 40.32,
-      "neto": 606.67,
+      "choferCost": 346.77,
+      "neto": 300.22,
       "fechaReserva": "16/11/26",
       "fechaSalida": "20/12/26",
       "estado": "porRealizar"
@@ -8039,8 +8024,8 @@
       "pago": 717,
       "sena": 206,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 695.49,
+      "choferCost": 330.65,
+      "neto": 364.84,
       "fechaReserva": "13/10/26",
       "fechaSalida": "24/12/26",
       "estado": "porRealizar"
@@ -8138,7 +8123,7 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-17": 2,
+      "2026-12-17": 11,
       "2026-12-16": 10,
       "2026-12-15": 20,
       "2026-12-14": 20,
@@ -8189,6 +8174,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
+      "2026-12-17": 2,
       "2026-12-16": 4,
       "2026-12-15": 12,
       "2026-12-14": 12,
@@ -8219,7 +8205,8 @@
       "2026-12-14": 2,
       "2026-12-11": 1,
       "2026-12-15": 3,
-      "2026-12-16": 2
+      "2026-12-16": 1,
+      "2026-12-17": 2
     },
     "gads": {
       "2026-01-01": 19.99,
@@ -8559,7 +8546,7 @@
       "2026-12-14": 2.2,
       "2026-12-15": 1.7,
       "2026-12-16": 0.92,
-      "2026-12-17": 0
+      "2026-12-17": 1.77
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8675,7 +8662,7 @@
   "resenas": {
     "count": 103,
     "rating": 5,
-    "actualizado": "2026-12-16T23:10:30.436Z",
+    "actualizado": "2026-12-17T20:10:02.029Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -9126,6 +9113,11 @@
         "fecha": "2026-12-16",
         "count": 103,
         "rating": 5
+      },
+      {
+        "fecha": "2026-12-17",
+        "count": 103,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -9287,10 +9279,10 @@
       "2026-12-12": 22,
       "2026-12-13": 12,
       "2026-12-16": 14,
-      "2026-12-17": 2
+      "2026-12-17": 12
     },
     "monthly": {
-      "Diciembre": 313,
+      "Diciembre": 323,
       "Noviembre": 565,
       "Octubre": 510,
       "Septiembre": 213,
