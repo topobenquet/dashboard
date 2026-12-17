@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:30:11.977Z",
+ "generated": "2026-12-17T18:30:11.023Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 6507.43,
-  "stripePendiente": 2514.41,
+  "stripeDisponible": 6398.43,
+  "stripePendiente": 2544.7,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -215,17 +215,24 @@
   },
   {
    "fecha": "2026-12-17",
-   "in": 1188,
+   "in": 1220,
    "out": 0,
-   "n": 1,
+   "n": 2,
    "porFuente": {
-    "Stripe": 1188
+    "Stripe": 1220
    },
-   "neto": 1188,
-   "acum": -1528.34
+   "neto": 1220,
+   "acum": -1496.34
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-17",
+   "t": "in",
+   "usd": 32,
+   "fuente": "Stripe",
+   "det": "Marvin Busch"
+  },
   {
    "d": "2026-12-17",
    "t": "in",
@@ -1280,10 +1287,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 26,
-   "bruto": 5311.32,
-   "comision": 229.67,
-   "pct": 4.32,
+   "cobros": 27,
+   "bruto": 5343.32,
+   "comision": 231.38,
+   "pct": 4.33,
    "nota": "medido cobro por cobro"
   },
   {
@@ -1454,7 +1461,7 @@
   },
   {
    "nivel": "warn",
-   "texto": "$6,507 disponibles en Stripe sin girar."
+   "texto": "$6,398 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [
