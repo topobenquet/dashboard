@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:21:50.737Z",
+ "generated": "2026-12-17T18:30:04.694Z",
  "hoy": "2026-12-17",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -63,13 +63,13 @@
    },
    "ticketsAltos": 3,
    "bonoTicket": 30,
-   "margen": 0.4874,
+   "margen": 0.35159999999999997,
    "margenOk": true,
-   "sinCostos": 3,
+   "sinCostos": 1,
    "bonoAplica": true,
    "bonoTotal": 30,
    "total": 80.08,
-   "pendienteCobro": 1291.03,
+   "pendienteCobro": 1031.03,
    "semanas": [
     {
      "lunes": "2026-11-30",
@@ -92,9 +92,9 @@
      "ruta": "CDE-ASU",
      "tipo": "Traslado",
      "monto": 879.03,
-     "margen": null,
+     "margen": 0.14,
      "alto": true,
-     "saldo": 879.03
+     "saldo": 619.03
     },
     {
      "reserva": "2026-12-16",
@@ -125,7 +125,7 @@
      "ruta": "Aeropuerto de Asunción → Terminal de ómnibus de Clorinda",
      "tipo": "Traslado",
      "monto": 157,
-     "margen": null,
+     "margen": 0.56,
      "alto": false,
      "saldo": 110
     },
@@ -503,13 +503,13 @@
    },
    "ticketsAltos": 16,
    "bonoTicket": 160,
-   "margen": 0.48869999999999997,
+   "margen": 0.47659999999999997,
    "margenOk": true,
    "sinCostos": 19,
    "bonoAplica": false,
    "bonoTotal": 160,
    "total": 270.88,
-   "pendienteCobro": 686,
+   "pendienteCobro": 37,
    "semanas": [
     {
      "lunes": "2026-10-05",
@@ -778,9 +778,9 @@
      "ruta": "FOZ-ASU",
      "tipo": "Traslado",
      "monto": 927,
-     "margen": 0.93,
+     "margen": 0.83,
      "alto": true,
-     "saldo": 649
+     "saldo": 0
     },
     {
      "reserva": "2026-10-13",
@@ -960,7 +960,7 @@
    "ventas": 5,
    "facturacion": 1649.03,
    "comision": 32.98,
-   "pendienteCobro": 1291.03,
+   "pendienteCobro": 1031.03,
    "detalle": [
     {
      "reserva": "2026-12-14",
@@ -1000,7 +1000,7 @@
      "tipo": "Traslado",
      "monto": 879.03,
      "comision": 17.58,
-     "saldo": 879.03
+     "saldo": 619.03
     },
     {
      "reserva": "2026-12-16",
@@ -1326,7 +1326,7 @@
  ],
  "sinReserva": 0,
  "restoEquipo": {
-  "Bot": 2961.5,
+  "Bot": 1664.5,
   "Sin asignar": 3034
  }
 }
