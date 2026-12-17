@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:10:03.024Z",
+ "generated": "2026-12-17T00:40:31.292Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -2932,6 +2932,13 @@
   }
  ],
  "alertas": [
+  {
+   "key": "sinkm:Alfredo:2026-12-16:Fernando de la Mora → Aeropuerto Silvio Pettirossi",
+   "nivel": "grupo",
+   "texto": "🚐 Alfredo, no encontré las fotos del km de INICIO y FINAL del traslado Fernando de la Mora → Aeropuerto Silvio Pettirossi del 16/12. Mandalas con el número escrito, por favor.",
+   "ts": 1797476399,
+   "fecha": "2026-12-16"
+  },
   {
    "key": "hueco:H1:104692:104731",
    "nivel": "juan",
