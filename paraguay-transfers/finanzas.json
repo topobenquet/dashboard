@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:20:07.398Z",
+ "generated": "2026-12-17T16:30:11.977Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6507.43,
-  "stripePendiente": 1173.14,
+  "stripePendiente": 2514.41,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -212,9 +212,27 @@
    },
    "neto": 95.2,
    "acum": -2716.34
+  },
+  {
+   "fecha": "2026-12-17",
+   "in": 1188,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 1188
+   },
+   "neto": 1188,
+   "acum": -1528.34
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-17",
+   "t": "in",
+   "usd": 1188,
+   "fuente": "Stripe",
+   "det": "Alina Gamsakhurdia"
+  },
   {
    "d": "2026-12-16",
    "t": "in",
@@ -1262,10 +1280,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 25,
-   "bruto": 4123.32,
-   "comision": 177.1,
-   "pct": 4.3,
+   "cobros": 26,
+   "bruto": 5311.32,
+   "comision": 229.67,
+   "pct": 4.32,
    "nota": "medido cobro por cobro"
   },
   {
