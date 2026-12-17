@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:00:17.435Z",
+ "generated": "2026-12-17T00:30:33.788Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 6357.56,
-  "stripePendiente": 1323.01,
+  "stripeDisponible": 6507.43,
+  "stripePendiente": 1173.14,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -203,14 +203,15 @@
   {
    "fecha": "2026-12-16",
    "in": 517.83,
-   "out": 0,
-   "n": 4,
+   "out": 422.63,
+   "n": 7,
    "porFuente": {
     "Stripe": 325,
+    "WhatsApp · Pagos": -422.63,
     "Transferencia": 192.83
    },
-   "neto": 517.83,
-   "acum": -2293.71
+   "neto": 95.2,
+   "acum": -2716.34
   }
  ],
  "movimientos": [
@@ -1062,6 +1063,48 @@
    }
   },
   {
+   "d": "2026-12-16",
+   "t": "out",
+   "usd": 342.9,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Hugo: Pago Mellisa",
+   "gs": 2150000,
+   "rub": {
+    "chofer": 342.9,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-16",
+   "t": "out",
+   "usd": 47.85,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Ruben: pago por parada extra sprinter transporte gisella",
+   "gs": 300000,
+   "rub": {
+    "chofer": 47.85,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-16",
+   "t": "out",
+   "usd": 31.88,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Osmar: 🚐 Traslado previsto para mañana, jueves 17/12, que se canceló.",
+   "gs": 199870,
+   "rub": {
+    "chofer": 31.88,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1393,7 +1436,7 @@
   },
   {
    "nivel": "warn",
-   "texto": "$6,358 disponibles en Stripe sin girar."
+   "texto": "$6,507 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [
