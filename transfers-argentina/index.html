@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Transfers Argentina: Dashboard</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  background: #F0F4F8; color: #1F2937; padding: 20px; line-height: 1.5; font-size: 13px;
+}
+/* En pantallas grandes el contenido se centra en vez de estirarse de punta a
+   punta: a ancho completo las tablas quedan larguísimas y cuesta seguir la fila. */
+body > * { max-width: 1320px; margin-left: auto; margin-right: auto; }
+@media(max-width:600px){ body { padding: 12px; } }
+.tabs { display:flex; gap:6px; margin:0 0 14px; border-bottom:1px solid #E5E7EB; padding-bottom:0; justify-content:center; position:relative; }
+#fin-updated { position:absolute; right:0; top:50%; transform:translateY(-50%); }
+@media(max-width:600px){ #fin-updated { display:none; } }
+.tab { font:inherit; font-size:12px; font-weight:600; padding:7px 14px; border:1px solid transparent; border-bottom:none; border-radius:8px 8px 0 0; background:transparent; color:#6B7280; cursor:pointer; margin-bottom:-1px; }
+.tab[aria-pressed="true"] { background:white; color:#1F4E78; border-color:#E5E7EB; }
+.tab:hover { color:#1F4E78; }
+.kpi-value.pos { color:#059669; } .kpi-value.neg { color:#DC2626; }
+.page-header { display:flex; align-items:baseline; gap:12px; margin-bottom:6px; flex-wrap:wrap; }
+.page-header h1 { font-size:20px; font-weight:700; color:#1F4E78; }
+.page-header .subtitle { font-size:12px; color:#6B7280; }
+.updated { font-size:11px; color:#6B7280; margin-bottom:18px; }
+.updated .dot { display:inline-block; width:7px; height:7px; border-radius:50%; background:#10B981; margin-right:5px; vertical-align:middle; }
+.section { margin-bottom:24px; }
+.section-title { font-size:11px; font-weight:700; color:#1F4E78; text-transform:uppercase; letter-spacing:0.6px; margin-bottom:10px; }
+
+.kpi-row { display:grid; gap:10px; margin-bottom:14px; }
+.kpi-row-5 { grid-template-columns:repeat(5,1fr); }
+.kpi-row-4 { grid-template-columns:repeat(4,1fr); }
+.kpi-row-3 { grid-template-columns:repeat(3,1fr); }
+@media(max-width:800px){ .kpi-row-5,.kpi-row-4,.kpi-row-3{ grid-template-columns:repeat(2,1fr); } }
+.kpi-grid { display:grid; gap:9px; margin-bottom:14px; grid-template-columns:repeat(3,1fr); }
+@media(max-width:600px){ .kpi-grid{ grid-template-columns:repeat(3,1fr); gap:6px; } }
+.kpi { background:white; border-radius:9px; padding:9px 11px; border:1px solid #E5E7EB; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+.kpi-label { font-size:9px; color:#6B7280; text-transform:uppercase; letter-spacing:0.3px; margin-bottom:2px; line-height:1.25; }
+.kpi-value { font-size:18px; font-weight:700; color:#1F4E78; font-variant-numeric:tabular-nums; }
+.kpi-compare { font-size:10px; margin-top:2px; color:#9CA3AF; }
+.kpi-sub { font-size:9px; color:#9CA3AF; margin-top:1px; }
+@media(max-width:600px){ .kpi-value{ font-size:15px; } .kpi-label{ font-size:8px; } .kpi-compare,.kpi-sub{ font-size:8.5px; } }
+/* Revenue y Ventas iban con fondo azul/verde: ahora todas las tarjetas son iguales. */
+.kpi-blue, .kpi-green { background:white; border:1px solid #E5E7EB; }
+
+.up{ color:#059669; font-weight:700; } .down{ color:#DC2626; font-weight:700; } .neu{ color:#9CA3AF; }
+.card { background:white; border-radius:10px; padding:16px; border:1px solid #E5E7EB; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+.card-title { font-size:12px; font-weight:600; color:#374151; margin-bottom:12px; }
+.chart-box { height:210px; }
+.grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+@media(max-width:700px){ .grid-2{ grid-template-columns:1fr; } }
+
+/* ── Gráficas ── */
+.chart-card { background:white; border:1px solid #E5E7EB; border-radius:10px; padding:12px 14px 8px;
+  box-shadow:0 1px 3px rgba(0,0,0,0.06); margin-bottom:10px; }
+.chart-card svg { width:100%; height:auto; display:block; overflow:visible; }
+.chart-legend { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+.mbtn { font:inherit; font-size:10.5px; font-weight:600; padding:4px 9px; border-radius:999px; cursor:pointer;
+  border:1px solid #E5E7EB; background:#F9FAFB; color:#6B7280; transition:all .12s; user-select:none; }
+.mbtn:hover { border-color:#CBD5E1; }
+.mbtn[aria-pressed="true"] { color:#fff; border-color:transparent; }
+.mbtn .dotc { display:inline-block; width:7px; height:7px; border-radius:50%; margin-right:5px; vertical-align:middle; }
+.mbtn[aria-pressed="true"] .dotc { background:rgba(255,255,255,.85) !important; }
+.chart-hint { font-size:9.5px; color:#9CA3AF; margin-top:2px; }
+.chart-empty { font-size:11px; color:#9CA3AF; padding:26px 0; text-align:center; }
+@media(max-width:600px){ .mbtn{ font-size:9.5px; padding:3px 7px; } }
+
+.ft-wrap { overflow-x:auto; }
+table.ft { table-layout:fixed; width:100%; border-collapse:collapse; font-size:11.5px; min-width:680px; }
+table.ft thead tr { background:#1F4E78; }
+table.ft th { color:white; font-size:10px; font-weight:600; padding:8px 5px; text-align:right; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+table.ft th:first-child { text-align:left; }
+table.ft td { padding:6px 5px; border-bottom:1px solid #F3F4F6; text-align:right; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+table.ft td:first-child { text-align:left; }
+table.ft th.tl, table.ft td.tl { text-align:left; }
+table.ft tbody tr:hover { background:#F8FAFC; }
+table.ft tr.hi { background:#EFF6FF; font-weight:700; border-top:2px solid #BFDBFE; }
+.pos{ color:#059669; font-weight:600; } .neg{ color:#DC2626; font-weight:600; }
+/* La 1ª columna (Mes / Fecha) se muestra entera: ni recortada ni partida */
+table.ft th:first-child, table.ft td:first-child { overflow:visible; text-overflow:clip; }
+/* Mobile: la tabla entra completa sin scroll horizontal (achica todo y aprieta la 1ª columna) */
+@media(max-width:600px){
+  table.ft { min-width:0 !important; font-size:9.5px; }
+  table.ft th, table.ft td { padding:4px 3px; }
+  table.ft th { font-size:8.5px; }
+  table.ft th:first-child, table.ft td:first-child { white-space:normal; word-break:break-word; }
+  /* salvo donde la 1ª columna es una fecha: tiene que ir en una sola línea */
+  table.ft.nowrap1 th:first-child, table.ft.nowrap1 td:first-child { white-space:nowrap; word-break:normal; }
+}
+
+.info-box { border-radius:8px; padding:11px 14px; font-size:12px; margin-bottom:10px; }
+.info-green{ background:#F0FDF4; border:1px solid #BBF7D0; color:#166534; }
+.info-blue { background:#EFF6FF; border:1px solid #BFDBFE; color:#1E40AF; }
+.info-amber{ background:#FFFBEB; border:1px solid #FDE68A; color:#92400E; }
+.info-gray { background:#F9FAFB; border:1px solid #E5E7EB; color:#6B7280; }
+
+.pill { display:inline-block; border-radius:999px; padding:2px 7px; font-size:9px; font-weight:600; }
+.pill-na{background:#DBEAFE;color:#1D4ED8;} .pill-sa{background:#D1FAE5;color:#065F46;}
+.pill-eu{background:#FEF3C7;color:#92400E;} .pill-as{background:#FCE7F3;color:#9D174D;} .pill-ot{background:#F3F4F6;color:#6B7280;}
+.err { background:#FEF2F2; border:1px solid #FECACA; color:#991B1B; padding:14px; border-radius:10px; }
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <h1>🇦🇷 Transfers Argentina</h1>
+  <span class="subtitle">Dashboard operativo · desde agosto 2026</span>
+</div>
+<div class="updated" id="updated"><span class="dot"></span> Cargando…</div>
+
+<div class="tabs" role="tablist">
+  <button class="tab" data-tab="ops" aria-pressed="true">Operativo</button>
+  <button class="tab" data-tab="seo" aria-pressed="false">SEO</button>
+</div>
+
+<div id="root"></div>
+<div id="seo" hidden></div>
+
+<div style="text-align:center;color:#9CA3AF;font-size:11px;margin-top:24px;padding-top:16px;border-top:1px solid #E5E7EB;">
+  Transfers Argentina · Se actualiza solo cada día · Fuentes: Balance Traslados de Transfers Argentina (Drive) · WhatsApp del sitio (991 y 3718) y GHL (leads hasta el 15/9) · ta-ops (pedidos de reseña) · Search Console (SEO)
+</div>
+
+<script>
+/* ════ HELPERS ════ */
+const f$ = n => (n<0?"-$":"$")+Math.abs(Math.round(n)).toLocaleString("en-US");
+const fp = n => (n*100).toFixed(1)+"%";
+const fp0 = n => Math.round(n*100)+"%";
+const esc = (x) => String(x ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+function badge(cur, prev, lowerIsBetter=false) {
+  if(!prev||prev===0) return `<span class="neu">–</span>`;
+  const diff=cur-prev, pct=diff/Math.abs(prev);
+  const good = lowerIsBetter ? diff<=0 : diff>=0;
+  return `<span class="${good?"up":"down"}">${diff>=0?"▲":"▼"} ${fp(Math.abs(pct))}</span>`;
+}
+function kpi(label, val, compareHtml="", sub="", cls="") {
+  return `<div class="kpi${cls?" "+cls:""}"><div class="kpi-label">${label}</div>
+    <div class="kpi-value">${val}</div>
+    ${compareHtml?`<div class="kpi-compare">${compareHtml}</div>`:""}
+    ${sub?`<div class="kpi-sub">${sub}</div>`:""}</div>`;
+}
+// Fechas de la planilla: día/mes/año ("05/12/26"). ISO "2026-12-05" o null.
+function dmy(s){ const m=String(s||"").match(/(\d{1,2})\/(\d{1,2})\/(\d{2,4})/); if(!m) return null; const y=m[3].length===2?"20"+m[3]:m[3]; return `${y}-${m[2].padStart(2,"0")}-${m[1].padStart(2,"0")}`; }
+const diasMes = (ym) => new Date(+ym.slice(0,4), +ym.slice(5,7), 0).getDate();
+const COUNTRY_FIX = { "USA":"USA","United States":"USA","EEUU":"USA","Estados Unidos":"USA","UK":"UK","Reino Unido":"UK","Germany":"Alemania","Spain":"España","Brazil":"Brasil","Brasil":"Brasil","France":"Francia","Italy":"Italia","Netherlands":"Holanda","Switzerland":"Suiza","Canada":"Canadá","Australia":"Australia","Argentina":"Argentina","Israel":"Israel","Austria":"Austria" };
+const normPais = p => { const v=(p||"").trim(); if(!v||v==="-"||v==="?") return "Sin dato"; return COUNTRY_FIX[v]||v; };
+
+let DATA;
+
+/* ════ KPIs: mes en curso al día N contra el mismo tramo del mes anterior ════ */
+function mtd(ym, dayCut){
+  let rev=0,neto=0,revR=0,viajes=0; const ven=new Set();
+  for(const t of DATA.trips){
+    const r=dmy(t.fechaReserva);
+    if(r&&r.startsWith(ym)&&+r.slice(8,10)<=dayCut){ rev+=t.pago||0; ven.add((t.cliente||"").toLowerCase().trim()+"|"+r); }
+    const s=dmy(t.fechaSalida);
+    if(t.estado==="realizado"&&s&&s.startsWith(ym)&&+s.slice(8,10)<=dayCut){ neto+=t.neto||0; revR+=t.pago||0; viajes++; }
+  }
+  return {rev,ven:ven.size,neto,revR,viajes};
+}
+const sumDays = (map, dayCut) => Object.entries(map||{}).reduce((s,[k,v])=>+k.slice(8,10)<=dayCut?s+v:s,0);
+function renderCurrentKPIs(root) {
+  const M=DATA.months, cur=M[M.length-1], prv=M[M.length-2];
+  const dom=+DATA.hoy.slice(8,10), dim=diasMes(cur.ym);
+  const c=mtd(cur.ym,dom), p=mtd(prv.ym,dom);
+  const cl=sumDays(DATA.daily?.leads,dom), pl=sumDays(DATA.daily?.leadsPrev,dom), ca=sumDays(DATA.daily?.leadsAr,dom);
+  const cm={...c, margen:c.revR>0?c.neto/c.revR:0, ticket:c.ven>0?c.rev/c.ven:0, cierre:cl>0?c.ven/cl:0};
+  const pm={...p, margen:p.revR>0?p.neto/p.revR:0, ticket:p.ven>0?p.rev/p.ven:0, cierre:pl>0?p.ven/pl:0};
+  const pr=DATA.porRealizar, proj=dom>0?cm.rev/dom*dim:cm.rev, per=`${prv.mes} 1-${dom}`;
+  root.innerHTML += `<div class="section">
+    <div class="section-title">${cur.label}: al día ${dom} vs ${prv.mes} (mismos días)</div>
+    <div class="kpi-grid">
+      ${kpi(`Revenue 1-${dom}`, f$(cm.rev), badge(cm.rev,pm.rev)+" vs "+prv.mes, `vendido (fecha de reserva) · ${per}: ${f$(pm.rev)}`)}
+      ${kpi(`Ganancia 1-${dom}`, f$(cm.neto), badge(cm.neto,pm.neto)+" vs "+prv.mes, `${cm.viajes} viajes realizados · ${per}: ${f$(pm.neto)}`)}
+      ${pr ? kpi("Reservado por realizar", f$(pr.usd), `${pr.viajes} viajes`, `no es ganancia · ${pr.reservadosEsteMes.viajes} reservados en ${cur.mes} (${f$(pr.reservadosEsteMes.usd)})`) : ""}
+      ${kpi(`Ventas 1-${dom}`, cm.ven, badge(cm.ven,pm.ven)+" vs "+prv.mes, `${per}: ${pm.ven}`)}
+      ${kpi(`Leads 1-${dom}`, cl, badge(cl,pl)+" vs "+prv.mes, `${ca} argentinos (${cl?fp0(ca/cl):"–"}) · ${per}: ${pl}`)}
+      ${kpi(`% Cierre 1-${dom}`, cl>0?fp(cm.cierre):"–", badge(cm.cierre,pm.cierre)+" vs "+prv.mes, `${cm.ven} ventas / ${cl} leads · ${per}: ${pl>0?fp(pm.cierre):"–"}`)}
+      ${kpi(`Margen 1-${dom}`, cm.revR>0?fp(cm.margen):"–", badge(cm.margen,pm.margen)+" vs "+prv.mes, `sobre viajes realizados · ${per}: ${pm.revR>0?fp(pm.margen):"–"}`)}
+      ${kpi(`Ticket 1-${dom}`, cm.ven>0?f$(cm.ticket):"–", badge(cm.ticket,pm.ticket)+" vs "+prv.mes, `${per}: ${pm.ven>0?f$(pm.ticket):"–"}`)}
+      ${kpi(`Proyección ${cur.mes}`, f$(proj), `al día ${dom}/${dim}`, `revenue a ritmo actual`)}
+    </div>
+  </div>`;
+}
+
+/* ════ OPERACIONAL MENSUAL ════ */
+function enrich(M){ M.forEach(m=>{ m.cierre=m.leads>0?m.reservas/m.leads:0; m.margen=m.revenueRealizado>0?m.ganancia/m.revenueRealizado:0; m.perTrip=m.viajesRealizados>0?m.ganancia/m.viajesRealizados:0; }); }
+function renderMonthly(root) {
+  const M=DATA.months;
+  let rows=M.map(m=>`<tr><td><strong>${m.label}</strong></td><td>${m.leads||"–"}</td><td>${m.reservas||"–"}</td><td>${f$(m.revenue)}</td>
+    <td class="${m.cierre>=0.05?"pos":"neu"}">${m.leads?fp(m.cierre):"–"}</td><td>${m.viajesRealizados||"–"}</td>
+    <td class="${m.ganancia>=0?"pos":"neg"}">${f$(m.ganancia)}</td><td>${m.revenueRealizado>0?fp0(m.margen):"–"}</td><td>${m.viajesRealizados?f$(m.perTrip):"–"}</td></tr>`).join("");
+  const y=M.reduce((a,m)=>({leads:a.leads+m.leads,res:a.res+m.reservas,rev:a.rev+m.revenue,v:a.v+m.viajesRealizados,g:a.g+m.ganancia,rr:a.rr+m.revenueRealizado}),{leads:0,res:0,rev:0,v:0,g:0,rr:0});
+  rows+=`<tr class="hi"><td>Total</td><td>${y.leads}</td><td>${y.res}</td><td>${f$(y.rev)}</td><td>${y.leads?fp(y.res/y.leads):"–"}</td><td>${y.v}</td><td class="pos">${f$(y.g)}</td><td>${y.rr?fp0(y.g/y.rr):"–"}</td><td>${y.v?f$(y.g/y.v):"–"}</td></tr>`;
+  const c=M[M.length-1];
+  root.innerHTML += `<div class="section"><div class="section-title">Operacional mensual</div>
+    ${chartMensual()}
+    <div class="ft-wrap"><table class="ft" style="min-width:520px;">
+      <colgroup><col style="width:16%"><col style="width:9%"><col style="width:9%"><col style="width:12%"><col style="width:10%"><col style="width:10%"><col style="width:12%"><col style="width:10%"><col style="width:12%"></colgroup>
+      <thead><tr><th>Mes</th><th>Leads</th><th>Ventas</th><th>Revenue</th><th>%Cierre</th><th>Viajes hechos</th><th>Ganancia</th><th>Margen</th><th>$/viaje</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>
+    <div class="info-box info-gray" style="margin-top:8px;"><strong>Revenue</strong> = lo vendido en el mes (valor total de las reservas cerradas ese mes, por fecha de reserva). <strong>Ventas</strong> = reservas, una por cliente y fecha de reserva aunque tenga varios tramos. <strong>Ganancia</strong> = neto de la planilla de los viajes ya hechos con costo de chofer cargado, por mes de salida (TA no pauta, así que no hay ads que restar). Los viajes futuros van en "Reservado por realizar".${c.sinCosto?.viajes?` En ${c.mes} hay ${c.sinCosto.viajes} viaje${c.sinCosto.viajes>1?"s":""} hecho${c.sinCosto.viajes>1?"s":""} sin costo de chofer (${f$(c.sinCosto.usd)}) que no suma hasta que se cargue.`:""} Hasta el 15/9 los leads son las consultas de Argentina que entraban por el WhatsApp de PT; desde ahí, el WhatsApp del sitio.</div></div>`;
+}
+
+/* ════ ARGENTINOS VS EXTRANJEROS ════ */
+function renderLeadsAR(root) {
+  const M=DATA.months.filter(m=>m.leads>0);
+  const cls=x=>x>=0.05?"pos":"neu";
+  // Los meses donde la mayoría de los leads no tiene teléfono (sep-oct) no permiten un cierre por segmento confiable.
+  const rows=M.map(m=>{ const st=m.leadsSinTel||0, conTel=m.leads-st, ext=conTel-m.leadsAr, fiable=st<=m.leads*0.2;
+    const ca=fiable&&m.leadsAr>0?m.ventasAr/m.leadsAr:null, ce=fiable&&ext>0?m.ventasExt/ext:null;
+    return `<tr><td><strong>${m.label}</strong></td><td>${m.leads}</td><td>${m.leadsAr}</td><td>${conTel?fp0(m.leadsAr/conTel):"–"}</td>
+      <td class="${ca!==null?cls(ca):""}">${ca!==null?fp(ca):"–"} <span class="neu">(${m.ventasAr})</span></td>
+      <td>${ext}</td><td class="${ce!==null?cls(ce):""}">${ce!==null?fp(ce):"–"} <span class="neu">(${m.ventasExt})</span></td>
+      <td class="neu">${st||"–"}</td></tr>`; }).join("");
+  root.innerHTML += `<div class="section"><div class="section-title">Leads: argentinos vs extranjeros</div>
+    <div class="ft-wrap"><table class="ft" style="min-width:520px;">
+      <colgroup><col style="width:16%"><col style="width:9%"><col style="width:12%"><col style="width:9%"><col style="width:16%"><col style="width:12%"><col style="width:16%"><col style="width:10%"></colgroup>
+      <thead><tr><th>Mes</th><th>Leads</th><th>Argentinos</th><th>% AR</th><th>Cierre AR (ventas)</th><th>Extranjeros</th><th>Cierre ext. (ventas)</th><th>Sin teléfono</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>
+    <div class="info-box info-gray" style="margin-top:8px;">Argentino = lead con teléfono +54; % AR, sobre los leads con teléfono. Las ventas se separan por la columna País de la planilla (Argentina contra el resto). "Sin teléfono": en septiembre y octubre WhatsApp guardó la mayoría de los chats del 991 con un identificador interno y sin número, así que no se puede saber de dónde son; en esos meses no se calcula el cierre por segmento.</div></div>`;
+}
+
+/* ════ DÍA A DÍA ════ */
+function renderDaily(root) {
+  const cur=DATA.months[DATA.months.length-1];
+  const L=DATA.daily?.leads||{}, A=DATA.daily?.leadsAr||{}, V=DATA.daily?.ventas||{};
+  const dates=[]; for(let d=1; d<=+DATA.hoy.slice(8,10); d++) dates.push(`${cur.ym}-${String(d).padStart(2,"0")}`);
+  let tL=0,tA=0,tV=0;
+  const rows=dates.map(d=>{ const l=L[d]||0,a=A[d]||0,v=V[d]||0; tL+=l;tA+=a;tV+=v; const cd=l>0?v/l:null;
+    return `<tr><td>${d.slice(8,10)}/${d.slice(5,7)}</td><td><strong>${l||"–"}</strong></td><td>${a||"–"}</td><td class="neu">${l?fp0(a/l):"–"}</td>
+      <td class="${v>0?"pos":""}">${v||"–"}</td><td class="${cd!==null&&cd>=0.05?"pos":"neu"}">${cd!==null?fp(cd):"–"}</td></tr>`; }).join("");
+  root.innerHTML += `<div class="section"><div class="section-title">${cur.label}: día a día (leads y cierre)</div>
+    ${chartDaily(L,V,dates)}
+    <div class="ft-wrap"><table class="ft nowrap1" style="min-width:380px;">
+      <colgroup><col style="width:16%"><col style="width:16%"><col style="width:16%"><col style="width:16%"><col style="width:16%"><col style="width:20%"></colgroup>
+      <thead><tr><th>Fecha</th><th>Leads</th><th>Argentinos</th><th>% AR</th><th>Ventas</th><th>%Cierre día</th></tr></thead>
+      <tbody>${rows}<tr class="hi"><td>Total</td><td>${tL}</td><td>${tA}</td><td>${tL?fp0(tA/tL):"–"}</td><td>${tV}</td><td>${tL?fp(tV/tL):"–"}</td></tr></tbody></table></div>
+    <div class="info-box info-gray" style="margin-top:8px;">Lead = conversación nueva en el WhatsApp del sitio (991 y 3718) que pide un traslado en Argentina. Argentinos = teléfono +54, incluidos en Leads. Ventas por fecha de reserva.</div></div>`;
+}
+
+/* ════ PRÓXIMOS TRASLADOS ════ */
+function renderUpcoming(root) {
+  const hoy=DATA.hoy;
+  const up=DATA.trips.map(t=>({...t,s:dmy(t.fechaSalida)})).filter(t=>t.s&&t.s>=hoy).sort((a,b)=>(a.s+(a.hora||"")).localeCompare(b.s+(b.hora||"")));
+  if(!up.length) return;
+  const dias=s=>Math.round((new Date(s+"T12:00:00")-new Date(hoy+"T12:00:00"))/86400000);
+  const saldo=up.reduce((s,t)=>s+(t.restante||0),0), nS=up.filter(t=>t.restante>0).length;
+  const rows=up.slice(0,20).map(t=>{ const d=dias(t.s), cuando=d===0?"HOY":d===1?"mañana":`${d} días`;
+    return `<tr${d<=1?' class="hi"':""}><td>${t.s.slice(8,10)}/${t.s.slice(5,7)}/${t.s.slice(2,4)}${t.hora?` ${esc(t.hora)}`:""}</td><td class="${d<=1?"pos":"neu"}">${cuando}</td>
+      <td class="tl"><strong>${esc(t.route||"-")}</strong></td><td class="tl">${esc(t.cliente)}</td>
+      <td class="tl">${t.conductor?esc(t.conductor):'<span class="neu">sin asignar</span>'}</td><td>${f$(t.pago||0)}</td>
+      <td class="${t.restante>0?"neg":""}">${t.restante>0?f$(t.restante):"–"}</td></tr>`; }).join("");
+  root.innerHTML += `<div class="section"><div class="section-title">Próximos traslados</div>
+    ${saldo>0?`<div class="info-box info-amber" style="margin-bottom:10px;">💰 <strong>Saldo por cobrar: ${f$(saldo)}</strong> · ${nS} traslado${nS!==1?"s":""} con saldo · ${up.length} salidas agendadas</div>`:""}
+    <div class="ft-wrap"><table class="ft nowrap1" style="min-width:640px;">
+      <colgroup><col style="width:13%"><col style="width:9%"><col style="width:30%"><col style="width:16%"><col style="width:14%"><col style="width:9%"><col style="width:9%"></colgroup>
+      <thead><tr><th>Salida</th><th>Faltan</th><th class="tl">Ruta</th><th class="tl">Cliente</th><th class="tl">Chofer</th><th>Monto</th><th>Saldo</th></tr></thead>
+      <tbody>${rows}</tbody></table></div></div>`;
+}
+
+/* ════ RESEÑAS DE TRIPADVISOR ════ */
+function renderResenas(root) {
+  const R=DATA.resenas; if(!R) return;
+  const ym=DATA.currentYm, T=R.tripadvisor;
+  root.innerHTML += `<div class="section"><div class="section-title">Reseñas de TripAdvisor</div>
+    <div class="kpi-row kpi-row-4" style="margin-bottom:12px;">
+      ${kpi("Reseñas en TripAdvisor", T?.count!=null?T.count:"–", "", T?.actualizado?`al ${esc(T.actualizado)}`:"sin lectura automática")}
+      ${kpi("Promedio", T?.rating!=null?Number(T.rating).toFixed(1)+" ★":"–", "", "sobre 5")}
+      ${kpi("Pedidos de reseña enviados", R.pedidos, "", `${R.pedidosPorMes?.[ym]||0} este mes · desde el 6/11`)}
+      ${kpi("Pedidos bloqueados", R.omitidos, "", "viaje con queja, demora o que no fue con nosotros")}
+    </div>
+    <div class="info-box info-gray">ta-ops pide la reseña al terminar cada traslado (una vez por cliente) y la frena si el viaje salió mal. TripAdvisor no deja leer la página de forma automática (pide captcha), así que el total y el promedio aparecen solo si se cargan a mano. <a href="${esc(R.url)}" target="_blank" rel="noopener">Ver el perfil</a>.</div></div>`;
+}
+
+/* ════ CLIENTES POR PAÍS ════ */
+function renderCountries(root) {
+  const by={};
+  DATA.trips.forEach(t=>{ const p=normPais(t.pais); (by[p]??={p,trips:0,rev:0}); by[p].trips++; by[p].rev+=t.pago||0; });
+  const arr=Object.values(by).map(c=>({...c,ticket:c.trips?c.rev/c.trips:0})).sort((a,b)=>b.rev-a.rev);
+  if(!arr.length) return;
+  const body=arr.slice(0,15).map(c=>`<tr><td><strong>${esc(c.p)}</strong></td><td>${c.trips}</td><td>${f$(c.rev)}</td><td>${f$(c.ticket)}</td></tr>`).join("");
+  root.innerHTML += `<div class="section"><div class="section-title">Clientes por país (traslados desde octubre)</div>
+    <div class="ft-wrap"><table class="ft" style="min-width:400px;">
+      <colgroup><col style="width:34%"><col style="width:18%"><col style="width:24%"><col style="width:24%"></colgroup>
+      <thead><tr><th>País</th><th>Traslados</th><th>Monto</th><th>Ticket</th></tr></thead><tbody>${body}</tbody></table></div></div>`;
+}
+
+/* ════ RUTAS Y CHOFERES ════ */
+function renderRoutes() {
+  const by={};
+  DATA.trips.forEach(t=>{ const k=(t.route||"").trim(); if(!k) return; (by[k]??={route:k,count:0,rev:0,gan:0,hechos:0}); by[k].count++; by[k].rev+=t.pago||0; if(t.estado==="realizado"){ by[k].gan+=t.neto||0; by[k].hechos++; } });
+  const arr=Object.values(by).sort((a,b)=>b.rev-a.rev).slice(0,15);
+  if(!arr.length) return "";
+  const rows=arr.map((r,i)=>`<tr><td style="color:#6B7280;">${i+1}</td><td class="tl" title="${esc(r.route)}"><strong>${esc(r.route)}</strong></td><td>${r.count}</td><td>${f$(r.rev)}</td><td class="pos">${r.hechos?f$(r.gan):"–"}</td></tr>`).join("");
+  return `<div><div class="section-title">Rutas (por monto)</div>
+    <div class="ft-wrap"><table class="ft" style="min-width:380px;">
+      <colgroup><col style="width:6%"><col style="width:52%"><col style="width:12%"><col style="width:15%"><col style="width:15%"></colgroup>
+      <thead><tr><th>#</th><th class="tl">Ruta</th><th>Viajes</th><th>Monto</th><th>Ganancia</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <div class="info-box info-gray" style="margin-top:8px;">Ganancia: solo viajes ya hechos con costo de chofer.</div></div>`;
+}
+function renderDrivers() {
+  const by={};
+  DATA.trips.forEach(t=>{ const k=(t.conductor||"").split(",")[0].trim(); if(k.length<2) return; (by[k]??={name:k,trips:0,costo:0}); by[k].trips++; by[k].costo+=t.choferCost||0; });
+  const arr=Object.values(by).sort((a,b)=>b.trips-a.trips);
+  if(!arr.length) return "";
+  const rows=arr.map((d,i)=>`<tr><td style="color:#6B7280;">${i+1}</td><td class="tl"><strong>${esc(d.name)}</strong></td><td>${d.trips}</td><td>${f$(d.costo)}</td><td>${f$(d.trips?d.costo/d.trips:0)}</td></tr>`).join("");
+  return `<div><div class="section-title">Choferes</div>
+    <div class="ft-wrap"><table class="ft" style="min-width:320px;">
+      <colgroup><col style="width:7%"><col style="width:43%"><col style="width:15%"><col style="width:18%"><col style="width:17%"></colgroup>
+      <thead><tr><th>#</th><th class="tl">Chofer</th><th>Viajes</th><th>Pagado</th><th>Por viaje</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <div class="info-box info-gray" style="margin-top:8px;">Pagado = costo del chofer en USD de la planilla.</div></div>`;
+}
+
+/* ════ GRÁFICAS (SVG a mano, sin librerías) ════ */
+const CW=760, CH=250, CM={t:14,r:46,b:26,l:46};
+const nice=v=>{ if(v<=0) return 1; const e=Math.pow(10,Math.floor(Math.log10(v))); return Math.ceil(v/e)*e; };
+const fmtEje=(v,money)=>money?(v>=1000?"$"+(v/1000)+"k":"$"+v):String(v);
+function ejeY(max,money,x,anclaje){ let out=""; for(let i=0;i<=4;i++){ const val=(max/4)*i, y=CH-CM.b-((CH-CM.t-CM.b)*i)/4;
+  if(anclaje==="start") out+=`<line x1="${CM.l}" y1="${y}" x2="${CW-CM.r}" y2="${y}" stroke="#F1F5F9" stroke-width="1"/>`;
+  out+=`<text x="${x}" y="${y+3.5}" text-anchor="${anclaje==="start"?"end":"start"}" font-size="9" fill="#9CA3AF">${fmtEje(Math.round(val),money)}</text>`; } return out; }
+function chartDaily(leads, ventas, dates){
+  if(!dates.length) return "";
+  const maxV=nice(Math.max(1,...dates.map(d=>Math.max(leads[d]||0,ventas[d]||0)))), W=CW-CM.l-CM.r, H=CH-CM.t-CM.b;
+  const paso=dates.length>1?W/(dates.length-1):0, px=i=>CM.l+paso*i, py=v=>CH-CM.b-(v/maxV)*H;
+  let s="";
+  [{d:leads,l:"leads",c:"#1F4E78"},{d:ventas,l:"ventas",c:"#059669"}].forEach(se=>{ const pts=dates.map((d,i)=>[px(i),py(se.d[d]||0)]);
+    s+=`<polyline fill="none" stroke="${se.c}" stroke-width="2.2" stroke-linejoin="round" points="${pts.map(q=>q[0].toFixed(1)+","+q[1].toFixed(1)).join(" ")}"/>`;
+    pts.forEach((q,i)=>{ s+=`<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="3" fill="#fff" stroke="${se.c}" stroke-width="2"><title>${dates[i].slice(8,10)}/${dates[i].slice(5,7)} · ${se.d[dates[i]]||0} ${se.l}</title></circle>`; }); });
+  let ex=""; dates.forEach((d,i)=>{ if(dates.length<=16||i%3===0||i===dates.length-1) ex+=`<text x="${px(i).toFixed(1)}" y="${CH-CM.b+14}" text-anchor="middle" font-size="8.5" fill="#9CA3AF">${d.slice(8,10)}</text>`; });
+  return `<div class="chart-card"><div class="chart-legend"><span class="mbtn" aria-pressed="true" style="background:#1F4E78;"><span class="dotc"></span>Leads</span><span class="mbtn" aria-pressed="true" style="background:#059669;"><span class="dotc"></span>Ventas</span></div>
+    <svg viewBox="0 0 ${CW} ${CH}" role="img" aria-label="Leads y ventas por día">${ejeY(maxV,false,CM.l-6,"start")}<line x1="${CM.l}" y1="${CH-CM.b}" x2="${CW-CM.r}" y2="${CH-CM.b}" stroke="#E5E7EB"/>${s}${ex}</svg>
+    <div class="chart-hint">Pasá el mouse sobre un punto para ver el detalle del día.</div></div>`;
+}
+const METRICAS=[
+  {k:"revenue",lbl:"Revenue",color:"#1F4E78",money:true},{k:"ganancia",lbl:"Ganancia",color:"#059669",money:true},
+  {k:"chofer",lbl:"Costo chofer",color:"#DC2626",money:true},{k:"reservas",lbl:"Ventas",color:"#0891B2",money:false},
+  {k:"leads",lbl:"Leads",color:"#DB2777",money:false},{k:"leadsAr",lbl:"Leads argentinos",color:"#7C3AED",money:false},
+];
+let MSEL=new Set(["revenue","ganancia"]);
+function dibujarMensual(){
+  const cont=document.getElementById("chart-mensual"); if(!cont) return;
+  const M=DATA.months, sel=METRICAS.filter(m=>MSEL.has(m.k));
+  if(!sel.length){ cont.innerHTML=`<div class="chart-empty">Elegí al menos una métrica.</div>`; return; }
+  const W=CW-CM.l-CM.r, H=CH-CM.t-CM.b, hayM=sel.some(m=>m.money), hayC=sel.some(m=>!m.money);
+  const maxM=nice(Math.max(1,...sel.filter(m=>m.money).flatMap(m=>M.map(x=>x[m.k]||0)))), maxC=nice(Math.max(1,...sel.filter(m=>!m.money).flatMap(m=>M.map(x=>x[m.k]||0))));
+  const paso=W/Math.max(1,M.length-1), px=i=>CM.l+paso*i, py=(v,money)=>CH-CM.b-(v/(money?maxM:maxC))*H;
+  let s=""; sel.forEach(m=>{ const pts=M.map((x,i)=>[px(i),py(x[m.k]||0,m.money)]);
+    s+=`<polyline fill="none" stroke="${m.color}" stroke-width="2.2" stroke-linejoin="round" points="${pts.map(p=>p[0].toFixed(1)+","+p[1].toFixed(1)).join(" ")}"/>`;
+    pts.forEach((p,i)=>{ const v=M[i][m.k]||0; s+=`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.2" fill="#fff" stroke="${m.color}" stroke-width="2"><title>${esc(M[i].label)} · ${esc(m.lbl)}: ${m.money?f$(v):v}</title></circle>`; }); });
+  let ex=""; M.forEach((x,i)=>{ ex+=`<text x="${px(i).toFixed(1)}" y="${CH-CM.b+14}" text-anchor="middle" font-size="9" fill="#9CA3AF">${esc(x.mes.slice(0,3))} ${String(x.anio).slice(2)}</text>`; });
+  cont.innerHTML=`<svg viewBox="0 0 ${CW} ${CH}" role="img" aria-label="Evolución mensual">${hayM?ejeY(maxM,true,CM.l-6,"start"):""}${hayC?ejeY(maxC,false,CW-CM.r+6,"end"):""}<line x1="${CM.l}" y1="${CH-CM.b}" x2="${CW-CM.r}" y2="${CH-CM.b}" stroke="#E5E7EB"/>${s}${ex}</svg>
+    <div class="chart-hint">${hayM?"Eje izquierdo: dólares.":""} ${hayC?"Eje derecho: cantidad.":""} Pasá el mouse sobre un punto para ver el valor.</div>`;
+}
+function chartMensual(){
+  const b=METRICAS.map(m=>`<button type="button" class="mbtn" data-k="${m.k}" aria-pressed="${MSEL.has(m.k)}" style="${MSEL.has(m.k)?`background:${m.color};`:""}"><span class="dotc" style="background:${m.color}"></span>${esc(m.lbl)}</button>`).join("");
+  return `<div class="chart-card"><div class="chart-legend" id="chart-mensual-btns">${b}</div><div id="chart-mensual"></div></div>`;
+}
+function activarMensual(){
+  const cont=document.getElementById("chart-mensual-btns"); if(!cont) return;
+  cont.addEventListener("click",e=>{ const b=e.target.closest(".mbtn"); if(!b) return; const k=b.dataset.k, m=METRICAS.find(x=>x.k===k);
+    MSEL.has(k)?MSEL.delete(k):MSEL.add(k); b.setAttribute("aria-pressed",MSEL.has(k)); b.style.background=MSEL.has(k)?m.color:""; dibujarMensual(); });
+  dibujarMensual();
+}
+
+/* ════ PESTAÑAS ════ */
+function activarTabs(){
+  const show=t=>{ document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-pressed",b.dataset.tab===t)); document.getElementById("root").hidden=t!=="ops"; document.getElementById("seo").hidden=t!=="seo"; if(t==="seo"&&window.pintarSEO) window.pintarSEO(); };
+  document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{ show(b.dataset.tab); history.replaceState(null,"",b.dataset.tab==="ops"?location.pathname:"#"+b.dataset.tab); }));
+  if(location.hash==="#seo") show("seo");
+}
+
+/* ════ INIT ════ */
+async function init(){
+  activarTabs();
+  const root=document.getElementById("root");
+  try { const r=await fetch("data.json?t="+Date.now()); if(!r.ok) throw new Error("HTTP "+r.status); DATA=await r.json(); }
+  catch(e){ document.getElementById("updated").innerHTML=""; root.innerHTML=`<div class="err">No pude cargar los datos (data.json). ${e.message}</div>`; return; }
+  enrich(DATA.months);
+  document.getElementById("updated").innerHTML=`<span class="dot"></span> Última actualización: <strong>${DATA.lastSyncLabel}</strong>`;
+  renderCurrentKPIs(root);
+  renderMonthly(root);
+  renderLeadsAR(root);
+  renderDaily(root);
+  renderUpcoming(root);
+  renderResenas(root);
+  renderCountries(root);
+  root.innerHTML += `<div class="section grid-2">${renderRoutes()}${renderDrivers()}</div>`;
+  activarMensual();   // último: cada innerHTML += reconstruye el árbol y se lleva los listeners
+}
+init();
+</script>
+<script src="seo.js?v=1"></script>
+</body>
+</html>

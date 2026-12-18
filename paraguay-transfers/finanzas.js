@@ -178,6 +178,11 @@
         <tbody>${rows}<tr class="hi"><td colspan="2">${esc(F.mesLabel)}</td><td class="pos">${f$(ti)}</td><td class="neg">${f$(to)}</td><td colspan="2" class="tl">${M.length} movimientos · neto <strong>${f$(ti - to)}</strong></td></tr></tbody></table></div>
       <div class="info-box info-gray" style="margin-top:8px">Cada cobro viene del procesador de pago (Stripe, Binance) el día que el cliente pagó, o del comprobante de una transferencia directa a la cuenta publicado en los grupos. Cada salida es un movimiento del extracto bancario o un comprobante de transferencia publicado en los grupos, con su monto original en guaraníes. Lo que alguien escribió sin comprobante no entra acá: va a la lista A definir. Los traspasos entre cuentas propias no están.</div></div>`;
   }
+  /* ── Transfers Argentina: una sola línea, fuera de la caja de PT (Juan, 18/12/2026) ── */
+  function movimientoTA() {
+    const T = F.ta; if (!T || !T.n) return "";
+    return `<div class="info-box info-gray" style="margin-top:-8px;margin-bottom:24px"><strong>Movimiento con Transfers Argentina (no es de PT):</strong> salieron ${f$(T.salidas)}${T.entradas ? ` y entraron ${f$(T.entradas)}` : ""} en ${T.n} movimiento${T.n !== 1 ? "s" : ""} (choferes argentinos que paga Osmar, USD 180 del sueldo de Osmar, cobros de clientes de TA). No suman en la caja ni en el resultado de PT.</div>`;
+  }
   function activarLog() {
     const box = $("log-filtros"), tabla = $("log-tabla"); if (!box || !tabla) return;
     let tipo = "*", src = null;
@@ -224,7 +229,7 @@
     fin.innerHTML = kpisHoy() + alertas()
       + `<div class="section"><div class="section-title">Libro de caja · ${esc(F.mesLabel)} · entradas y salidas día a día</div>${chartCaja()}${tablaCaja()}
          <div class="info-box info-gray" style="margin-top:8px">Todas las fuentes en una sola moneda (USD a ${F.tc.toLocaleString("es-PY")} ₲/USD, ${esc(F.fuenteTc)}). Las transferencias entre cuentas propias no cuentan. La publicidad se paga con una tarjeta fuera de este circuito y no aparece acá, sí en el P&amp;L.</div></div>`
-      + saldosHistorial() + logMovimientos() + aDefinir() + pnlTabla() + rielesTabla();
+      + saldosHistorial() + logMovimientos() + movimientoTA() + aDefinir() + pnlTabla() + rielesTabla();
     activarLog();   // después del innerHTML, si no los listeners se pierden
   }
 
