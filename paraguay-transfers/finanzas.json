@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T22:00:33.040Z",
+ "generated": "2026-12-18T22:49:05.454Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -1262,6 +1262,139 @@
    },
    "impuestos": null,
    "resultado": 4774.27,
+   "estado": {
+    "interesPrestamo": "falta",
+    "depreciacion": "falta",
+    "impuestos": "falta"
+   }
+  },
+  {
+   "mes": "2026-10",
+   "mesLabel": "Octubre",
+   "traslados": 129,
+   "ingresos": {
+    "planilla": 34565.9,
+    "alohaSinFila": 0,
+    "total": 34565.9
+   },
+   "directos": {
+    "chofer": 13703.58,
+    "combustible": 0,
+    "peajes": 66,
+    "viaticos": 236.07,
+    "otros": 68.2,
+    "total": 14073.85
+   },
+   "margenBruto": 20492.05,
+   "cobro": {
+    "stripe": 0,
+    "aloha": null,
+    "total": 0
+   },
+   "estructura": {
+    "seguro": 107.3,
+    "multaBanco": 0,
+    "interesPrestamo": null,
+    "depreciacion": null,
+    "total": 107.3
+   },
+   "marketing": {
+    "google": 479.26,
+    "meta": 91.45,
+    "total": 570.71
+   },
+   "impuestos": null,
+   "resultado": 19814.04,
+   "estado": {
+    "interesPrestamo": "falta",
+    "depreciacion": "falta",
+    "impuestos": "falta"
+   },
+   "frozen": true,
+   "nota": "Congelado el 18/12/2026 desde la planilla (no se había generado: la lectura de la pestaña fallaba por el nombre sin comillas)."
+  },
+  {
+   "mes": "2026-11",
+   "mesLabel": "Noviembre",
+   "traslados": 54,
+   "ingresos": {
+    "planilla": 17342,
+    "alohaSinFila": 0,
+    "total": 17342
+   },
+   "directos": {
+    "chofer": 8016.86,
+    "combustible": 0,
+    "peajes": 111.6,
+    "viaticos": 183.7,
+    "otros": 0,
+    "total": 8312.16
+   },
+   "margenBruto": 9029.84,
+   "cobro": {
+    "stripe": 527.77,
+    "aloha": null,
+    "total": 527.77
+   },
+   "estructura": {
+    "seguro": 102.52,
+    "multaBanco": 0,
+    "interesPrestamo": null,
+    "depreciacion": null,
+    "total": 102.52
+   },
+   "marketing": {
+    "google": 419.52,
+    "meta": 0,
+    "total": 419.52
+   },
+   "impuestos": null,
+   "resultado": 7980.03,
+   "estado": {
+    "interesPrestamo": "falta",
+    "depreciacion": "falta",
+    "impuestos": "falta"
+   },
+   "frozen": true,
+   "nota": "Congelado el 18/12/2026 desde la planilla (no se había generado: la lectura de la pestaña fallaba por el nombre sin comillas)."
+  },
+  {
+   "mes": "2026-12",
+   "mesLabel": "Diciembre",
+   "traslados": 48,
+   "ingresos": {
+    "planilla": 22935.53,
+    "alohaSinFila": 0,
+    "total": 22935.53
+   },
+   "directos": {
+    "chofer": 9675.48,
+    "combustible": 0,
+    "peajes": 0,
+    "viaticos": 7.74,
+    "otros": 0,
+    "total": 9683.22
+   },
+   "margenBruto": 13252.31,
+   "cobro": {
+    "stripe": 274.63,
+    "aloha": null,
+    "total": 274.63
+   },
+   "estructura": {
+    "seguro": 99.08,
+    "multaBanco": 0,
+    "interesPrestamo": null,
+    "depreciacion": null,
+    "total": 99.08
+   },
+   "marketing": {
+    "google": 182.47,
+    "meta": 0,
+    "total": 182.47
+   },
+   "impuestos": null,
+   "resultado": 12696.13,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
