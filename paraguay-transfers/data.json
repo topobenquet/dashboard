@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T10:21:25.118Z",
+  "generated": "2026-12-18T22:01:52.321Z",
   "lastSyncLabel": "18 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -289,8 +289,8 @@
       "mes": "Noviembre",
       "leads": 267,
       "reservas": 43,
-      "revenue": 16296.99,
-      "chofer": 10426.8,
+      "revenue": 15823.99,
+      "chofer": 8282.09,
       "comb": 255.2,
       "peajes": 34.45,
       "comision": 551.29,
@@ -316,22 +316,22 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 178,
-      "reservas": 20,
-      "revenue": 9199.18,
+      "leads": 184,
+      "reservas": 21,
+      "revenue": 9236.18,
       "chofer": 9675.48,
       "comb": 0,
       "peajes": 0,
-      "comision": 508.88,
+      "comision": 510.95,
       "reembolsos": 0,
       "otros": 0,
       "gAds": 182,
       "meta": 0,
       "costoSheet": 10171.46,
       "gananciaSheet": 12582.22,
-      "leadsPy": 73,
+      "leadsPy": 76,
       "ventasPy": 9,
-      "ventasExt": 10,
+      "ventasExt": 11,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
       "viajesRealizados": 32,
@@ -424,9 +424,9 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 181.85,
-      "clicks": 98,
-      "impr": 7236,
+      "spend": 182.47,
+      "clicks": 101,
+      "impr": 7554,
       "conv": 15
     }
   ],
@@ -947,6 +947,21 @@
       "choferCost": 0,
       "neto": 600.43,
       "fechaReserva": "17/12/26",
+      "fechaSalida": "",
+      "estado": "sinFecha"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "More Mariscal 1 → Shopping Mariscal → More Mariscal 1",
+      "cliente": "sean",
+      "pais": "USA",
+      "conductor": "",
+      "pago": 69,
+      "sena": 69,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 66.93,
+      "fechaReserva": "18/12/26",
       "fechaSalida": "",
       "estado": "sinFecha"
     },
@@ -8123,6 +8138,7 @@
   ],
   "daily": {
     "leads": {
+      "2026-12-18": 6,
       "2026-12-17": 12,
       "2026-12-16": 10,
       "2026-12-15": 20,
@@ -8174,6 +8190,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
+      "2026-12-18": 3,
       "2026-12-17": 2,
       "2026-12-16": 4,
       "2026-12-15": 12,
@@ -8206,7 +8223,8 @@
       "2026-12-11": 1,
       "2026-12-15": 3,
       "2026-12-16": 1,
-      "2026-12-17": 2
+      "2026-12-17": 2,
+      "2026-12-18": 1
     },
     "gads": {
       "2026-01-01": 19.99,
@@ -8547,7 +8565,7 @@
       "2026-12-15": 1.7,
       "2026-12-16": 0.92,
       "2026-12-17": 1.77,
-      "2026-12-18": 0
+      "2026-12-18": 0.62
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8663,7 +8681,7 @@
   "resenas": {
     "count": 103,
     "rating": 5,
-    "actualizado": "2026-12-17T23:10:01.645Z",
+    "actualizado": "2026-12-18T20:10:02.747Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -9119,6 +9137,11 @@
         "fecha": "2026-12-17",
         "count": 103,
         "rating": 5
+      },
+      {
+        "fecha": "2026-12-18",
+        "count": 103,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -9281,10 +9304,10 @@
       "2026-12-13": 12,
       "2026-12-16": 14,
       "2026-12-17": 17,
-      "2026-12-18": 1
+      "2026-12-18": 5
     },
     "monthly": {
-      "Diciembre": 329,
+      "Diciembre": 333,
       "Noviembre": 565,
       "Octubre": 510,
       "Septiembre": 213,
