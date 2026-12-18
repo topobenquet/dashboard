@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:21:53.219Z",
+ "generated": "2026-12-18T18:30:04.954Z",
  "hoy": "2026-12-18",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,25 +50,25 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 18,
-   "ventas": 10,
-   "facturacion": 3325.03,
-   "proyeccion": 5726.44,
-   "base": 66.5,
+   "ventas": 11,
+   "facturacion": 3394.03,
+   "proyeccion": 5845.27,
+   "base": 67.88,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 14674.97,
+    "falta": 14605.97,
     "bono": 100
    },
    "ticketsAltos": 3,
    "bonoTicket": 30,
    "margen": 0.35159999999999997,
    "margenOk": true,
-   "sinCostos": 1,
+   "sinCostos": 2,
    "bonoAplica": true,
    "bonoTotal": 30,
-   "total": 96.5,
+   "total": 97.88,
    "pendienteCobro": 1917.03,
    "semanas": [
     {
@@ -81,10 +81,21 @@
     },
     {
      "lunes": "2026-12-14",
-     "monto": 2470.03
+     "monto": 2539.03
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-18",
+     "salida": null,
+     "cliente": "sean",
+     "ruta": "More Mariscal 1 → Shopping Mariscal → More Mariscal 1",
+     "tipo": "Traslado",
+     "monto": 69,
+     "margen": null,
+     "alto": false,
+     "saldo": 0
+    },
     {
      "reserva": "2026-12-17",
      "salida": "2026-12-30",
@@ -957,9 +968,9 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 5,
-   "facturacion": 2470.03,
-   "comision": 49.4,
+   "ventas": 6,
+   "facturacion": 2539.03,
+   "comision": 50.78,
    "pendienteCobro": 1917.03,
    "detalle": [
     {
@@ -1011,6 +1022,16 @@
      "monto": 1188,
      "comision": 23.76,
      "saldo": 1188
+    },
+    {
+     "reserva": "2026-12-18",
+     "salida": null,
+     "cliente": "sean",
+     "ruta": "More Mariscal 1 → Shopping Mariscal → More Mariscal 1",
+     "tipo": "Traslado",
+     "monto": 69,
+     "comision": 1.38,
+     "saldo": 0
     }
    ]
   },
