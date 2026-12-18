@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:00:33.311Z",
+ "generated": "2026-12-18T00:30:08.604Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 6398.43,
-  "stripePendiente": 3136.16,
+  "stripeDisponible": 7571.57,
+  "stripePendiente": 2458.9,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -215,17 +215,25 @@
   },
   {
    "fecha": "2026-12-17",
-   "in": 1839,
-   "out": 0,
-   "n": 3,
+   "in": 2350,
+   "out": 729.74,
+   "n": 7,
    "porFuente": {
-    "Stripe": 1839
+    "Stripe": 2350,
+    "WhatsApp · Pagos": -729.74
    },
-   "neto": 1839,
-   "acum": -877.34
+   "neto": 1620.26,
+   "acum": -1096.08
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-17",
+   "t": "in",
+   "usd": 511,
+   "fuente": "Stripe",
+   "det": "Joann Weiner"
+  },
   {
    "d": "2026-12-17",
    "t": "in",
@@ -1137,6 +1145,48 @@
    }
   },
   {
+   "d": "2026-12-17",
+   "t": "out",
+   "usd": 143.54,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Fatima: Pago Antonio 17 y 18 de diciembre",
+   "gs": 900000,
+   "rub": {
+    "chofer": 143.54,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-17",
+   "t": "out",
+   "usd": 358.85,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Juan: Pago Juan Cde otro 50% traslado maks (incluye IVA)",
+   "gs": 2250000,
+   "rub": {
+    "chofer": 0,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 358.85
+   }
+  },
+  {
+   "d": "2026-12-17",
+   "t": "out",
+   "usd": 227.35,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Osmar: Resumen de pago/transferencia – Traslado de Marvin (18/12)",
+   "gs": 1425500,
+   "rub": {
+    "chofer": 227.35,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1294,10 +1344,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 28,
-   "bruto": 5962.32,
-   "comision": 258.92,
-   "pct": 4.34,
+   "cobros": 29,
+   "bruto": 6473.32,
+   "comision": 274.04,
+   "pct": 4.23,
    "nota": "medido cobro por cobro"
   },
   {
@@ -1468,7 +1518,7 @@
   },
   {
    "nivel": "warn",
-   "texto": "$6,398 disponibles en Stripe sin girar."
+   "texto": "$7,572 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [
