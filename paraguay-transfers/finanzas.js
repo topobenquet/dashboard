@@ -22,11 +22,12 @@
     const cajaPY = (s.itauGs + s.uenoGs) / tc;
     const stripe = (s.stripeDisponible || 0) + (s.stripePendiente || 0);
     const p = F.pnl[F.pnl.length - 1];
+    const mc = (F.mesLabel || "").split(" ")[0] || p.mesLabel;   // la caja es del mes en curso, no del último P&L
     return `<div class="section"><div class="section-title">Caja hoy · ${esc(s.fecha)}</div>
       <div class="kpi-row kpi-row-4" style="margin-bottom:10px">
-        ${kpi(`Entradas ${esc(p.mesLabel)}`, f$(F.caja.reduce((a, d) => a + d.in, 0)), `${F.movimientos.filter((m) => m.t === "in").length} cobros · Stripe, Binance, transferencias`, "pos")}
-        ${kpi(`Salidas ${esc(p.mesLabel)}`, f$(F.caja.reduce((a, d) => a + d.out, 0)), `${F.movimientos.filter((m) => m.t === "out").length} pagos con comprobante · ${fGs(F.movimientos.filter((m) => m.t === "out").reduce((a, m) => a + (m.gs || 0), 0))}`, "neg")}
-        ${kpi(`Neto de caja ${esc(p.mesLabel)}`, f$(F.caja.length ? F.caja[F.caja.length - 1].acum : 0), "entradas menos salidas, acumulado del mes")}
+        ${kpi(`Entradas ${esc(mc)}`, f$(F.caja.reduce((a, d) => a + d.in, 0)), `${F.movimientos.filter((m) => m.t === "in").length} cobros · Stripe, Binance, transferencias`, "pos")}
+        ${kpi(`Salidas ${esc(mc)}`, f$(F.caja.reduce((a, d) => a + d.out, 0)), `${F.movimientos.filter((m) => m.t === "out").length} pagos con comprobante · ${fGs(F.movimientos.filter((m) => m.t === "out").reduce((a, m) => a + (m.gs || 0), 0))}`, "neg")}
+        ${kpi(`Neto de caja ${esc(mc)}`, f$(F.caja.length ? F.caja[F.caja.length - 1].acum : 0), "entradas menos salidas, acumulado del mes")}
         ${kpi("A definir", (F.aDefinir || []).length ? fGs((F.aDefinir || []).reduce((a, x) => a + x.gs, 0)) : "–", `${(F.aDefinir || []).length} ítems mencionados sin comprobante, no suman`)}
       </div>
       <div class="kpi-row kpi-row-4">
