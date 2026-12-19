@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:31:11.629Z",
+ "generated": "2026-12-19T16:31:36.740Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 7571.57,
-  "stripePendiente": 2840.04,
+  "stripePendiente": 2849.3,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -239,17 +239,24 @@
   },
   {
    "fecha": "2026-12-19",
-   "in": 36,
+   "in": 46,
    "out": 0,
-   "n": 1,
+   "n": 2,
    "porFuente": {
-    "Stripe": 36
+    "Stripe": 46
    },
-   "neto": 36,
-   "acum": 657.42
+   "neto": 46,
+   "acum": 667.42
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-19",
+   "t": "in",
+   "usd": 10,
+   "fuente": "Stripe",
+   "det": "Gabriel"
+  },
   {
    "d": "2026-12-19",
    "t": "in",
@@ -1395,9 +1402,9 @@
    },
    "margenBruto": 13252.31,
    "cobro": {
-    "stripe": 276.51,
+    "stripe": 277.25,
     "aloha": null,
-    "total": 276.51
+    "total": 277.25
    },
    "estructura": {
     "seguro": 99.08,
@@ -1407,12 +1414,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 182.47,
+    "google": 182.88,
     "meta": 0,
-    "total": 182.47
+    "total": 182.88
    },
    "impuestos": null,
-   "resultado": 12694.25,
+   "resultado": 12693.1,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1423,10 +1430,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 30,
-   "bruto": 6546.32,
-   "comision": 276.51,
-   "pct": 4.22,
+   "cobros": 31,
+   "bruto": 6556.32,
+   "comision": 277.25,
+   "pct": 4.23,
    "nota": "medido cobro por cobro"
   },
   {
