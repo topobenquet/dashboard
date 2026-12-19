@@ -66,6 +66,7 @@ section.panel.on{display:block}
 h2{font-size:16px;font-weight:600;margin:22px 0 10px}
 h2 small{font-size:12px;font-weight:400;color:var(--mut);margin-left:6px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card.susc{border-left:3px solid var(--brand)}
 .grid{display:grid;gap:12px}
 .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -159,6 +160,7 @@ h3{font-size:13px;font-weight:600;margin:0 0 8px}
   <button role="tab" data-tab="canales">Canales</button>
   <button role="tab" data-tab="plataformas">Plataformas</button>
   <button role="tab" data-tab="anuncios">Anuncios</button>
+  <button role="tab" data-tab="suscripciones">Suscripciones</button>
   <button role="tab" data-tab="navidad">Navidad</button>
   <button role="tab" data-tab="tienda">Tienda</button>
   <button role="tab" data-tab="alertas">Alertas <span class="badge" id="badge" hidden></span></button>
@@ -176,6 +178,7 @@ h3{font-size:13px;font-weight:600;margin:0 0 8px}
   <section class="panel" id="p-canales"></section>
   <section class="panel" id="p-plataformas"></section>
   <section class="panel" id="p-anuncios"></section>
+  <section class="panel" id="p-suscripciones"></section>
   <section class="panel" id="p-navidad"></section>
   <section class="panel" id="p-tienda"></section>
   <section class="panel" id="p-alertas"></section>
@@ -593,6 +596,8 @@ function plataformasPanel() {
     if (p !== "google" && pc[id]) { real = 0; for (const [f, [, i]] of Object.entries(pc[id])) if (f >= r.ini && f <= r.fin) real += i; }
     return { id, nombre: c.nombre, estado: c.estado, a, b, real };
   }).filter((f) => f.a[0] > 0 || f.a[2] > 0);
+  const filasSusc = filas.filter((f) => esSusc(f.nombre));
+  const filasVenta = filas.filter((f) => !esSusc(f.nombre));
   nodos.push(el("h2", {}, "Campañas", el("small", {}, p === "google" ? "Google no tiene ventas reales por campaña: el tracking manda {campaignname}, que Google no reemplaza" : "Ventas reales = pedidos de Shopify con el ID de la campaña en el UTM")));
   const cols = [
     { t: "Campaña", v: (f) => f.nombre, f: (v, f) => el("span", {}, p === "meta" ? lnk(urlMeta({ campana: f.id }), v) : p === "google" ? lnk(urlGoogle({ campana: f.id }), v) : v, f.estado && !/ENABLED|ACTIVE/.test(f.estado) ? el("span", { class: "chip" }, f.estado.toLowerCase()) : null) },
@@ -605,7 +610,12 @@ function plataformasPanel() {
     { t: "ROAS plataforma", v: (f) => K.roas(f.a), f: (v, f) => el("span", {}, xx(v), el("span", { class: "sub" }, deltaTxt(delta(v, K.roas(f.b))))) },
   ];
   if (p !== "google") cols.push({ t: "Ventas reales", v: (f) => f.real, f: (v) => usd(v) }, { t: "ROAS real", v: (f) => f.real != null && f.a[0] ? f.real / f.a[0] : null, f: (v) => el("b", { class: v == null ? "" : v >= D.objetivos.roas_equilibrio ? "up" : "down" }, xx(v)) });
-  nodos.push(el("div", { class: "card" }, filas.length ? tabla(cols, filas, 1) : el("div", { class: "vacio" }, "Sin campañas con gasto en el período.")));
+  nodos.push(el("div", { class: "card" }, filasVenta.length ? tabla(cols, filasVenta, 1) : el("div", { class: "vacio" }, "Sin campañas con gasto en el período.")));
+  if (filasSusc.length) {
+    nodos.push(el("h2", {}, "Campañas de suscripción", el("small", {}, "On Repeat · aparte porque el ROAS cuenta solo el primer box: se miden por CAC en la pestaña Suscripciones")));
+    nodos.push(el("div", { class: "card susc" }, tabla(cols.filter((c) => !/ROAS|Ventas reales/.test(c.t)), filasSusc, 1),
+      el("div", { class: "nota-p" }, el("a", { class: "lnk", href: "#suscripciones", onclick: (e) => { e.preventDefault(); irA("suscripciones"); } }, "Ver primeros boxes y CAC real en Suscripciones"))));
+  }
   if (p === "google") {
     const g = D.google?.salud || {};
     if ((g.limitadas_presupuesto || []).length) nodos.push(el("div", { class: "aviso-fuente" }, "Limitadas por presupuesto: " + g.limitadas_presupuesto.map((x) => x.nombre).join(", ")));
@@ -637,13 +647,13 @@ function sumAd(diario, r) {
   return a;
 }
 /** Anuncios (con gasto en los últimos 60 días) + los que aparecieron hoy y todavía no están en el histórico. */
-function itemsAds(plat) {
+function itemsAds(plat, susc = false) {
   const t = D.top?.[plat] || {};
   const h = hoyOk() ? (HOY[plat] || {}) : {};
   const vistos = new Set();
   const out = [...(t.anuncios || []), ...(t.otros || [])].map((a) => { vistos.add(a.id); return { ...a, diario: fusion(a.diario, h[a.id]?.fila) }; });
   for (const [id, x] of Object.entries(h)) if (!vistos.has(id)) out.push({ id, nombre: x.nombre, campana: x.campana, diario: { [hoyFecha()]: x.fila } });
-  return out;
+  return susc ? out.filter((a) => esSusc(a.campana)) : out.filter((a) => !esSusc(a.campana));
 }
 const dl2 = (a, b, inv) => { const d = delta(a, b, inv); return d ? el("span", { class: d.cls }, " " + (d.d > 0 ? "▲" : d.d < 0 ? "▼" : "") + grp(Math.abs(d.d) * 100, 0) + "%") : ""; };
 const ratio = (n, d) => d ? n / d : null;
@@ -682,6 +692,8 @@ function anunciosPanel() {
   if (per === "hoy") aviso = `Hoy está parcial: datos de las ${new Date(HOY.generado).toLocaleTimeString(LOC, { hour: "2-digit", minute: "2-digit", timeZone: "America/Lima" })} (hora de Lima), comparados con ayer completo. ` + aviso;
   if (per === "60" || (per === "mes" && p.ini < addDays(D.hasta, -59))) aviso = "Solo hay 60 días de historia por anuncio: este período no tiene comparación completa. " + aviso;
   nodos.push(el("div", { class: "aviso-fuente" }, aviso));
+  if (D.suscripciones?.base) nodos.push(el("div", { class: "aviso-fuente" }, "Los creativos de suscripción (On Repeat) no están acá: van aparte en ",
+    el("a", { class: "lnk", href: "#suscripciones", onclick: (e) => { e.preventDefault(); irA("suscripciones"); } }, "Suscripciones"), ", medidos por primeros boxes y CAC."));
   const orden = P.ordenAds || "gasto";
   const clave = (x) => orden === "roas" ? (x.ra[0] ? x.ra[4] / x.ra[0] : 0) : orden === "compras" ? x.ra[3] : x.ra[0];
   nodos.push(el("div", { class: "filtros" }, el("span", { class: "nota" }, "Ordenar por"),
@@ -698,7 +710,7 @@ function anunciosPanel() {
   seccion("tiktok", "TikTok", "reglas de corte: retención a 2 s < 10%, $75 sin carrito, $110 sin compra");
   const g = D.top?.google || {};
   const hg = hoyOk() ? (HOY.google_grupos || {}) : {};
-  const grupos = (g.grupos || []).map((x) => ({ ...x, ra: sumAd(fusion(x.diario, hg[x.id]?.fila), r), rp: sumAd(x.diario, p) })).filter((x) => x.ra[0] > 0);
+  const grupos = (g.grupos || []).filter((x) => !esSusc(x.campana)).map((x) => ({ ...x, ra: sumAd(fusion(x.diario, hg[x.id]?.fila), r), rp: sumAd(x.diario, p) })).filter((x) => x.ra[0] > 0);
   nodos.push(el("h2", {}, el("span", { class: "dot", style: `background:${COL("google")}` }), "Google · grupos de recursos de Performance Max"));
   nodos.push(el("div", { class: "card" }, grupos.length ? tabla([
     { t: "Grupo", v: (f) => f.nombre, f: (v, f) => el("span", {}, lnk(f.campana_id ? urlGoogle({ campana: f.campana_id, grupo: f.id }) : null, v), el("span", { class: "sub" }, f.campana)) },
@@ -759,6 +771,206 @@ function recursosPmax(lista, grupos, r, p) {
     { t: "ROAS plataforma", v: (f) => ratio(f.ra[4], f.ra[0]), f: (v) => xx(v) },
   ], txt, 1)));
   nodos.push(el("div", { class: "nota-p" }, "Las métricas de cada recurso cuentan las veces que Google lo usó para armar un anuncio. Un anuncio combina varios recursos, así que no se suman entre sí ni dan el total del asset group (que además incluye Shopping del feed). Tocá una tarjeta para abrir el asset group en Google Ads."));
+  return nodos;
+}
+
+// ───────── SUSCRIPCIONES (On Repeat) ─────────
+// Campañas de suscripción aparte del resto: su ROAS de plataforma cuenta solo el primer box, así que se miden por
+// primeros boxes en Shopify (tag "Subscription First Order") y por costo de adquisición (CAC), no por ROAS.
+const ES_SUSC = /SUBSCRIPTION|SUSCRIP|ON_?REPEAT/i;
+const esSusc = (nombre) => ES_SUSC.test(nombre || "");
+const PER_SUS = [["lanz", "Desde el lanzamiento"], ["7", "7 días"], ["14", "14 días"], ["base", "Desde el 1/12"]];
+const ORIGEN_SUS = { susc: ["Campañas de suscripción", "var(--brand)"], pauta: ["Otra pauta", "var(--meta)"], email: ["Email", "var(--shop)"], otro: ["Directo y otros", "var(--prev)"] };
+function idsSusc() {
+  const S = D.suscripciones || {};
+  const ids = { meta: new Set(S.ids?.meta || []), google: new Set(S.ids?.google || []), tiktok: new Set(S.ids?.tiktok || []) };
+  for (const p of PLATS) for (const [id, c] of Object.entries(D[p]?.campanas || {})) if (esSusc(c.nombre)) ids[p].add(id);
+  return ids;
+}
+function origenPedido(o, todos) {
+  const [src, med, camp] = o.l;
+  if (todos.has(camp)) return "susc";
+  if (/cpc|paid|ppc/i.test(med) || /^(google|facebook|fb|ig|instagram|meta|tiktok|bing)$/i.test(src)) return "pauta";
+  if (/email|klaviyo|sms/i.test(med + " " + src)) return "email";
+  return "otro";
+}
+function suscripcionesPanel() {
+  const S = D.suscripciones || {};
+  const nodos = [];
+  if (!S.base) return [el("div", { class: "vacio" }, "Todavía no hay datos de suscripciones.")];
+  const ids = idsSusc(), todos = new Set([...ids.meta, ...ids.google, ...ids.tiktok]);
+  const lanz = S.lanzamiento, fin = D.hasta;
+  let per = P.perSus || "lanz";
+  if (per === "lanz" && fin < lanz) per = "base";
+  const r = per === "base" ? { ini: S.base, fin } : per === "lanz" ? { ini: lanz, fin } : { ini: addDays(fin, -(+per - 1)), fin };
+  const enR = (f) => f >= r.ini && f <= r.fin;
+  nodos.push(el("h2", {}, "Suscripciones · On Repeat", el("small", {}, `${fcorta(r.ini)} al ${fcorta(r.fin)} · pauta desde el ${fcorta(lanz)}`)));
+  nodos.push(el("div", { class: "filtros" }, el("div", { class: "seg" }, PER_SUS.map(([k, n]) => el("button", { "aria-pressed": String(per === k), onclick: () => { P.perSus = k; guardar(); pintar(); } }, n)))));
+  nodos.push(el("div", { class: "aviso-fuente" },
+    "Estas campañas van aparte del resto del tablero y no se leen por ROAS: la plataforma cuenta solo el primer box y el negocio está en los boxes que siguen. Lo que manda es el costo de adquirir un suscriptor (CAC) contra los primeros boxes que registra Shopify (pedidos con tag Subscription First Order). Último clic = el pedido llegó con el UTM de una campaña de suscripción; algún toque = la primera o la última visita."));
+  const caidas = Object.entries(S.fuentes || {}).filter(([, f]) => !f.ok).map(([k, f]) => `${NOM[k] || k}${f.dato_de ? " (dato al " + fcorta(f.dato_de) + ")" : ""}`);
+  if (caidas.length) nodos.push(el("div", { class: "aviso-fuente down" }, "No se pudo leer hoy: " + caidas.join(", ")));
+
+  // ── campañas (métricas de D[plat], mismo formato que Plataformas: costo, clics, impresiones, compras, valor)
+  const peds = (S.pedidos || []);
+  const prim = peds.filter((o) => o.tipo === "P"), rec = peds.filter((o) => o.tipo === "R");
+  const primR = prim.filter((o) => enR(o.f));
+  const camps = [];
+  for (const p of PLATS) for (const id of ids[p]) {
+    const c = D[p]?.campanas?.[id];
+    const info = (S[p]?.campanas || []).find((x) => String(x.id) === id) || {};
+    const a = sumaPlat(p, r, id);
+    const ul = primR.filter((o) => o.l[2] === id), at = primR.filter((o) => o.l[2] === id || o.p[2] === id);
+    camps.push({ p, id, nombre: c?.nombre || info.nombre || id, estado: info.estado || c?.estado || "", presup: info.presupuesto, a, ul, at });
+  }
+  const tot = camps.reduce((x, c) => { c.a.forEach((v, i) => (x[i] += v)); return x; }, [0, 0, 0, 0, 0]);
+  const ul = primR.filter((o) => todos.has(o.l[2])), at = primR.filter((o) => todos.has(o.l[2]) || todos.has(o.p[2]));
+  const suma = (l) => l.reduce((x, o) => x + o.total, 0);
+  const n = dias(r.ini, r.fin).length, rp = { ini: addDays(r.ini, -n), fin: addDays(r.ini, -1) };
+  const primP = prim.filter((o) => o.f >= rp.ini && o.f <= rp.fin);
+  nodos.push(el("div", { class: "tiles" },
+    tile("Inversión en suscripción", usd(tot[0]), undefined, `${camps.filter((c) => c.a[0] > 0).length} de ${camps.length} campañas con gasto`),
+    tile("Primeros boxes por la pauta", grp(ul.length), undefined, `${grp(at.length)} con algún toque · ${usd(suma(ul))}`),
+    tile("CAC real", ul.length ? usd(tot[0] / ul.length) : "–", undefined, at.length ? `${usd(tot[0] / at.length)} con algún toque` : "inversión / primeros boxes en Shopify"),
+    tile("Compras según plataformas", grp(tot[3], 0), undefined, tot[3] ? `CAC plataforma ${usd(tot[0] / tot[3])}` : "sin compras atribuidas"),
+    tile("Primeros boxes en la tienda", grp(primR.length), primP.length || primR.length ? delta(primR.length, primP.length) : undefined, `todas las fuentes · ${grp(rec.filter((o) => enR(o.f)).length)} recurrentes`),
+    tile("Primer box promedio", primR.length ? usd(suma(primR) / primR.length) : "–", undefined, `${grp(primR.filter((o) => o.onrepeat).length)} On Repeat · ${grp(primR.filter((o) => !o.onrepeat).length)} producto con plan`)));
+
+  // ── gráfico: primeros boxes por origen e inversión, desde la base
+  const fs = dias(S.base, fin);
+  const porOrigen = Object.fromEntries(Object.keys(ORIGEN_SUS).map((k) => [k, {}]));
+  for (const o of prim) { const k = origenPedido(o, todos); porOrigen[k][o.f] = (porOrigen[k][o.f] || 0) + 1; }
+  nodos.push(el("div", { class: "card", style: "margin-top:12px" }, el("h2", { style: "margin-top:0" }, "Primeros boxes por día, según de dónde vinieron",
+    el("small", {}, `antes del ${fcorta(lanz)} no había pauta de suscripción: es la línea de base`)),
+    leyenda(Object.values(ORIGEN_SUS).map(([nombre, color]) => ({ nombre, color }))),
+    grafico(fs, Object.entries(ORIGEN_SUS).map(([k, [nombre, color]]) => ({ nombre, color, tipo: "bar", valores: porOrigen[k] })), { apilado: true, alto: 200 })));
+  const inv = {}; for (const p of PLATS) { inv[p] = {}; for (const id of ids[p]) for (const [f, v] of Object.entries(D[p]?.campanas?.[id]?.diario || {})) if (f >= S.base) inv[p][f] = (inv[p][f] || 0) + v[0]; }
+  if (Object.values(inv).some((x) => Object.keys(x).length)) nodos.push(el("div", { class: "card", style: "margin-top:12px" }, el("h2", { style: "margin-top:0" }, "Inversión por día en campañas de suscripción"),
+    leyenda(PLATS.filter((p) => ids[p].size).map((p) => ({ nombre: NOM[p], color: COL(p) }))),
+    grafico(fs, PLATS.filter((p) => ids[p].size).map((p) => ({ nombre: NOM[p], color: COL(p), tipo: "bar", valores: inv[p] })), { apilado: true, alto: 180, fmt: (x, eje) => ejeUsd(x, eje) })));
+
+  // ── tabla de campañas
+  nodos.push(el("h2", {}, "Campañas de suscripción", el("small", {}, "solo estas; el resto de la cuenta está en Plataformas")));
+  nodos.push(el("div", { class: "card" }, camps.length ? tabla([
+    { t: "Campaña", v: (f) => f.nombre, f: (v, f) => el("span", {}, el("span", { class: "dot", style: `background:${COL(f.p)}` }), f.p === "meta" ? lnk(urlMeta({ campana: f.id }), v) : f.p === "google" ? lnk(urlGoogle({ campana: f.id }), v) : v,
+        f.estado && !/ENABLED|ACTIVE/.test(f.estado) ? el("span", { class: "chip" }, f.estado.toLowerCase()) : null, f.presup ? el("span", { class: "sub" }, `${NOM[f.p]} · ${usd(f.presup)}/día`) : el("span", { class: "sub" }, NOM[f.p])) },
+    { t: "Inversión", v: (f) => f.a[0], f: (v) => usd(v) },
+    { t: "Clics", v: (f) => f.a[1], f: (v) => grp(v) },
+    { t: "CPC", v: (f) => K.cpc(f.a), f: (v) => usd(v, 2) },
+    { t: "CTR", v: (f) => K.ctr(f.a), f: (v) => pct(v, 2) },
+    { t: "Compras plataforma", v: (f) => f.a[3], f: (v) => grp(v, 0) },
+    { t: "CAC plataforma", v: (f) => K.cpa(f.a), f: (v) => usd(v, 2) },
+    { t: "Primeros boxes Shopify", v: (f) => f.ul.length, f: (v, f) => el("span", {}, grp(v), el("span", { class: "sub" }, `${grp(f.at.length)} con algún toque`)) },
+    { t: "CAC real", v: (f) => f.ul.length ? f.a[0] / f.ul.length : null, f: (v) => el("b", {}, usd(v, 2)) },
+  ], camps, 1) : el("div", { class: "vacio" }, "Todavía no hay campañas de suscripción.")));
+
+  // ── Meta: creativos
+  const M = S.meta || { anuncios: [], adsets: [] };
+  const adsM = M.anuncios.map((a) => {
+    const f = sumAd(a.diario, r);
+    const bx = primR.filter((o) => o.l[2] === a.campana_id && o.l[3] === a.id).length;
+    return { ...a, f, bx };
+  }).sort((x, y) => y.f[0] - x.f[0] || (x.estado === "ACTIVE" ? -1 : 1));
+  if (adsM.length) {
+    nodos.push(el("h2", {}, el("span", { class: "dot", style: `background:${COL("meta")}` }), "Meta · creativos de suscripción",
+      el("small", {}, `${adsM.filter((a) => a.f[0] > 0).length} con inversión de ${adsM.length}`)));
+    nodos.push(el("div", { class: "ads" }, adsM.map((a) => {
+      const [c, im, cl, cv, , v3] = a.f;
+      const vid = a.formato === "VIDEO";
+      const filas = [["Inversión", usd(c)], ["CTR", pct(ratio(cl, im), 2)], ["CPC", usd(ratio(c, cl), 2)], ["Compras plat.", grp(cv, 0)],
+        ["Primeros boxes", grp(a.bx)], ["CAC real", a.bx ? usd(c / a.bx) : "–"]];
+      if (vid) filas.push(["Vistas 3 s", pct(ratio(v3, im))]);
+      return cardLink(urlMeta({ campana: a.campana_id, adset: a.adset, ad: a.id }), "Meta",
+        el("div", { class: "img" + (vid ? " v" : "") }, a.img ? el("img", { src: a.img, alt: "", loading: "lazy" }) : "sin vista previa",
+          el("span", { class: "tipo" }, FORMATO_META[a.formato] || "Imagen")),
+        el("div", { class: "b" }, el("div", { class: "n" }, a.nombre),
+          el("div", { class: "c" }, (M.adsets.find((s) => s.id === a.adset) || {}).nombre || "", a.estado && a.estado !== "ACTIVE" ? el("span", { class: "chip" }, a.estado.toLowerCase()) : null),
+          el("dl", {}, filas.map(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])),
+          el("div", { class: "abrir" }, "Abrir en Meta ↗")));
+    })));
+    nodos.push(el("div", { class: "nota-p" }, "Primeros boxes por anuncio = pedidos de suscripción cuya última visita trae el ID del anuncio en utm_content."));
+  }
+
+  // ── TikTok: si aparece una campaña de suscripción, sus anuncios salen de la pestaña Anuncios
+  if (ids.tiktok.size) {
+    const tt = itemsAds("tiktok", true).map((a) => ({ a, ra: sumAd(a.diario, r), rp: sumAd(a.diario, previo(r)) })).filter((x) => x.ra[0] > 0);
+    nodos.push(el("h2", {}, el("span", { class: "dot", style: `background:${COL("tiktok")}` }), "TikTok · creativos de suscripción"));
+    nodos.push(tt.length ? el("div", { class: "ads" }, tt.map((x) => adCard(x.a, "tiktok", x.ra, x.rp, "7"))) : el("div", { class: "vacio" }, "Sin inversión en este período."));
+  }
+
+  // ── Google Search
+  const G = S.google || {};
+  const gm = (m) => ({ c: m[0], im: m[1], cl: m[2], cv: m[3] });   // orden del módulo: costo, impresiones, clics, compras, valor
+  if ((G.grupos || []).length) {
+    const grs = G.grupos.map((g) => {
+      const f = sumAd(g.diario, r);
+      return { ...g, f, bx: primR.filter((o) => o.l[2] === g.campana_id && o.l[3] === g.id).length };
+    });
+    nodos.push(el("h2", {}, el("span", { class: "dot", style: `background:${COL("google")}` }), "Google · Search de suscripción por grupo de anuncios"));
+    nodos.push(el("div", { class: "card" }, tabla([
+      { t: "Grupo", v: (f) => f.nombre, f: (v, f) => el("span", {}, lnk(urlGoogle({ campana: f.campana_id }), v), f.estado && f.estado !== "ENABLED" ? el("span", { class: "chip" }, f.estado.toLowerCase()) : null) },
+      { t: "Inversión", v: (f) => f.f[0], f: (v) => usd(v) },
+      { t: "Impresiones", v: (f) => f.f[1], f: (v) => grp(v) },
+      { t: "CTR", v: (f) => ratio(f.f[2], f.f[1]), f: (v) => pct(v, 2) },
+      { t: "CPC", v: (f) => ratio(f.f[0], f.f[2]), f: (v) => usd(v, 2) },
+      { t: "Compras plataforma", v: (f) => f.f[3], f: (v) => grp(v, 1) },
+      { t: "Primeros boxes Shopify", v: (f) => f.bx, f: (v) => grp(v) },
+      { t: "CAC real", v: (f) => f.bx ? f.f[0] / f.bx : null, f: (v) => usd(v, 2) },
+    ], grs, 1)));
+    const kwTabla = (lista, col1) => tabla([
+      { t: col1, v: (f) => f.texto, f: (v, f) => el("span", {}, v, f.tipo ? el("span", { class: "sub" }, `${({ EXACT: "exacta", PHRASE: "frase", BROAD: "amplia" })[f.tipo] || f.tipo} · ${f.grupo}`) : null) },
+      { t: "Inversión", v: (f) => gm(f.m).c, f: (v) => usd(v, 2) },
+      { t: "Impresiones", v: (f) => gm(f.m).im, f: (v) => grp(v) },
+      { t: "Clics", v: (f) => gm(f.m).cl, f: (v) => grp(v) },
+      { t: "CTR", v: (f) => ratio(gm(f.m).cl, gm(f.m).im), f: (v) => pct(v, 2) },
+      { t: "Compras plataforma", v: (f) => gm(f.m).cv, f: (v) => grp(v, 1) },
+    ], lista, 1);
+    const kws = (G.keywords || []).filter((k) => k.m[1] > 0);
+    const ter = (G.terminos || []).filter((k) => k.m[1] > 0);
+    nodos.push(el("div", { class: "card", style: "margin-top:12px" }, el("h2", { style: "margin-top:0" }, "Palabras clave", el("small", {}, `${kws.length} con impresiones · desde el 1/12, sin el filtro de período`)),
+      kws.length ? kwTabla(kws.slice(0, 25), "Palabra clave") : el("div", { class: "vacio" }, "Todavía sin impresiones.")));
+    if (ter.length) nodos.push(el("div", { class: "card", style: "margin-top:12px" }, el("h2", { style: "margin-top:0" }, "Términos de búsqueda", el("small", {}, "lo que la gente escribió de verdad · desde el 1/12")), kwTabla(ter.slice(0, 25), "Término")));
+  }
+
+  // ── Google PMax: asset group y recursos
+  if ((G.asset_groups || []).length) {
+    const ags = G.asset_groups.map((g) => ({ ...g, f: sumAd(g.diario, r) }));
+    nodos.push(el("h2", {}, el("span", { class: "dot", style: `background:${COL("google")}` }), "Google · Performance Max de suscripción"));
+    nodos.push(el("div", { class: "card" }, tabla([
+      { t: "Asset group", v: (f) => f.nombre, f: (v, f) => el("span", {}, lnk(urlGoogle({ campana: f.campana_id, grupo: f.id }), v), f.estado && f.estado !== "ENABLED" ? el("span", { class: "chip" }, f.estado.toLowerCase()) : null) },
+      { t: "Fuerza del anuncio", v: (f) => ["POOR", "AVERAGE", "GOOD", "EXCELLENT"].indexOf(f.fuerza), f: (v, f) => FUERZA[f.fuerza] || "–" },
+      { t: "Inversión", v: (f) => f.f[0], f: (v) => usd(v) },
+      { t: "Impresiones", v: (f) => f.f[1], f: (v) => grp(v) },
+      { t: "CTR", v: (f) => ratio(f.f[2], f.f[1]), f: (v) => pct(v, 2) },
+      { t: "Compras plataforma", v: (f) => f.f[3], f: (v) => grp(v, 1) },
+    ], ags, 2)));
+    const rec = (G.recursos || []);
+    const vis = rec.filter((x) => x.img).sort((a, b) => b.m[1] - a.m[1] || (a.youtube ? -1 : 1));
+    const txt = rec.filter((x) => !x.img && x.texto).sort((a, b) => b.m[1] - a.m[1]);
+    nodos.push(el("div", { class: "nota-p" }, `${vis.length} imágenes y videos · ${txt.length} textos. Métricas de recursos desde el 1/12: cuentan las veces que Google usó el recurso para armar un anuncio, no se suman entre sí.`));
+    if (vis.length) nodos.push(el("div", { class: "ads" }, vis.map((x) => cardLink(urlGoogle({ campana: x.campana_id, grupo: x.grupo_id }), "Google Ads",
+      el("div", { class: "img" + (x.campo === "PORTRAIT_MARKETING_IMAGE" || x.youtube ? " v" : "") }, el("img", { src: x.img, alt: "", loading: "lazy" }), el("span", { class: "tipo" }, CAMPO[x.campo] || x.campo)),
+      el("div", { class: "b" }, el("div", { class: "n" }, x.youtube ? x.texto || "Video" : CAMPO[x.campo] || x.campo), el("div", { class: "c" }, x.grupo),
+        el("dl", {}, [["Impresiones", grp(x.m[1])], ["CTR", pct(ratio(x.m[2], x.m[1]), 2)], ["Inversión", usd(x.m[0])], ["Compras plat.", grp(x.m[3], 1)]].map(([k, v]) => [el("dt", {}, k), el("dd", {}, v)])),
+        el("div", { class: "abrir" }, "Abrir en Google Ads ↗"))))));
+    if (txt.length) nodos.push(el("div", { class: "card", style: "margin-top:12px" }, tabla([
+      { t: "Texto", v: (f) => f.texto, f: (v, f) => el("span", {}, v, el("span", { class: "sub" }, CAMPO[f.campo] || f.campo)) },
+      { t: "Impresiones", v: (f) => f.m[1], f: (v) => grp(v) },
+      { t: "CTR", v: (f) => ratio(f.m[2], f.m[1]), f: (v) => pct(v, 2) },
+      { t: "Inversión", v: (f) => f.m[0], f: (v) => usd(v) },
+    ], txt, 1)));
+  }
+
+  // ── pedidos
+  const ult = [...primR].reverse().slice(0, 40);
+  nodos.push(el("h2", {}, "Primeros boxes del período", el("small", {}, `${primR.length} pedidos · ${usd(suma(primR))}`)));
+  nodos.push(el("div", { class: "card" }, ult.length ? tabla([
+    { t: "Fecha", v: (f) => f.f + f.n, f: (v, f) => el("span", {}, fcorta(f.f), el("span", { class: "sub" }, f.n)) },
+    { t: "Plan", v: (f) => f.plan, f: (v, f) => el("span", { title: v }, (v || "–").replace(/^Flower Subscription \/ /, "").slice(0, 38), el("span", { class: "sub" }, f.onrepeat ? "On Repeat" : f.producto)) },
+    { t: "Total", v: (f) => f.total, f: (v) => usd(v, 2) },
+    { t: "Origen", v: (f) => ORIGEN_SUS[origenPedido(f, todos)][0], f: (v, f) => el("span", {}, v, el("span", { class: "sub" }, [f.l[0], f.l[1], f.l[2]].filter(Boolean).join(" · ") || "sin UTM")) },
+  ], ult, 0) : el("div", { class: "vacio" }, "Sin primeros boxes en el período.")));
+  nodos.push(el("div", { class: "nota-p" }, "Las compras de los últimos 2 o 3 días siguen llegando por atribución. Shopify cuenta el pedido el día que entra, en hora de Lima."));
   return nodos;
 }
 
@@ -992,13 +1204,13 @@ function alertasPanel() {
 }
 
 // ───────── armado ─────────
-const PANELES = { resumen, canales: canalesPanel, plataformas: plataformasPanel, anuncios: anunciosPanel, navidad: navidadPanel, tienda: tiendaPanel, alertas: alertasPanel };
+const PANELES = { resumen, canales: canalesPanel, plataformas: plataformasPanel, anuncios: anunciosPanel, suscripciones: suscripcionesPanel, navidad: navidadPanel, tienda: tiendaPanel, alertas: alertasPanel };
 function irA(tab) { P.tab = tab; guardar(); history.replaceState(null, "", "#" + tab); pintar(); window.scrollTo({ top: 0 }); }
 function pintar() {
   document.querySelectorAll("#tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === P.tab)));
   document.querySelectorAll("section.panel").forEach((s) => s.classList.toggle("on", s.id === "p-" + P.tab));
   document.querySelectorAll("#periodo button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.p === P.per)));
-  $("#filtros").style.display = P.tab === "alertas" || P.tab === "anuncios" || P.tab === "navidad" ? "none" : "";
+  $("#filtros").style.display = P.tab === "alertas" || P.tab === "anuncios" || P.tab === "navidad" || P.tab === "suscripciones" ? "none" : "";
   const r = rango(); $("#rango").textContent = `${fcorta(r.ini)} al ${fcorta(r.fin)} · comparado con ${fcorta(previo(r).ini)} al ${fcorta(previo(r).fin)}`;
   const sec = $("#p-" + P.tab);
   try { sec.replaceChildren(...PANELES[P.tab]()); }
@@ -1030,6 +1242,32 @@ fetch("logo.svg").then((r) => r.ok ? r.text() : "").then((t) => {
 // El tablero se arma en castellano; en inglés se traduce el texto ya dibujado.
 // Las alertas que vienen en data.json quedan en castellano salvo frases conocidas.
 const EN = {
+  "Suscripciones": "Subscriptions", "Suscripciones · On Repeat": "Subscriptions · On Repeat",
+  "Desde el lanzamiento": "Since launch", "Desde el 1/12": "Since 12/1",
+  "Todavía no hay datos de suscripciones.": "No subscription data yet.",
+  "Estas campañas van aparte del resto del tablero y no se leen por ROAS: la plataforma cuenta solo el primer box y el negocio está en los boxes que siguen. Lo que manda es el costo de adquirir un suscriptor (CAC) contra los primeros boxes que registra Shopify (pedidos con tag Subscription First Order). Último clic = el pedido llegó con el UTM de una campaña de suscripción; algún toque = la primera o la última visita.": "These campaigns are kept apart from the rest of the dashboard and are not judged by ROAS: platforms only count the first box, and the business is in the boxes that follow. What matters is the cost to acquire a subscriber (CAC) against first boxes recorded in Shopify (orders tagged Subscription First Order). Last click = the order came in with a subscription campaign UTM; any touch = first or last visit.",
+  "Inversión en suscripción": "Subscription spend", "Primeros boxes por la pauta": "First boxes from ads", "CAC real": "Real CAC",
+  "Compras según plataformas": "Platform-reported purchases", "Primeros boxes en la tienda": "First boxes in store", "Primer box promedio": "Average first box",
+  "inversión / primeros boxes en Shopify": "spend / first boxes in Shopify", "sin compras atribuidas": "no attributed purchases",
+  "Primeros boxes por día, según de dónde vinieron": "First boxes per day, by source",
+  "Campañas de suscripción": "Subscription campaigns", "Otra pauta": "Other ads", "Directo y otros": "Direct and other",
+  "Inversión por día en campañas de suscripción": "Daily spend on subscription campaigns",
+  "solo estas; el resto de la cuenta está en Plataformas": "only these; the rest of the account is under Platforms",
+  "Compras plataforma": "Platform purchases", "CAC plataforma": "Platform CAC", "Primeros boxes Shopify": "Shopify first boxes", "Primeros boxes": "First boxes",
+  "Clics": "Clicks", "Compras plat.": "Platform purch.", "Vistas 3 s": "3s views",
+  "Meta · creativos de suscripción": "Meta · subscription creatives", "TikTok · creativos de suscripción": "TikTok · subscription creatives",
+  "Primeros boxes por anuncio = pedidos de suscripción cuya última visita trae el ID del anuncio en utm_content.": "First boxes per ad = subscription orders whose last visit carries the ad ID in utm_content.",
+  "Google · Search de suscripción por grupo de anuncios": "Google · subscription Search by ad group",
+  "Google · Performance Max de suscripción": "Google · subscription Performance Max",
+  "Palabras clave": "Keywords", "Palabra clave": "Keyword", "Términos de búsqueda": "Search terms", "Término": "Term",
+  "lo que la gente escribió de verdad · desde el 1/12": "what people actually typed · since 12/1",
+  "Todavía sin impresiones.": "No impressions yet.", "Todavía no hay campañas de suscripción.": "No subscription campaigns yet.",
+  "Primeros boxes del período": "First boxes in this period", "Plan": "Plan", "Origen": "Source", "Fecha": "Date", "sin UTM": "no UTM",
+  "Sin primeros boxes en el período.": "No first boxes in this period.",
+  "Las compras de los últimos 2 o 3 días siguen llegando por atribución. Shopify cuenta el pedido el día que entra, en hora de Lima.": "Purchases from the last 2 to 3 days are still being attributed. Shopify counts the order on the day it comes in, Lima time.",
+  "Ver primeros boxes y CAC real en Suscripciones": "See first boxes and real CAC under Subscriptions",
+  "Los creativos de suscripción (On Repeat) no están acá: van aparte en ": "Subscription creatives (On Repeat) aren't here: they're kept apart under ",
+  ", medidos por primeros boxes y CAC.": ", measured by first boxes and CAC.",
   "Navidad": "Christmas",
   "Todavía no hay datos de la campaña de Navidad.": "No Christmas campaign data yet.",
   "Navidad 2026: diseños de LeadFluency contra Rosaholics": "Christmas 2026: LeadFluency vs. Rosaholics creatives",
@@ -1150,6 +1388,21 @@ const EN = {
   "Fuentes: Google Ads API, Meta Marketing API, TikTok Business API, Shopify Admin API y el reporte UTM de Softwareholics. Facturación = total original del pedido en Shopify (como Softwareholics), en hora de Lima.": "Sources: Google Ads API, Meta Marketing API, TikTok Business API, Shopify Admin API and the Softwareholics UTM report. Revenue = original Shopify order total (same as Softwareholics), in Lima time.",
 };
 const EN_RE = [
+  [/^(\S+) al (\S+) · pauta desde el (\S+)$/, "$1 to $2 · ads since $3"],
+  [/^(\d+) de (\d+) campañas con gasto$/, "$1 of $2 campaigns with spend"],
+  [/^(\S+) con algún toque · (\S+)$/, "$1 with any touch · $2"],
+  [/^(\S+) con algún toque$/, "$1 with any touch"],
+  [/^CAC plataforma (\S+)$/, "Platform CAC $1"],
+  [/^todas las fuentes · (\S+) recurrentes$/, "all sources · $1 recurring"],
+  [/^(\S+) On Repeat · (\S+) producto con plan$/, "$1 On Repeat · $2 product on a plan"],
+  [/^antes del (\S+) no había pauta de suscripción: es la línea de base$/, "before $1 there were no subscription ads: this is the baseline"],
+  [/^(\d+) con inversión de (\d+)$/, "$1 with spend out of $2"],
+  [/^(\d+) con impresiones · desde el 1\/12, sin el filtro de período$/, "$1 with impressions · since 12/1, period filter not applied"],
+  [/^(\d+) imágenes y videos · (\d+) textos\. Métricas de recursos desde el 1\/12: .*$/, "$1 images and videos · $2 texts. Asset metrics since 12/1: they count the times Google used the asset in an ad and don't add up."],
+  [/^No se pudo leer hoy: /, "Couldn't read today: "],
+  [/^On Repeat · aparte porque el ROAS cuenta solo el primer box: se miden por CAC en la pestaña Suscripciones$/, "On Repeat · kept apart because ROAS only counts the first box: measured by CAC under Subscriptions"],
+  [/ \(dato al (\S+)\)/g, " (data as of $1)"],
+  [/^(Google|Meta|TikTok) · (\$\S+)\/día$/, "$1 · $2/day"],
   [/^(\S+) al (\S+) · desde el arranque de la campaña$/, "$1 to $2 · since the campaign launch"],
   [/^(\d+) con inversión de (\d+)$/, "$1 with spend out of $2"],
   [/^(\d+) imágenes y videos · (\d+) textos$/, "$1 images and videos · $2 text assets"],
