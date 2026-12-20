@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:21:34.624Z",
+  "generated": "2026-12-20T22:01:55.628Z",
   "lastSyncLabel": "20 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -215,8 +215,8 @@
       "costoSheet": 7271,
       "gananciaSheet": 8215,
       "leadsPy": 105,
-      "ventasPy": 3,
-      "ventasExt": 47,
+      "ventasPy": 4,
+      "ventasExt": 46,
       "ventasSinCruce": 8,
       "viajesRealizados": 49,
       "revenueRealizado": 12885,
@@ -316,28 +316,28 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 208,
-      "reservas": 21,
-      "revenue": 9282.18,
-      "chofer": 9675.48,
+      "leads": 222,
+      "reservas": 23,
+      "revenue": 9884.16,
+      "chofer": 10094.84,
       "comb": 0,
       "peajes": 0,
-      "comision": 510.95,
+      "comision": 528.83,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 183,
+      "gAds": 184,
       "meta": 0,
-      "costoSheet": 10171.46,
-      "gananciaSheet": 12581.19,
-      "leadsPy": 93,
+      "costoSheet": 10608.7,
+      "gananciaSheet": 12739.96,
+      "leadsPy": 97,
       "ventasPy": 9,
-      "ventasExt": 11,
+      "ventasExt": 13,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
       "viajesRealizados": 34,
       "revenueRealizado": 14200.53,
       "netoRealizado": 4769.06,
-      "ganancia": 4586.06,
+      "ganancia": 4585.06,
       "sinCosto": {
         "viajes": 0,
         "usd": 0
@@ -424,19 +424,19 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 182.88,
-      "clicks": 102,
-      "impr": 8286,
+      "spend": 183.57,
+      "clicks": 105,
+      "impr": 8560,
       "conv": 16
     }
   ],
   "hoy": "2026-12-20",
   "porRealizar": {
-    "viajes": 21,
-    "usd": 12001,
+    "viajes": 23,
+    "usd": 12597,
     "reservadosEsteMes": {
-      "viajes": 0,
-      "usd": 0
+      "viajes": 2,
+      "usd": 596
     }
   },
   "trips": [
@@ -7993,7 +7993,7 @@
       "conductor": "Ingrid Domínguez",
       "pago": 157,
       "sena": 47,
-      "restante": 0,
+      "restante": 110,
       "choferCost": 64.52,
       "neto": 87.77,
       "fechaReserva": "15/12/26",
@@ -8027,6 +8027,36 @@
       "choferCost": 0,
       "neto": 0,
       "fechaReserva": "20/11/26",
+      "fechaSalida": "21/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "ASU-Encarnacion",
+      "cliente": "mercedes ✝️",
+      "pais": "UK",
+      "conductor": "Ingrid Domínguez",
+      "pago": 447,
+      "sena": 134,
+      "restante": 0,
+      "choferCost": 209.68,
+      "neto": 223.91,
+      "fechaReserva": "20/12/26",
+      "fechaSalida": "21/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "ASU-PtoIguazu",
+      "cliente": "инна",
+      "pais": "Rusia",
+      "conductor": "Alfredo Jara",
+      "pago": 149,
+      "sena": 149,
+      "restante": 0,
+      "choferCost": 209.68,
+      "neto": -65.15,
+      "fechaReserva": "20/12/26",
       "fechaSalida": "21/12/26",
       "estado": "porRealizar"
     },
@@ -8138,6 +8168,7 @@
   ],
   "daily": {
     "leads": {
+      "2026-12-20": 14,
       "2026-12-19": 22,
       "2026-12-18": 8,
       "2026-12-17": 12,
@@ -8191,6 +8222,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
+      "2026-12-20": 4,
       "2026-12-19": 17,
       "2026-12-18": 3,
       "2026-12-17": 2,
@@ -8225,6 +8257,7 @@
       "2026-12-11": 1,
       "2026-12-15": 3,
       "2026-12-16": 1,
+      "2026-12-20": 2,
       "2026-12-17": 2,
       "2026-12-18": 1
     },
@@ -8569,7 +8602,7 @@
       "2026-12-17": 1.77,
       "2026-12-18": 0.62,
       "2026-12-19": 0.41,
-      "2026-12-20": 0
+      "2026-12-20": 0.69
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8685,7 +8718,7 @@
   "resenas": {
     "count": 104,
     "rating": 5,
-    "actualizado": "2026-12-19T23:10:15.238Z",
+    "actualizado": "2026-12-20T20:10:01.712Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -9151,6 +9184,11 @@
         "fecha": "2026-12-19",
         "count": 104,
         "rating": 5
+      },
+      {
+        "fecha": "2026-12-20",
+        "count": 104,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -9314,10 +9352,11 @@
       "2026-12-16": 14,
       "2026-12-17": 17,
       "2026-12-18": 6,
-      "2026-12-19": 7
+      "2026-12-19": 7,
+      "2026-12-20": 11
     },
     "monthly": {
-      "Diciembre": 341,
+      "Diciembre": 352,
       "Noviembre": 565,
       "Octubre": 510,
       "Septiembre": 213,
