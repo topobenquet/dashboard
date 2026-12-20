@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:22:01.017Z",
+  "generated": "2026-12-20T22:02:24.842Z",
   "lastSyncLabel": "20 Dic 2026",
   "year": 2026,
   "currentMonth": "Diciembre",
@@ -334,14 +334,14 @@
     {
       "mes": "Diciembre",
       "ym": "2026-12",
-      "spend": 3713.48,
-      "clicks": 1342,
-      "impr": 11056,
+      "spend": 3743.23,
+      "clicks": 1354,
+      "impr": 11203,
       "actions": {
         "Calls from ads": 22,
-        "Chat Lead": 314,
+        "Chat Lead": 319,
         "Clicks to call": 7,
-        "Get a Callback": 386,
+        "Get a Callback": 392,
         "Local actions - Directions": 6,
         "Local actions - Website visits": 11,
         "MAP referral pending": 41,
@@ -349,7 +349,7 @@
         "Local actions - Other engagements": 9,
         "Number Pool Calls": 8
       },
-      "contacto": 737,
+      "contacto": 748,
       "descartados": 45,
       "assessment": 0,
       "pipeline": 41,
@@ -6547,7 +6547,7 @@
     "2026-12-16": {
       "spend": 271.53,
       "clicks": 83,
-      "impr": 662,
+      "impr": 663,
       "actions": {
         "Calls from ads": 2,
         "Chat Lead": 10,
@@ -6616,11 +6616,14 @@
       "leads": 0
     },
     "2026-12-20": {
-      "spend": 6.07,
-      "clicks": 1,
-      "impr": 8,
-      "actions": {},
-      "contacto": 0,
+      "spend": 35.82,
+      "clicks": 13,
+      "impr": 154,
+      "actions": {
+        "Chat Lead": 5,
+        "Get a Callback": 6
+      },
+      "contacto": 11,
       "descartados": 0,
       "assessment": 0,
       "pipeline": 0,
@@ -6647,10 +6650,10 @@
       "name": "Search Campaign Maryland (evenings/weekends)",
       "status": "ENABLED",
       "tipo": "SEARCH",
-      "spend": 1118.3,
-      "clicks": 552,
-      "impr": 4491,
-      "contacto": 282,
+      "spend": 1148.05,
+      "clicks": 564,
+      "impr": 4638,
+      "contacto": 293,
       "descartados": 24,
       "assessment": 0,
       "pipeline": 12,
@@ -6860,15 +6863,20 @@
       {
         "name": "Search Campaign Maryland (evenings/weekends)",
         "status": "ENABLED",
-        "spend": 1118.3,
-        "clicks": 552,
-        "impr": 4491
+        "spend": 1148.05,
+        "clicks": 564,
+        "impr": 4638
       }
     ]
   },
   "crm": {
     "source": "GHL",
     "daily": {
+      "2026-12-20": {
+        "contacts": 5,
+        "paid": 3,
+        "opps": 3
+      },
       "2026-12-19": {
         "contacts": 1,
         "paid": 1,
@@ -8694,14 +8702,14 @@
       },
       {
         "ym": "2026-12",
-        "contacts": 229,
-        "paid": 218,
-        "opps": 218
+        "contacts": 234,
+        "paid": 221,
+        "opps": 221
       }
     ],
     "stages": {
       "2026-12": {
-        "New Leads": 218
+        "New Leads": 221
       },
       "2026-11": {
         "New Leads": 326
@@ -8781,11 +8789,11 @@
       "POS Developed",
       "Not Qualified/Not Interested"
     ],
-    "lastContact": "2026-12-19",
+    "lastContact": "2026-12-20",
     "totals": {
       "contactos": 3100,
       "opps": 3100,
-      "oppsPaid": 2831
+      "oppsPaid": 2829
     }
   },
   "monday": {
@@ -8971,7 +8979,7 @@
       },
       {
         "ym": "2026-12",
-        "items": 224,
+        "items": 227,
         "assessments": 11,
         "cohortAssessed": 1
       }
@@ -9047,7 +9055,7 @@
         "Waiting EDD": 2,
         "MAP referral pending": 42,
         "Has assessment scheduled": 1,
-        "New Leads": 2
+        "New Leads": 5
       }
     },
     "passed": {
@@ -9144,7 +9152,7 @@
         "MAP referral pending": 60,
         "Waiting EDD": 2,
         "Has assessment scheduled": 1,
-        "New Leads": 4
+        "New Leads": 7
       }
     },
     "stageOrder": [
@@ -9158,8 +9166,8 @@
       "Not qualified/not interested"
     ],
     "totals": {
-      "items": 2438,
-      "paid": 2085,
+      "items": 2442,
+      "paid": 2088,
       "logs": 5051
     }
   }
