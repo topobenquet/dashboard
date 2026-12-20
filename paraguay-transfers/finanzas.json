@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:31:16.990Z",
+ "generated": "2026-12-20T20:31:15.133Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -250,14 +250,15 @@
   },
   {
    "fecha": "2026-12-20",
-   "in": 134,
+   "in": 452.98,
    "out": 0,
-   "n": 1,
+   "n": 2,
    "porFuente": {
-    "Stripe": 134
+    "Stripe": 134,
+    "Transferencia": 318.98
    },
-   "neto": 134,
-   "acum": 801.42
+   "neto": 452.98,
+   "acum": 1120.4
   }
  ],
  "movimientos": [
@@ -1220,6 +1221,14 @@
    "fuente": "Transferencia",
    "det": "MOLINAS GARABANO, HUMBERTO FABIAN (comprobante en GHL)",
    "gs": 220000
+  },
+  {
+   "d": "2026-12-20",
+   "t": "in",
+   "usd": 318.98,
+   "fuente": "Transferencia",
+   "det": "NOELIA MEDINA ROA (comprobante en GHL)",
+   "gs": 2000000
   }
  ],
  "pnl": [
@@ -1404,11 +1413,11 @@
   {
    "mes": "2026-12",
    "mesLabel": "Diciembre",
-   "traslados": 48,
+   "traslados": 49,
    "ingresos": {
-    "planilla": 22935.53,
+    "planilla": 23069.53,
     "alohaSinFila": 0,
-    "total": 22935.53
+    "total": 23069.53
    },
    "directos": {
     "chofer": 9675.48,
@@ -1418,7 +1427,7 @@
     "otros": 0,
     "total": 9683.22
    },
-   "margenBruto": 13252.31,
+   "margenBruto": 13386.31,
    "cobro": {
     "stripe": 283.45,
     "aloha": null,
@@ -1432,12 +1441,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 183.1,
+    "google": 183.13,
     "meta": 0,
-    "total": 183.1
+    "total": 183.13
    },
    "impuestos": null,
-   "resultado": 12686.68,
+   "resultado": 12820.65,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
