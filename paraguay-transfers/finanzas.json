@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T16:31:09.546Z",
+ "generated": "2026-12-20T18:31:16.990Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 571.57,
-  "stripePendiente": 2894.89,
+  "stripePendiente": 3022.69,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -247,9 +247,27 @@
    },
    "neto": 46,
    "acum": 667.42
+  },
+  {
+   "fecha": "2026-12-20",
+   "in": 134,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 134
+   },
+   "neto": 134,
+   "acum": 801.42
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-20",
+   "t": "in",
+   "usd": 134,
+   "fuente": "Stripe",
+   "det": "Traslado privado Paraguay Transfers (link fijo USD 134)"
+  },
   {
    "d": "2026-12-19",
    "t": "in",
@@ -1402,9 +1420,9 @@
    },
    "margenBruto": 13252.31,
    "cobro": {
-    "stripe": 277.25,
+    "stripe": 283.45,
     "aloha": null,
-    "total": 277.25
+    "total": 283.45
    },
    "estructura": {
     "seguro": 99.08,
@@ -1419,7 +1437,7 @@
     "total": 183.1
    },
    "impuestos": null,
-   "resultado": 12692.88,
+   "resultado": 12686.68,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1430,10 +1448,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 31,
-   "bruto": 6556.32,
-   "comision": 277.25,
-   "pct": 4.23,
+   "cobros": 32,
+   "bruto": 6690.32,
+   "comision": 283.45,
+   "pct": 4.24,
    "nota": "medido cobro por cobro"
   },
   {
