@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:00:16.970Z",
+ "generated": "2026-12-20T22:30:29.259Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -1422,19 +1422,19 @@
    "mesLabel": "Diciembre",
    "traslados": 50,
    "ingresos": {
-    "planilla": 23531.53,
+    "planilla": 23879.53,
     "alohaSinFila": 0,
-    "total": 23531.53
+    "total": 23879.53
    },
    "directos": {
-    "chofer": 9885.16,
+    "chofer": 10159.35,
     "combustible": 0,
     "peajes": 0,
     "viaticos": 7.74,
     "otros": 0,
-    "total": 9892.9
+    "total": 10167.09
    },
-   "margenBruto": 13638.63,
+   "margenBruto": 13712.44,
    "cobro": {
     "stripe": 290.31,
     "aloha": null,
@@ -1453,7 +1453,7 @@
     "total": 183.57
    },
    "impuestos": null,
-   "resultado": 13065.67,
+   "resultado": 13139.48,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1688,8 +1688,8 @@
  "saldosHistorial": [],
  "ta": {
   "entradas": 32,
-  "salidas": 1937.69,
-  "n": 11,
+  "salidas": 2123.1,
+  "n": 12,
   "detalle": [
    {
     "d": "2026-12-17",
@@ -1787,6 +1787,15 @@
     "fuente": "WhatsApp · Pagos",
     "det": "Osmar: Pago posadas marvin",
     "motivo": "traslado en Argentina pagado por Osmar"
+   },
+   {
+    "d": "2026-12-20",
+    "t": "out",
+    "usd": 185.41,
+    "gs": 1162500,
+    "fuente": "WhatsApp · Pagos",
+    "det": "Osmar: Resumen de pago/transferencia – El Calafate → Puerto Natales (21/12)",
+    "motivo": "pago en pesos a chofer de Argentina"
    }
   ],
   "nota": "Plata de Transfers Argentina que pasó por cuentas de PT (choferes argentinos pagados por Osmar, USD 180 del sueldo de Osmar, cobros de clientes de TA en el Stripe de PT). No es de PT: no suma en la caja ni en el resultado."
