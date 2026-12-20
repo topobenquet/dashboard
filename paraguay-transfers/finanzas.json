@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:20:26.719Z",
+ "generated": "2026-12-20T16:31:09.546Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,7 +11,7 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 7571.57,
+  "stripeDisponible": 571.57,
   "stripePendiente": 2894.89,
   "relay": null,
   "binance": null,
@@ -1414,12 +1414,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 182.88,
+    "google": 183.1,
     "meta": 0,
-    "total": 182.88
+    "total": 183.1
    },
    "impuestos": null,
-   "resultado": 12693.1,
+   "resultado": 12692.88,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1585,6 +1585,12 @@
    "fee": 0
   },
   {
+   "fecha": "2026-12-20",
+   "monto": 7000,
+   "tipo": "standard",
+   "fee": 0
+  },
+  {
    "fecha": "2026-12-13",
    "monto": 4000,
    "tipo": "standard",
@@ -1601,10 +1607,6 @@
   {
    "nivel": "crit",
    "texto": "Cuota 2/11 del seguro de la H1 vencida el 12/08, saldo ₲621.258."
-  },
-  {
-   "nivel": "warn",
-   "texto": "$7,572 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [
