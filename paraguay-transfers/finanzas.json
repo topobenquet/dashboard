@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:31:08.980Z",
+ "generated": "2026-12-21T18:31:03.868Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 2534.59,
-  "stripePendiente": 2024.99,
+  "stripePendiente": 2938.71,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -263,17 +263,25 @@
   },
   {
    "fecha": "2026-12-21",
-   "in": 781,
+   "in": 1269.35,
    "out": 0,
-   "n": 2,
+   "n": 4,
    "porFuente": {
-    "Stripe": 781
+    "Stripe": 1129,
+    "Transferencia": 140.35
    },
-   "neto": 781,
-   "acum": 1672.41
+   "neto": 1269.35,
+   "acum": 2160.76
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-21",
+   "t": "in",
+   "usd": 348,
+   "fuente": "Stripe",
+   "det": "Inna Otorvina"
+  },
   {
    "d": "2026-12-21",
    "t": "in",
@@ -1290,6 +1298,14 @@
    "fuente": "Transferencia",
    "det": "NOELIA MEDINA ROA (comprobante en GHL)",
    "gs": 2000000
+  },
+  {
+   "d": "2026-12-21",
+   "t": "in",
+   "usd": 140.35,
+   "fuente": "Transferencia",
+   "det": "NOELIA MEDINA ROA (comprobante en GHL)",
+   "gs": 880000
   }
  ],
  "pnl": [
@@ -1474,25 +1490,25 @@
   {
    "mes": "2026-12",
    "mesLabel": "Diciembre",
-   "traslados": 51,
+   "traslados": 52,
    "ingresos": {
-    "planilla": 24347.53,
+    "planilla": 24604.37,
     "alohaSinFila": 0,
-    "total": 24347.53
+    "total": 24604.37
    },
    "directos": {
-    "chofer": 10159.35,
+    "chofer": 10619.03,
     "combustible": 0,
     "peajes": 0,
     "viaticos": 7.74,
     "otros": 0,
-    "total": 10167.09
+    "total": 10626.77
    },
-   "margenBruto": 14180.44,
+   "margenBruto": 13977.6,
    "cobro": {
-    "stripe": 325.27,
+    "stripe": 340.88,
     "aloha": null,
-    "total": 325.27
+    "total": 340.88
    },
    "estructura": {
     "seguro": 99.08,
@@ -1507,7 +1523,7 @@
     "total": 184.31
    },
    "impuestos": null,
-   "resultado": 13571.78,
+   "resultado": 13353.33,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1518,10 +1534,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 35,
-   "bruto": 7620.32,
-   "comision": 325.27,
-   "pct": 4.27,
+   "cobros": 36,
+   "bruto": 7968.32,
+   "comision": 340.88,
+   "pct": 4.28,
    "nota": "medido cobro por cobro"
   },
   {
