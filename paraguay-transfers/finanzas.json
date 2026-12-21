@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T12:31:38.455Z",
+ "generated": "2026-12-21T14:31:08.334Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 2534.59,
-  "stripePendiente": 1201.81,
+  "stripePendiente": 1947.85,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -260,9 +260,34 @@
    },
    "neto": 223.99,
    "acum": 891.41
+  },
+  {
+   "fecha": "2026-12-21",
+   "in": 781,
+   "out": 0,
+   "n": 2,
+   "porFuente": {
+    "Stripe": 781
+   },
+   "neto": 781,
+   "acum": 1672.41
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-21",
+   "t": "in",
+   "usd": 468,
+   "fuente": "Stripe",
+   "det": "Melissa Gutiérrez"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "in",
+   "usd": 313,
+   "fuente": "Stripe",
+   "det": "Traslado privado Paraguay Transfers (link fijo USD 313)"
+  },
   {
    "d": "2026-12-20",
    "t": "in",
@@ -1449,11 +1474,11 @@
   {
    "mes": "2026-12",
    "mesLabel": "Diciembre",
-   "traslados": 50,
+   "traslados": 51,
    "ingresos": {
-    "planilla": 23879.53,
+    "planilla": 24347.53,
     "alohaSinFila": 0,
-    "total": 23879.53
+    "total": 24347.53
    },
    "directos": {
     "chofer": 10159.35,
@@ -1463,11 +1488,11 @@
     "otros": 0,
     "total": 10167.09
    },
-   "margenBruto": 13712.44,
+   "margenBruto": 14180.44,
    "cobro": {
-    "stripe": 290.31,
+    "stripe": 325.27,
     "aloha": null,
-    "total": 290.31
+    "total": 325.27
    },
    "estructura": {
     "seguro": 99.08,
@@ -1482,7 +1507,7 @@
     "total": 184.13
    },
    "impuestos": null,
-   "resultado": 13138.92,
+   "resultado": 13571.96,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1493,10 +1518,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 33,
-   "bruto": 6839.32,
-   "comision": 290.31,
-   "pct": 4.24,
+   "cobros": 35,
+   "bruto": 7620.32,
+   "comision": 325.27,
+   "pct": 4.27,
    "nota": "medido cobro por cobro"
   },
   {
