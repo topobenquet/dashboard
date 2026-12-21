@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T22:00:06.357Z",
+ "generated": "2026-12-21T22:31:05.988Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 2534.59,
-  "stripePendiente": 2938.71,
+  "stripePendiente": 3018.03,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -263,18 +263,25 @@
   },
   {
    "fecha": "2026-12-21",
-   "in": 1269.35,
+   "in": 1351.35,
    "out": 0,
-   "n": 4,
+   "n": 5,
    "porFuente": {
-    "Stripe": 1129,
+    "Stripe": 1211,
     "Transferencia": 140.35
    },
-   "neto": 1269.35,
-   "acum": 2160.76
+   "neto": 1351.35,
+   "acum": 2242.76
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-21",
+   "t": "in",
+   "usd": 82,
+   "fuente": "Stripe",
+   "det": "Chitra Krishnaswamy"
+  },
   {
    "d": "2026-12-21",
    "t": "in",
@@ -1506,9 +1513,9 @@
    },
    "margenBruto": 13977.6,
    "cobro": {
-    "stripe": 340.88,
+    "stripe": 343.56,
     "aloha": null,
-    "total": 340.88
+    "total": 343.56
    },
    "estructura": {
     "seguro": 99.08,
@@ -1523,7 +1530,7 @@
     "total": 184.31
    },
    "impuestos": null,
-   "resultado": 13353.33,
+   "resultado": 13350.65,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1534,10 +1541,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 36,
-   "bruto": 7968.32,
-   "comision": 340.88,
-   "pct": 4.28,
+   "cobros": 37,
+   "bruto": 8050.32,
+   "comision": 343.56,
+   "pct": 4.27,
    "nota": "medido cobro por cobro"
   },
   {
