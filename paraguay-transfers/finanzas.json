@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:30:29.259Z",
+ "generated": "2026-12-21T00:31:12.014Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 571.57,
-  "stripePendiente": 3164.83,
+  "stripeDisponible": 2534.59,
+  "stripePendiente": 1201.81,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -251,14 +251,15 @@
   {
    "fecha": "2026-12-20",
    "in": 601.98,
-   "out": 0,
-   "n": 3,
+   "out": 377.99,
+   "n": 5,
    "porFuente": {
     "Stripe": 283,
+    "WhatsApp · Pagos": -377.99,
     "Transferencia": 318.98
    },
-   "neto": 601.98,
-   "acum": 1269.4
+   "neto": 223.99,
+   "acum": 891.41
   }
  ],
  "movimientos": [
@@ -1166,6 +1167,34 @@
    }
   },
   {
+   "d": "2026-12-20",
+   "t": "out",
+   "usd": 271.13,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: pago alfredo jara traslado a puerto iguazu 21/12",
+   "gs": 1700000,
+   "rub": {
+    "chofer": 271.13,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-20",
+   "t": "out",
+   "usd": 106.86,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Ingrid: Costo del viaje: ₲ 1.300.000",
+   "gs": 670000,
+   "rub": {
+    "chofer": 106.86,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1688,8 +1717,8 @@
  "saldosHistorial": [],
  "ta": {
   "entradas": 32,
-  "salidas": 2123.1,
-  "n": 12,
+  "salidas": 2259.27,
+  "n": 13,
   "detalle": [
    {
     "d": "2026-12-17",
@@ -1795,6 +1824,15 @@
     "gs": 1162500,
     "fuente": "WhatsApp · Pagos",
     "det": "Osmar: Resumen de pago/transferencia – El Calafate → Puerto Natales (21/12)",
+    "motivo": "pago en pesos a chofer de Argentina"
+   },
+   {
+    "d": "2026-12-20",
+    "t": "out",
+    "usd": 136.17,
+    "gs": 853800,
+    "fuente": "WhatsApp · Pagos",
+    "det": "Osmar: Resumen de pago/transferencia – Santa Fe → Paraná (21/12)",
     "motivo": "pago en pesos a chofer de Argentina"
    }
   ],
