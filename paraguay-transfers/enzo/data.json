@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T10:21:56.621Z",
+ "generated": "2026-12-22T20:30:03.534Z",
  "hoy": "2026-12-22",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -63,9 +63,9 @@
    },
    "ticketsAltos": 3,
    "bonoTicket": 30,
-   "margen": 0.35159999999999997,
+   "margen": 0.562,
    "margenOk": true,
-   "sinCostos": 2,
+   "sinCostos": 1,
    "bonoAplica": true,
    "bonoTotal": 30,
    "total": 97.88,
@@ -103,7 +103,7 @@
      "ruta": "ASU-FOZ",
      "tipo": "Traslado",
      "monto": 1188,
-     "margen": null,
+     "margen": 0.94,
      "alto": true,
      "saldo": 1188
     },
@@ -514,9 +514,9 @@
    },
    "ticketsAltos": 16,
    "bonoTicket": 160,
-   "margen": 0.47659999999999997,
+   "margen": 0.5383,
    "margenOk": true,
-   "sinCostos": 19,
+   "sinCostos": 18,
    "bonoAplica": false,
    "bonoTotal": 160,
    "total": 270.88,
@@ -712,7 +712,7 @@
      "ruta": "ASU-FOZ",
      "tipo": "Traslado",
      "monto": 1188,
-     "margen": null,
+     "margen": 0.94,
      "alto": true,
      "saldo": 0
     },
