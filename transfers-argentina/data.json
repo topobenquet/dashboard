@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T18:30:50.843Z",
+ "generated": "2026-12-22T20:30:26.927Z",
  "lastSyncLabel": "22 Dic 2026",
  "hoy": "2026-12-22",
  "desde": "2026-08",
@@ -97,10 +97,10 @@
    "leads": 379,
    "leadsAr": 213,
    "leadsSinTel": 8,
-   "reservas": 23,
+   "reservas": 24,
    "ventasAr": 2,
-   "ventasExt": 21,
-   "revenue": 9680.6,
+   "ventasExt": 22,
+   "revenue": 10119.6,
    "viajesRealizados": 16,
    "revenueRealizado": 4902.6,
    "chofer": 2813.29,
@@ -112,11 +112,11 @@
   }
  ],
  "porRealizar": {
-  "viajes": 18,
-  "usd": 7533,
+  "viajes": 19,
+  "usd": 7972,
   "reservadosEsteMes": {
-   "viajes": 15,
-   "usd": 6466
+   "viajes": 16,
+   "usd": 6905
   }
  },
  "daily": {
@@ -210,7 +210,7 @@
    "2026-12-17": 1,
    "2026-12-11": 2,
    "2026-12-21": 2,
-   "2026-12-22": 2,
+   "2026-12-22": 3,
    "2026-12-16": 1,
    "2026-12-19": 1,
    "2026-12-06": 1,
@@ -907,6 +907,21 @@
    "fechaReserva": "03/12/26",
    "fechaSalida": "30/01/27",
    "hora": "12:00",
+   "estado": "porRealizar"
+  },
+  {
+   "cliente": "Simona Sovič",
+   "pais": "",
+   "route": "Santiago de Chile → Uspallata",
+   "conductor": "",
+   "pago": 439,
+   "sena": 132,
+   "restante": 307,
+   "choferCost": 0,
+   "neto": 425.83,
+   "fechaReserva": "22/12/26",
+   "fechaSalida": "05/02/27",
+   "hora": "09:00",
    "estado": "porRealizar"
   },
   {
