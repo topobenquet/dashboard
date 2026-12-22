@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T16:31:16.649Z",
+ "generated": "2026-12-22T20:30:36.578Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 3377.49,
-  "stripePendiente": 2613.53,
+  "stripePendiente": 2739.42,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -272,6 +272,17 @@
    },
    "neto": 1351.35,
    "acum": 2242.76
+  },
+  {
+   "fecha": "2026-12-22",
+   "in": 0,
+   "out": 319.22,
+   "n": 1,
+   "porFuente": {
+    "WhatsApp · Pagos": -319.22
+   },
+   "neto": -319.22,
+   "acum": 1923.54
   }
  ],
  "movimientos": [
@@ -1235,6 +1246,20 @@
    }
   },
   {
+   "d": "2026-12-22",
+   "t": "out",
+   "usd": 319.22,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Andover S.a.: Habitaciones Carlos",
+   "gs": 2001536,
+   "rub": {
+    "chofer": 319.22,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1506,12 +1531,12 @@
    "directos": {
     "chofer": 10619.03,
     "combustible": 0,
-    "peajes": 0,
-    "viaticos": 7.74,
+    "peajes": 65.81,
+    "viaticos": 46.45,
     "otros": 0,
-    "total": 10626.77
+    "total": 10731.29
    },
-   "margenBruto": 13977.6,
+   "margenBruto": 13873.08,
    "cobro": {
     "stripe": 343.56,
     "aloha": null,
@@ -1530,7 +1555,7 @@
     "total": 185.16
    },
    "impuestos": null,
-   "resultado": 13349.8,
+   "resultado": 13245.28,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
