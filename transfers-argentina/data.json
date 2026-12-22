@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T14:30:59.065Z",
+ "generated": "2026-12-22T16:31:07.615Z",
  "lastSyncLabel": "22 Dic 2026",
  "hoy": "2026-12-22",
  "desde": "2026-08",
@@ -94,20 +94,20 @@
    "mes": "Diciembre",
    "anio": 2026,
    "label": "Diciembre 2026",
-   "leads": 375,
-   "leadsAr": 211,
+   "leads": 379,
+   "leadsAr": 213,
    "leadsSinTel": 8,
-   "reservas": 22,
+   "reservas": 23,
    "ventasAr": 2,
-   "ventasExt": 20,
-   "revenue": 9402.6,
+   "ventasExt": 21,
+   "revenue": 9680.6,
    "viajesRealizados": 16,
    "revenueRealizado": 4902.6,
    "chofer": 2813.29,
    "ganancia": 1720.9,
    "sinCosto": {
-    "viajes": 0,
-    "usd": 0
+    "viajes": 2,
+    "usd": 278
    }
   }
  ],
@@ -142,7 +142,7 @@
    "2026-12-19": 7,
    "2026-12-20": 14,
    "2026-12-21": 16,
-   "2026-12-22": 3
+   "2026-12-22": 7
   },
   "leadsAr": {
    "2026-12-14": 11,
@@ -166,7 +166,7 @@
    "2026-12-19": 4,
    "2026-12-20": 6,
    "2026-12-21": 9,
-   "2026-12-22": 1
+   "2026-12-22": 3
   },
   "leadsPrev": {
    "2026-11-02": 35,
@@ -210,7 +210,7 @@
    "2026-12-17": 1,
    "2026-12-11": 2,
    "2026-12-21": 2,
-   "2026-12-22": 1,
+   "2026-12-22": 2,
    "2026-12-16": 1,
    "2026-12-19": 1,
    "2026-12-06": 1,
@@ -718,7 +718,7 @@
    "cliente": "Adrian Suarez",
    "pais": "Argentina",
    "route": "Aeropuerto de Santa Fe → Hotel Maran Suites & Towers, Paraná",
-   "conductor": "",
+   "conductor": "Jorge Gregorutti",
    "pago": 166.6,
    "sena": 166.6,
    "restante": 0,
@@ -733,7 +733,7 @@
    "cliente": "Namrata",
    "pais": "USA",
    "route": "El Calafate to Puerto Natalies",
-   "conductor": "",
+   "conductor": "Lucas Alzogaray",
    "pago": 497,
    "sena": 250,
    "restante": 247,
@@ -748,7 +748,7 @@
    "cliente": "Adrian Castagna",
    "pais": "USA",
    "route": "Aeropuerto de Neuquén → Bariloche",
-   "conductor": "",
+   "conductor": "Rubén Dario Maldonado",
    "pago": 599,
    "sena": 599,
    "restante": 0,
@@ -758,6 +758,36 @@
    "fechaSalida": "21/12/26",
    "hora": "19:45",
    "estado": "realizado"
+  },
+  {
+   "cliente": "Hannah Davidson",
+   "pais": "USA",
+   "route": "Hotel Diplomatic, Mendoza → Bodega Familia Cecchin → Hotel Diplomatic, Mendoza",
+   "conductor": "",
+   "pago": 199,
+   "sena": 199,
+   "restante": 0,
+   "choferCost": 0,
+   "neto": 193.03,
+   "fechaReserva": "22/12/26",
+   "fechaSalida": "22/12/26",
+   "hora": "14:30",
+   "estado": "sinCosto"
+  },
+  {
+   "cliente": "Beihua Xi",
+   "pais": "USA",
+   "route": "Parque Nacional Tierra del Fuego → City Centro by Marriott, Ushuaia",
+   "conductor": "",
+   "pago": 79,
+   "sena": 79,
+   "restante": 0,
+   "choferCost": 0,
+   "neto": 76.63,
+   "fechaReserva": "22/12/26",
+   "fechaSalida": "22/12/26",
+   "hora": "17:30",
+   "estado": "sinCosto"
   },
   {
    "cliente": "Hannah Davidson",
