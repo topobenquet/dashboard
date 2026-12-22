@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T10:21:25.423Z",
+  "generated": "2026-12-22T22:01:56.934Z",
   "lastSyncLabel": "22 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -316,20 +316,20 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 255,
+      "leads": 268,
       "reservas": 24,
       "revenue": 11235.51,
       "chofer": 10159.35,
       "comb": 0,
-      "peajes": 0,
+      "peajes": 65.82,
       "comision": 541.73,
       "reembolsos": 0,
       "otros": 0,
       "gAds": 185,
       "meta": 0,
-      "costoSheet": 11143.33,
-      "gananciaSheet": 13276.73,
-      "leadsPy": 116,
+      "costoSheet": 11247.85,
+      "gananciaSheet": 13172.21,
+      "leadsPy": 124,
       "ventasPy": 9,
       "ventasExt": 14,
       "ventasSinCruce": 1,
@@ -424,9 +424,9 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 185.1,
-      "clicks": 109,
-      "impr": 9330,
+      "spend": 185.16,
+      "clicks": 110,
+      "impr": 9596,
       "conv": 16
     }
   ],
@@ -6760,12 +6760,12 @@
       "route": "ASU-FOZ",
       "cliente": "carlos fernando gonzalez",
       "pais": "Paraguay",
-      "conductor": "",
+      "conductor": "Gustavo Pereira",
       "pago": 1188,
       "sena": 1188,
       "restante": 0,
       "choferCost": 0,
-      "neto": 1152.36,
+      "neto": 1117.52,
       "fechaReserva": "19/10/26",
       "fechaSalida": "30/12/26",
       "estado": "porRealizar"
@@ -8095,12 +8095,12 @@
       "route": "FOZ-Hotel.Loi",
       "cliente": "farooq sheikh",
       "pais": "USA",
-      "conductor": "",
+      "conductor": "Gustavo Pereira",
       "pago": 497,
       "sena": 149,
       "restante": 0,
       "choferCost": 0,
-      "neto": 482.09,
+      "neto": 447.25,
       "fechaReserva": "28/10/26",
       "fechaSalida": "26/12/26",
       "estado": "porRealizar"
@@ -8198,7 +8198,7 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-22": 4,
+      "2026-12-22": 17,
       "2026-12-21": 21,
       "2026-12-20": 22,
       "2026-12-19": 22,
@@ -8254,7 +8254,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
-      "2026-12-22": 2,
+      "2026-12-22": 10,
       "2026-12-21": 12,
       "2026-12-20": 9,
       "2026-12-19": 17,
@@ -8639,7 +8639,7 @@
       "2026-12-19": 0.41,
       "2026-12-20": 0.69,
       "2026-12-21": 0.74,
-      "2026-12-22": 0.8
+      "2026-12-22": 0.85
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8753,9 +8753,9 @@
     }
   },
   "resenas": {
-    "count": 105,
+    "count": 107,
     "rating": 5,
-    "actualizado": "2026-12-21T23:10:04.024Z",
+    "actualizado": "2026-12-22T20:10:02.314Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -9231,6 +9231,11 @@
         "fecha": "2026-12-21",
         "count": 105,
         "rating": 5
+      },
+      {
+        "fecha": "2026-12-22",
+        "count": 107,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -9397,10 +9402,10 @@
       "2026-12-19": 7,
       "2026-12-20": 14,
       "2026-12-21": 16,
-      "2026-12-22": 3
+      "2026-12-22": 14
     },
     "monthly": {
-      "Diciembre": 375,
+      "Diciembre": 386,
       "Noviembre": 565,
       "Octubre": 510,
       "Septiembre": 213,
