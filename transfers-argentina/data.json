@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T12:31:17.948Z",
+ "generated": "2026-12-23T14:31:01.315Z",
  "lastSyncLabel": "23 Dic 2026",
  "hoy": "2026-12-23",
  "desde": "2026-08",
@@ -101,10 +101,10 @@
    "ventasAr": 2,
    "ventasExt": 25,
    "revenue": 11206.6,
-   "viajesRealizados": 16,
-   "revenueRealizado": 4902.6,
-   "chofer": 2813.29,
-   "ganancia": 1720.9,
+   "viajesRealizados": 17,
+   "revenueRealizado": 5111.6,
+   "chofer": 2924.4,
+   "ganancia": 1812.52,
    "sinCosto": {
     "viajes": 1,
     "usd": 199
@@ -249,21 +249,6 @@
    "fechaReserva": "22/12/26",
    "fechaSalida": "Cancelado",
    "hora": "17:30",
-   "estado": "sinFecha"
-  },
-  {
-   "cliente": "Kevin Koo",
-   "pais": "USA",
-   "route": "Hospedaje Flores del Sur, El Calafate → Perito Moreno Glacier → Hospedaje Flores del Sur, El Calafate",
-   "conductor": "",
-   "pago": 209,
-   "sena": 209,
-   "restante": 0,
-   "choferCost": 0,
-   "neto": 202.73,
-   "fechaReserva": "22/12/26",
-   "fechaSalida": "46379",
-   "hora": "09:00",
    "estado": "sinFecha"
   },
   {
@@ -795,7 +780,7 @@
    "cliente": "Hannah Davidson",
    "pais": "USA",
    "route": "Hotel Diplomatic, Mendoza → Bodega Familia Cecchin → Hotel Diplomatic, Mendoza",
-   "conductor": "Oliver Veliz",
+   "conductor": "Gabriel Funes",
    "pago": 199,
    "sena": 199,
    "restante": 0,
@@ -805,6 +790,21 @@
    "fechaSalida": "22/12/26",
    "hora": "14:30",
    "estado": "sinCosto"
+  },
+  {
+   "cliente": "Kevin Koo",
+   "pais": "USA",
+   "route": "Hospedaje Flores del Sur, El Calafate → Perito Moreno Glacier → Hospedaje Flores del Sur, El Calafate",
+   "conductor": "Lucas Alzogaray",
+   "pago": 209,
+   "sena": 209,
+   "restante": 0,
+   "choferCost": 111.11,
+   "neto": 91.62,
+   "fechaReserva": "22/12/26",
+   "fechaSalida": "23/12/26",
+   "hora": "09:00",
+   "estado": "realizado"
   },
   {
    "cliente": "Hannah Davidson",
