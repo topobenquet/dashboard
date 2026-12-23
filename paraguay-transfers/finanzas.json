@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:31:09.359Z",
+ "generated": "2026-12-23T16:31:29.048Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 5552.62,
-  "stripePendiente": 1068.22,
+  "stripePendiente": 1433.99,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -276,13 +276,13 @@
   {
    "fecha": "2026-12-22",
    "in": 0,
-   "out": 319.22,
-   "n": 1,
+   "out": 646.17,
+   "n": 2,
    "porFuente": {
-    "WhatsApp · Pagos": -319.22
+    "WhatsApp · Pagos": -646.17
    },
-   "neto": -319.22,
-   "acum": 1923.54
+   "neto": -646.17,
+   "acum": 1596.59
   }
  ],
  "movimientos": [
@@ -1260,6 +1260,20 @@
    }
   },
   {
+   "d": "2026-12-22",
+   "t": "out",
+   "usd": 326.95,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Gabriel: Pago a gabriel correa por traslados de joann 24 y 25 de diciembre",
+   "gs": 2050000,
+   "rub": {
+    "chofer": 326.95,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1794,8 +1808,8 @@
  "saldosHistorial": [],
  "ta": {
   "entradas": 32,
-  "salidas": 2782.55,
-  "n": 15,
+  "salidas": 3038.32,
+  "n": 18,
   "detalle": [
    {
     "d": "2026-12-17",
@@ -1929,6 +1943,33 @@
     "fuente": "WhatsApp · Pagos",
     "det": "Osmar: Resumen de pago/transferencia – Neuquén → Bariloche (21/12)",
     "motivo": "pago en pesos a chofer de Argentina"
+   },
+   {
+    "d": "2026-12-22",
+    "t": "out",
+    "usd": 138.76,
+    "gs": 870000,
+    "fuente": "WhatsApp · Pagos",
+    "det": "Osmar: Resumen de pago/transferencias – 22/12 y 23/12",
+    "motivo": "pago en pesos a chofer de Argentina"
+   },
+   {
+    "d": "2026-12-23",
+    "t": "out",
+    "usd": 104.25,
+    "gs": 653647,
+    "fuente": "WhatsApp · Pagos",
+    "det": "Osmar: Pago argentina",
+    "motivo": "traslado en Argentina pagado por Osmar"
+   },
+   {
+    "d": "2026-12-23",
+    "t": "out",
+    "usd": 12.76,
+    "gs": 80000,
+    "fuente": "WhatsApp · Pagos",
+    "det": "Osmar: transporte argentina ajuste",
+    "motivo": "traslado en Argentina pagado por Osmar"
    }
   ],
   "nota": "Plata de Transfers Argentina que pasó por cuentas de PT (choferes argentinos pagados por Osmar, USD 180 del sueldo de Osmar, cobros de clientes de TA en el Stripe de PT). No es de PT: no suma en la caja ni en el resultado."
