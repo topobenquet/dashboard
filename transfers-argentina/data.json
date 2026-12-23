@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T16:31:19.815Z",
+ "generated": "2026-12-23T18:31:05.583Z",
  "lastSyncLabel": "23 Dic 2026",
  "hoy": "2026-12-23",
  "desde": "2026-08",
@@ -94,17 +94,17 @@
    "mes": "Diciembre",
    "anio": 2026,
    "label": "Diciembre 2026",
-   "leads": 395,
-   "leadsAr": 223,
+   "leads": 397,
+   "leadsAr": 224,
    "leadsSinTel": 8,
-   "reservas": 27,
+   "reservas": 28,
    "ventasAr": 2,
-   "ventasExt": 25,
-   "revenue": 11206.6,
+   "ventasExt": 26,
+   "revenue": 11803.6,
    "viajesRealizados": 17,
    "revenueRealizado": 5111.6,
    "chofer": 2924.4,
-   "ganancia": 1812.52,
+   "ganancia": 2045.85,
    "sinCosto": {
     "viajes": 1,
     "usd": 199
@@ -112,11 +112,11 @@
   }
  ],
  "porRealizar": {
-  "viajes": 21,
-  "usd": 8850,
+  "viajes": 22,
+  "usd": 9447,
   "reservadosEsteMes": {
-   "viajes": 18,
-   "usd": 7783
+   "viajes": 19,
+   "usd": 8380
   }
  },
  "daily": {
@@ -143,7 +143,7 @@
    "2026-12-20": 14,
    "2026-12-21": 16,
    "2026-12-22": 19,
-   "2026-12-23": 3
+   "2026-12-23": 5
   },
   "leadsAr": {
    "2026-12-14": 11,
@@ -168,7 +168,7 @@
    "2026-12-20": 6,
    "2026-12-21": 9,
    "2026-12-22": 11,
-   "2026-12-23": 1
+   "2026-12-23": 2
   },
   "leadsPrev": {
    "2026-11-02": 35,
@@ -213,7 +213,7 @@
    "2026-12-17": 1,
    "2026-12-11": 2,
    "2026-12-21": 2,
-   "2026-12-23": 2,
+   "2026-12-23": 3,
    "2026-12-16": 1,
    "2026-12-19": 1,
    "2026-12-06": 1,
@@ -636,7 +636,7 @@
    "sena": 0,
    "restante": 0,
    "choferCost": 166.67,
-   "neto": 0,
+   "neto": 233.33,
    "fechaReserva": "",
    "fechaSalida": "10/12/26",
    "hora": "17:00",
@@ -814,7 +814,7 @@
    "conductor": "Gabriel Funes",
    "pago": 539,
    "sena": 162,
-   "restante": 377,
+   "restante": 0,
    "choferCost": 0,
    "neto": 522.83,
    "fechaReserva": "22/12/26",
@@ -1073,6 +1073,21 @@
    "choferCost": 0,
    "neto": 648.93,
    "fechaReserva": "14/12/26",
+   "fechaSalida": "06/03/27",
+   "hora": "",
+   "estado": "porRealizar"
+  },
+  {
+   "cliente": "Nicholas French",
+   "pais": "UK",
+   "route": "Hotel en Purmamarca → Hotel en San Pedro de Atacama",
+   "conductor": "",
+   "pago": 597,
+   "sena": 180,
+   "restante": 417,
+   "choferCost": 0,
+   "neto": 579.09,
+   "fechaReserva": "23/12/26",
    "fechaSalida": "06/03/27",
    "hora": "",
    "estado": "porRealizar"
