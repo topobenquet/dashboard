@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T10:22:56.010Z",
+ "generated": "2026-12-23T12:31:17.948Z",
  "lastSyncLabel": "23 Dic 2026",
  "hoy": "2026-12-23",
  "desde": "2026-08",
@@ -94,13 +94,13 @@
    "mes": "Diciembre",
    "anio": 2026,
    "label": "Diciembre 2026",
-   "leads": 393,
-   "leadsAr": 221,
+   "leads": 394,
+   "leadsAr": 222,
    "leadsSinTel": 8,
-   "reservas": 26,
+   "reservas": 27,
    "ventasAr": 2,
-   "ventasExt": 24,
-   "revenue": 10607.6,
+   "ventasExt": 25,
+   "revenue": 11206.6,
    "viajesRealizados": 16,
    "revenueRealizado": 4902.6,
    "chofer": 2813.29,
@@ -112,11 +112,11 @@
   }
  ],
  "porRealizar": {
-  "viajes": 20,
-  "usd": 8251,
+  "viajes": 21,
+  "usd": 8850,
   "reservadosEsteMes": {
-   "viajes": 17,
-   "usd": 7184
+   "viajes": 18,
+   "usd": 7783
   }
  },
  "daily": {
@@ -128,7 +128,7 @@
    "2026-12-02": 27,
    "2026-12-04": 26,
    "2026-12-05": 26,
-   "2026-12-06": 19,
+   "2026-12-06": 20,
    "2026-12-07": 17,
    "2026-12-08": 21,
    "2026-12-09": 19,
@@ -153,7 +153,7 @@
    "2026-12-03": 8,
    "2026-12-04": 16,
    "2026-12-05": 13,
-   "2026-12-06": 9,
+   "2026-12-06": 10,
    "2026-12-07": 10,
    "2026-12-08": 11,
    "2026-12-09": 9,
@@ -212,8 +212,8 @@
    "2026-12-17": 1,
    "2026-12-11": 2,
    "2026-12-21": 2,
+   "2026-12-23": 2,
    "2026-12-16": 1,
-   "2026-12-23": 1,
    "2026-12-19": 1,
    "2026-12-06": 1,
    "2026-12-07": 1,
@@ -878,6 +878,21 @@
    "neto": 484.03,
    "fechaReserva": "05/11/26",
    "fechaSalida": "03/01/27",
+   "hora": "",
+   "estado": "porRealizar"
+  },
+  {
+   "cliente": "Marina Wassif",
+   "pais": "Australia",
+   "route": "El Chaltén → Puerto Natales",
+   "conductor": "",
+   "pago": 599,
+   "sena": 180,
+   "restante": 419,
+   "choferCost": 0,
+   "neto": 581.03,
+   "fechaReserva": "23/12/26",
+   "fechaSalida": "07/01/27",
    "hora": "",
    "estado": "porRealizar"
   },
