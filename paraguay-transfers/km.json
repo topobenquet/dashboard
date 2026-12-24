@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T15:10:16.083Z",
+ "generated": "2026-12-24T19:10:20.428Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 105178
+   "ultimoKm": 105465
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -75,10 +75,10 @@
  },
  "resumen": {
   "H1": {
-   "kmViajes": 257,
+   "kmViajes": 949,
    "kmFuera": 94,
-   "viajes": 5,
-   "costoComb": 412425,
+   "viajes": 6,
+   "costoComb": 1225525,
    "pagado": 0
   },
   "Voxy": {
@@ -92,8 +92,8 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 13,
-   "conFoto": 13
+   "lecturas": 14,
+   "conFoto": 14
   },
   {
    "chofer": "Gustavo",
@@ -110,20 +110,20 @@
    "fechaIni": "2026-12-24",
    "fechaFin": "2026-12-24",
    "horaIni": "00:29",
-   "horaFin": null,
+   "horaFin": "16:00",
    "kmIni": 104773,
-   "kmFin": null,
-   "km": null,
+   "kmFin": 105465,
+   "km": 692,
    "tanqueIni": 0.5,
-   "tanqueFin": null,
+   "tanqueFin": 0.25,
    "traslados": [
     "FOZ-ASU"
    ],
    "kmEsperado": 690,
-   "desvio": null,
+   "desvio": 0.003,
    "combustiblePagado": null,
    "combustibleCargado": 278804,
-   "combustibleCorresponde": null,
+   "combustibleCorresponde": 813100,
    "cargas": [
     {
      "fecha": "2026-12-24",
@@ -133,7 +133,7 @@
    ],
    "faltanFotos": [],
    "sinFinal": false,
-   "abierto": true,
+   "abierto": false,
    "inferido": false
   },
   {
