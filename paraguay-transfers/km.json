@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:10:03.940Z",
+ "generated": "2026-12-24T15:10:16.083Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 104773
+   "ultimoKm": 105178
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -92,8 +92,8 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 12,
-   "conFoto": 12
+   "lecturas": 13,
+   "conFoto": 13
   },
   {
    "chofer": "Gustavo",
@@ -122,9 +122,15 @@
    "kmEsperado": 690,
    "desvio": null,
    "combustiblePagado": null,
-   "combustibleCargado": null,
+   "combustibleCargado": 278804,
    "combustibleCorresponde": null,
-   "cargas": [],
+   "cargas": [
+    {
+     "fecha": "2026-12-24",
+     "gs": 278804,
+     "litros": null
+    }
+   ],
    "faltanFotos": [],
    "sinFinal": false,
    "abierto": true,
@@ -2583,6 +2589,17 @@
   }
  ],
  "cargas": [
+  {
+   "fecha": "2026-12-24",
+   "grupo": "Alfredo",
+   "vehiculo": "H1",
+   "moneda": "PYG",
+   "extranjera": false,
+   "gs": 278804,
+   "litros": null,
+   "precioL": null,
+   "odo": 105178
+  },
   {
    "fecha": "2026-11-29",
    "grupo": "Gustavo",
