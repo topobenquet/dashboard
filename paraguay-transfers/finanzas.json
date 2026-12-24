@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:31:35.052Z",
+ "generated": "2026-12-24T22:00:35.649Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6319.55,
-  "stripePendiente": 1655.54,
+  "stripePendiente": 1781.63,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -300,18 +300,25 @@
   },
   {
    "fecha": "2026-12-24",
-   "in": 589.36,
+   "in": 695.56,
    "out": 47.85,
-   "n": 5,
+   "n": 6,
    "porFuente": {
-    "Stripe": 589.36,
+    "Stripe": 695.56,
     "WhatsApp · Alfredo": -47.85
    },
-   "neto": 541.51,
-   "acum": 1871.52
+   "neto": 647.71,
+   "acum": 1977.72
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-24",
+   "t": "in",
+   "usd": 106.2,
+   "fuente": "Stripe",
+   "det": "Traslado privado Paraguay Transfers (link fijo BRL 600)"
+  },
   {
    "d": "2026-12-24",
    "t": "in",
@@ -1653,11 +1660,11 @@
   {
    "mes": "2026-12",
    "mesLabel": "Diciembre",
-   "traslados": 55,
+   "traslados": 56,
    "ingresos": {
-    "planilla": 25182.79,
+    "planilla": 25288.94,
     "alohaSinFila": 0,
-    "total": 25182.79
+    "total": 25288.94
    },
    "directos": {
     "chofer": 10619.03,
@@ -1667,11 +1674,11 @@
     "otros": 0,
     "total": 10731.29
    },
-   "margenBruto": 14451.5,
+   "margenBruto": 14557.65,
    "cobro": {
-    "stripe": 373.89,
+    "stripe": 379.92,
     "aloha": null,
-    "total": 373.89
+    "total": 379.92
    },
    "estructura": {
     "seguro": 99.08,
@@ -1686,7 +1693,7 @@
     "total": 188.31
    },
    "impuestos": null,
-   "resultado": 13790.22,
+   "resultado": 13890.34,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1697,10 +1704,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 42,
-   "bruto": 8725.57,
-   "comision": 373.89,
-   "pct": 4.28,
+   "cobros": 43,
+   "bruto": 8831.77,
+   "comision": 379.92,
+   "pct": 4.3,
    "nota": "medido cobro por cobro"
   },
   {
