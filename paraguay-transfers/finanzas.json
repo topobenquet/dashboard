@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-24T00:31:23.760Z",
+ "generated": "2026-12-24T10:20:19.374Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
  "mesLabel": "Diciembre 2026",
  "saldos": {
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "itauGs": 43605,
   "uenoGs": 4673836,
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6319.55,
-  "stripePendiente": 838.84,
+  "stripePendiente": 1138.11,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -283,9 +283,48 @@
    },
    "neto": -646.17,
    "acum": 1596.59
+  },
+  {
+   "fecha": "2026-12-23",
+   "in": 85.89,
+   "out": 352.47,
+   "n": 4,
+   "porFuente": {
+    "Stripe": 85.89,
+    "WhatsApp · Alfredo": -140.35,
+    "WhatsApp · Gustavo": -191.39,
+    "WhatsApp · Pagos": -20.73
+   },
+   "neto": -266.58,
+   "acum": 1330.01
+  },
+  {
+   "fecha": "2026-12-24",
+   "in": 49,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 49
+   },
+   "neto": 49,
+   "acum": 1379.01
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-24",
+   "t": "in",
+   "usd": 49,
+   "fuente": "Stripe",
+   "det": "Kristina Tkachova"
+  },
+  {
+   "d": "2026-12-23",
+   "t": "in",
+   "usd": 85.89,
+   "fuente": "Stripe",
+   "det": "Santiago Facundo Arias"
+  },
   {
    "d": "2026-12-21",
    "t": "in",
@@ -1274,6 +1313,48 @@
    }
   },
   {
+   "d": "2026-12-23",
+   "t": "out",
+   "usd": 140.35,
+   "fuente": "WhatsApp · Alfredo",
+   "det": "Alfredo: pago Pedro henriquez",
+   "gs": 880000,
+   "rub": {
+    "chofer": 140.35,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-23",
+   "t": "out",
+   "usd": 191.39,
+   "fuente": "WhatsApp · Gustavo",
+   "det": "Gustavo: pago por los dos dias de traslado a Nisla a las 21 hs",
+   "gs": 1200000,
+   "rub": {
+    "chofer": 191.39,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-23",
+   "t": "out",
+   "usd": 20.73,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Ingrid: Regularización de pago a ingrid, los 100 dolares que tenia l 500.000",
+   "gs": 130000,
+   "rub": {
+    "chofer": 20.73,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1536,11 +1617,11 @@
   {
    "mes": "2026-12",
    "mesLabel": "Diciembre",
-   "traslados": 52,
+   "traslados": 55,
    "ingresos": {
-    "planilla": 24604.37,
+    "planilla": 24986.38,
     "alohaSinFila": 0,
-    "total": 24604.37
+    "total": 24986.38
    },
    "directos": {
     "chofer": 10619.03,
@@ -1550,11 +1631,11 @@
     "otros": 0,
     "total": 10731.29
    },
-   "margenBruto": 13873.08,
+   "margenBruto": 14255.09,
    "cobro": {
-    "stripe": 343.56,
+    "stripe": 350.96,
     "aloha": null,
-    "total": 343.56
+    "total": 350.96
    },
    "estructura": {
     "seguro": 99.08,
@@ -1564,12 +1645,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 187.57,
+    "google": 187.7,
     "meta": 0,
-    "total": 187.57
+    "total": 187.7
    },
    "impuestos": null,
-   "resultado": 13242.87,
+   "resultado": 13617.35,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1580,10 +1661,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 37,
-   "bruto": 8050.32,
-   "comision": 343.56,
-   "pct": 4.27,
+   "cobros": 39,
+   "bruto": 8185.21,
+   "comision": 350.96,
+   "pct": 4.29,
    "nota": "medido cobro por cobro"
   },
   {

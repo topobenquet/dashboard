@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T22:01:43.381Z",
-  "lastSyncLabel": "23 Dic 2026",
+  "generated": "2026-12-24T10:21:30.260Z",
+  "lastSyncLabel": "24 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
     {
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 280,
-      "reservas": 24,
-      "revenue": 11235.51,
+      "leads": 282,
+      "reservas": 26,
+      "revenue": 11370.4,
       "chofer": 10159.35,
       "comb": 0,
       "peajes": 65.82,
-      "comision": 541.73,
+      "comision": 545.78,
       "reembolsos": 0,
       "otros": 0,
       "gAds": 188,
       "meta": 0,
-      "costoSheet": 11247.85,
-      "gananciaSheet": 13171.36,
+      "costoSheet": 11251.9,
+      "gananciaSheet": 13546.78,
       "leadsPy": 128,
       "ventasPy": 9,
-      "ventasExt": 14,
+      "ventasExt": 16,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 36,
-      "revenueRealizado": 15144.53,
-      "netoRealizado": 5200.87,
-      "ganancia": 5012.87,
+      "viajesRealizados": 38,
+      "revenueRealizado": 16788.53,
+      "netoRealizado": 6335.87,
+      "ganancia": 6147.87,
       "sinCosto": {
-        "viajes": 1,
-        "usd": 0
+        "viajes": 3,
+        "usd": 333.01
       }
     }
   ],
@@ -424,19 +424,19 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 187.57,
-      "clicks": 116,
-      "impr": 9999,
-      "conv": 16
+      "spend": 187.7,
+      "clicks": 117,
+      "impr": 10153,
+      "conv": 17
     }
   ],
-  "hoy": "2026-12-23",
+  "hoy": "2026-12-24",
   "porRealizar": {
-    "viajes": 22,
-    "usd": 12203,
+    "viajes": 21,
+    "usd": 10608,
     "reservadosEsteMes": {
-      "viajes": 1,
-      "usd": 82
+      "viajes": 2,
+      "usd": 131
     }
   },
   "trips": [
@@ -6723,7 +6723,7 @@
       "neto": 770.16,
       "fechaReserva": "14/10/26",
       "fechaSalida": "24/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Octubre",
@@ -8062,6 +8062,21 @@
     },
     {
       "mes": "Diciembre",
+      "route": "Asunción airport → Garden hill",
+      "cliente": "Nisla",
+      "pais": "Paraguay",
+      "conductor": "Gustavo Pereira",
+      "pago": 247,
+      "sena": 0,
+      "restante": 45,
+      "choferCost": 0,
+      "neto": 247,
+      "fechaReserva": "",
+      "fechaSalida": "24/12/26",
+      "estado": "sinCosto"
+    },
+    {
+      "mes": "Diciembre",
       "route": "ASU-FOZ",
       "cliente": "joann",
       "pais": "USA",
@@ -8073,7 +8088,22 @@
       "neto": 364.84,
       "fechaReserva": "13/10/26",
       "fechaSalida": "24/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Asunción → Alberdi",
+      "cliente": "santiago 👽",
+      "pais": "Argentina",
+      "conductor": "",
+      "pago": 86.01,
+      "sena": 86.01,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 83.43,
+      "fechaReserva": "23/12/26",
+      "fechaSalida": "24/12/26",
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -8152,6 +8182,21 @@
     },
     {
       "mes": "Diciembre",
+      "route": "AERO-ASU",
+      "cliente": "kristina lta",
+      "pais": "Ucrania",
+      "conductor": "",
+      "pago": 49,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 47.53,
+      "fechaReserva": "24/12/26",
+      "fechaSalida": "27/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
       "route": "Encarnacion-ASU",
       "cliente": "jacques",
       "pais": "Francia",
@@ -8198,7 +8243,8 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-23": 9,
+      "2026-12-24": 1,
+      "2026-12-23": 10,
       "2026-12-22": 20,
       "2026-12-21": 21,
       "2026-12-20": 22,
@@ -8294,6 +8340,8 @@
       "2026-12-15": 3,
       "2026-12-16": 1,
       "2026-12-20": 2,
+      "2026-12-23": 1,
+      "2026-12-24": 1,
       "2026-12-17": 2,
       "2026-12-21": 1,
       "2026-12-18": 1
@@ -8642,7 +8690,8 @@
       "2026-12-20": 0.69,
       "2026-12-21": 0.74,
       "2026-12-22": 0.85,
-      "2026-12-23": 2.41
+      "2026-12-23": 2.54,
+      "2026-12-24": 0
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8758,7 +8807,7 @@
   "resenas": {
     "count": 107,
     "rating": 5,
-    "actualizado": "2026-12-23T20:10:01.573Z",
+    "actualizado": "2026-12-23T23:10:22.653Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -9411,10 +9460,11 @@
       "2026-12-20": 14,
       "2026-12-21": 16,
       "2026-12-22": 19,
-      "2026-12-23": 8
+      "2026-12-23": 11,
+      "2026-12-24": 2
     },
     "monthly": {
-      "Diciembre": 400,
+      "Diciembre": 405,
       "Noviembre": 565,
       "Octubre": 510,
       "Septiembre": 213,
