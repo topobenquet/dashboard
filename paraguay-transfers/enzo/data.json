@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T18:30:03.559Z",
+ "generated": "2026-12-24T22:02:11.960Z",
  "hoy": "2026-12-24",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,25 +50,25 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 24,
-   "ventas": 12,
-   "facturacion": 3676.45,
-   "proyeccion": 4748.75,
-   "base": 73.53,
+   "ventas": 13,
+   "facturacion": 3782.6,
+   "proyeccion": 4885.86,
+   "base": 75.65,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 14323.55,
+    "falta": 14217.4,
     "bono": 100
    },
    "ticketsAltos": 3,
    "bonoTicket": 30,
    "margen": 0.562,
    "margenOk": true,
-   "sinCostos": 2,
+   "sinCostos": 3,
    "bonoAplica": true,
    "bonoTotal": 30,
-   "total": 103.53,
+   "total": 105.65,
    "pendienteCobro": 1188,
    "semanas": [
     {
@@ -85,10 +85,21 @@
     },
     {
      "lunes": "2026-12-21",
-     "monto": 282.42
+     "monto": 388.57
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-24",
+     "salida": "2026-12-26",
+     "cliente": "josé",
+     "ruta": "ASU-CDE",
+     "tipo": "Traslado",
+     "monto": 106.15,
+     "margen": null,
+     "alto": false,
+     "saldo": 0
+    },
     {
      "reserva": "2026-12-23",
      "salida": "2026-12-24",
@@ -983,9 +994,9 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 7,
-   "facturacion": 2821.45,
-   "comision": 56.43,
+   "ventas": 8,
+   "facturacion": 2927.6,
+   "comision": 58.55,
    "pendienteCobro": 1188,
    "detalle": [
     {
@@ -1056,6 +1067,16 @@
      "tipo": "Traslado",
      "monto": 282.42,
      "comision": 5.65,
+     "saldo": 0
+    },
+    {
+     "reserva": "2026-12-24",
+     "salida": "2026-12-26",
+     "cliente": "josé",
+     "ruta": "ASU-CDE",
+     "tipo": "Traslado",
+     "monto": 106.15,
+     "comision": 2.12,
      "saldo": 0
     }
    ]
