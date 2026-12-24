@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:30:03.740Z",
+ "generated": "2026-12-24T18:30:03.559Z",
  "hoy": "2026-12-24",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -51,14 +51,14 @@
    "diasMes": 31,
    "diasPasados": 24,
    "ventas": 12,
-   "facturacion": 3480.04,
-   "proyeccion": 4495.05,
-   "base": 69.6,
+   "facturacion": 3676.45,
+   "proyeccion": 4748.75,
+   "base": 73.53,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 14519.96,
+    "falta": 14323.55,
     "bono": 100
    },
    "ticketsAltos": 3,
@@ -68,7 +68,7 @@
    "sinCostos": 2,
    "bonoAplica": true,
    "bonoTotal": 30,
-   "total": 99.6,
+   "total": 103.53,
    "pendienteCobro": 1188,
    "semanas": [
     {
@@ -85,7 +85,7 @@
     },
     {
      "lunes": "2026-12-21",
-     "monto": 86.01
+     "monto": 282.42
     }
    ],
    "detalle": [
@@ -95,7 +95,7 @@
      "cliente": "santiago",
      "ruta": "Asunción → Alberdi",
      "tipo": "Traslado",
-     "monto": 86.01,
+     "monto": 282.42,
      "margen": null,
      "alto": false,
      "saldo": 0
@@ -984,8 +984,8 @@
    "cerrada": false,
    "pagada": false,
    "ventas": 7,
-   "facturacion": 2625.04,
-   "comision": 52.5,
+   "facturacion": 2821.45,
+   "comision": 56.43,
    "pendienteCobro": 1188,
    "detalle": [
     {
@@ -1054,8 +1054,8 @@
      "cliente": "santiago",
      "ruta": "Asunción → Alberdi",
      "tipo": "Traslado",
-     "monto": 86.01,
-     "comision": 1.72,
+     "monto": 282.42,
+     "comision": 5.65,
      "saldo": 0
     }
    ]
