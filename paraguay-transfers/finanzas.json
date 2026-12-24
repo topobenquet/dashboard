@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T16:31:02.564Z",
+ "generated": "2026-12-24T18:31:14.128Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6319.55,
-  "stripePendiente": 1470.08,
+  "stripePendiente": 1655.54,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -300,17 +300,25 @@
   },
   {
    "fecha": "2026-12-24",
-   "in": 393,
-   "out": 0,
-   "n": 3,
+   "in": 589.36,
+   "out": 47.85,
+   "n": 5,
    "porFuente": {
-    "Stripe": 393
+    "Stripe": 589.36,
+    "WhatsApp · Alfredo": -47.85
    },
-   "neto": 393,
-   "acum": 1723.01
+   "neto": 541.51,
+   "acum": 1871.52
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-24",
+   "t": "in",
+   "usd": 196.36,
+   "fuente": "Stripe",
+   "det": "Arias Santiago"
+  },
   {
    "d": "2026-12-24",
    "t": "in",
@@ -1369,6 +1377,20 @@
    }
   },
   {
+   "d": "2026-12-24",
+   "t": "out",
+   "usd": 47.85,
+   "fuente": "WhatsApp · Alfredo",
+   "det": "Alfredo: Transferencia a Alfredo Sanchez - Banco Familiar",
+   "gs": 300000,
+   "rub": {
+    "chofer": 0,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 47.85
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1633,9 +1655,9 @@
    "mesLabel": "Diciembre",
    "traslados": 55,
    "ingresos": {
-    "planilla": 24986.38,
+    "planilla": 25182.79,
     "alohaSinFila": 0,
-    "total": 24986.38
+    "total": 25182.79
    },
    "directos": {
     "chofer": 10619.03,
@@ -1645,11 +1667,11 @@
     "otros": 0,
     "total": 10731.29
    },
-   "margenBruto": 14255.09,
+   "margenBruto": 14451.5,
    "cobro": {
-    "stripe": 362.99,
+    "stripe": 373.89,
     "aloha": null,
-    "total": 362.99
+    "total": 373.89
    },
    "estructura": {
     "seguro": 99.08,
@@ -1664,7 +1686,7 @@
     "total": 188.2
    },
    "impuestos": null,
-   "resultado": 13604.82,
+   "resultado": 13790.33,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1675,10 +1697,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 41,
-   "bruto": 8529.21,
-   "comision": 362.99,
-   "pct": 4.26,
+   "cobros": 42,
+   "bruto": 8725.57,
+   "comision": 373.89,
+   "pct": 4.28,
    "nota": "medido cobro por cobro"
   },
   {
