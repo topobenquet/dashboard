@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:10:22.833Z",
+ "generated": "2026-12-24T11:10:03.940Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1175,
-   "ultimoKm": 104763
+   "ultimoKm": 104773
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -76,9 +76,9 @@
  "resumen": {
   "H1": {
    "kmViajes": 257,
-   "kmFuera": 84,
+   "kmFuera": 94,
    "viajes": 5,
-   "costoComb": 400675,
+   "costoComb": 412425,
    "pagado": 0
   },
   "Voxy": {
@@ -92,8 +92,8 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 10,
-   "conFoto": 10
+   "lecturas": 12,
+   "conFoto": 12
   },
   {
    "chofer": "Gustavo",
@@ -102,6 +102,34 @@
   }
  ],
  "viajes": [
+  {
+   "vehiculo": "H1",
+   "choferes": [
+    "Alfredo"
+   ],
+   "fechaIni": "2026-12-24",
+   "fechaFin": "2026-12-24",
+   "horaIni": "00:29",
+   "horaFin": null,
+   "kmIni": 104773,
+   "kmFin": null,
+   "km": null,
+   "tanqueIni": 0.5,
+   "tanqueFin": null,
+   "traslados": [
+    "FOZ-ASU"
+   ],
+   "kmEsperado": 690,
+   "desvio": null,
+   "combustiblePagado": null,
+   "combustibleCargado": null,
+   "combustibleCorresponde": null,
+   "cargas": [],
+   "faltanFotos": [],
+   "sinFinal": false,
+   "abierto": true,
+   "inferido": false
+  },
   {
    "vehiculo": "H1",
    "choferes": [
@@ -1663,6 +1691,28 @@
  "huecos": [
   {
    "vehiculo": "H1",
+   "desde": 104768,
+   "hasta": 104773,
+   "km": 5,
+   "fechaDesde": "2026-12-23",
+   "fechaHasta": "2026-12-24",
+   "choferes": [
+    "Alfredo"
+   ]
+  },
+  {
+   "vehiculo": "H1",
+   "desde": 104763,
+   "hasta": 104768,
+   "km": 5,
+   "fechaDesde": "2026-12-15",
+   "fechaHasta": "2026-12-23",
+   "choferes": [
+    "Alfredo"
+   ]
+  },
+  {
+   "vehiculo": "H1",
    "desde": 104756,
    "hasta": 104763,
    "km": 7,
@@ -2905,6 +2955,14 @@
    "ruta": "FOZ-ASU",
    "km": 690,
    "adelanto": 892000
+  },
+  {
+   "fecha": "2026-12-24",
+   "chofer": "Gustavo",
+   "vehiculo": "H1",
+   "ruta": "Asunción airport → Garden hill",
+   "km": 40,
+   "adelanto": 52000
   },
   {
    "fecha": "2026-12-26",
