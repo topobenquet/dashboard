@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T10:20:19.374Z",
+ "generated": "2026-12-24T12:31:17.651Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6319.55,
-  "stripePendiente": 1138.11,
+  "stripePendiente": 1470.08,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -300,17 +300,31 @@
   },
   {
    "fecha": "2026-12-24",
-   "in": 49,
+   "in": 393,
    "out": 0,
-   "n": 1,
+   "n": 3,
    "porFuente": {
-    "Stripe": 49
+    "Stripe": 393
    },
-   "neto": 49,
-   "acum": 1379.01
+   "neto": 393,
+   "acum": 1723.01
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-24",
+   "t": "in",
+   "usd": 247,
+   "fuente": "Stripe",
+   "det": "Namrata Chakrabarti"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "in",
+   "usd": 97,
+   "fuente": "Stripe",
+   "det": "Benjamin Zacher"
+  },
   {
    "d": "2026-12-24",
    "t": "in",
@@ -1633,9 +1647,9 @@
    },
    "margenBruto": 14255.09,
    "cobro": {
-    "stripe": 350.96,
+    "stripe": 362.99,
     "aloha": null,
-    "total": 350.96
+    "total": 362.99
    },
    "estructura": {
     "seguro": 99.08,
@@ -1650,7 +1664,7 @@
     "total": 187.7
    },
    "impuestos": null,
-   "resultado": 13617.35,
+   "resultado": 13605.32,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1661,10 +1675,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 39,
-   "bruto": 8185.21,
-   "comision": 350.96,
-   "pct": 4.29,
+   "cobros": 41,
+   "bruto": 8529.21,
+   "comision": 362.99,
+   "pct": 4.26,
    "nota": "medido cobro por cobro"
   },
   {
