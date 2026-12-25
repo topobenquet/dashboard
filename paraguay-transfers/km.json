@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:10:20.428Z",
+ "generated": "2026-12-25T00:40:03.062Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -3015,6 +3015,13 @@
   }
  ],
  "alertas": [
+  {
+   "key": "sinkm:Gustavo:2026-12-24:Asunción airport → Garden hill",
+   "nivel": "grupo",
+   "texto": "🚐 Gustavo, no encontré las fotos del km de INICIO y FINAL del traslado Asunción airport → Garden hill del 24/12. Mandalas con el número escrito, por favor.",
+   "ts": 1798167599,
+   "fecha": "2026-12-24"
+  },
   {
    "key": "hueco:H1:104692:104731",
    "nivel": "juan",
