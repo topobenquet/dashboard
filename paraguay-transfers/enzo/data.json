@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:30:05.862Z",
+ "generated": "2026-12-25T18:30:04.914Z",
  "hoy": "2026-12-25",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,25 +50,25 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 25,
-   "ventas": 14,
-   "facturacion": 3851.6,
-   "proyeccion": 4775.98,
-   "base": 77.03,
+   "ventas": 15,
+   "facturacion": 3920.6,
+   "proyeccion": 4861.54,
+   "base": 78.41,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 14148.4,
+    "falta": 14079.4,
     "bono": 100
    },
    "ticketsAltos": 3,
    "bonoTicket": 30,
-   "margen": 0.5515,
+   "margen": 0.5538000000000001,
    "margenOk": true,
    "sinCostos": 3,
    "bonoAplica": true,
    "bonoTotal": 30,
-   "total": 107.03,
+   "total": 108.41,
    "pendienteCobro": 1188,
    "semanas": [
     {
@@ -77,7 +77,7 @@
     },
     {
      "lunes": "2026-12-07",
-     "monto": 570
+     "monto": 639
     },
     {
      "lunes": "2026-12-14",
@@ -213,6 +213,17 @@
     {
      "reserva": "2026-12-10",
      "salida": "2026-12-12",
+     "cliente": "bw",
+     "ruta": "Asunción aeropuerto → Fernando de la Mora, Calle Nacunday 18",
+     "tipo": "Traslado",
+     "monto": 69,
+     "margen": 0.67,
+     "alto": false,
+     "saldo": 0
+    },
+    {
+     "reserva": "2026-12-10",
+     "salida": "2026-12-26",
      "cliente": "bw",
      "ruta": "Asunción aeropuerto → Fernando de la Mora, Calle Nacunday 18",
      "tipo": "Traslado",
@@ -1108,9 +1119,9 @@
    "corte": false,
    "cerrada": true,
    "pagada": false,
-   "ventas": 5,
-   "facturacion": 855,
-   "comision": 17.1,
+   "ventas": 6,
+   "facturacion": 924,
+   "comision": 18.48,
    "pendienteCobro": 0,
    "detalle": [
     {
@@ -1136,6 +1147,16 @@
     {
      "reserva": "2026-12-10",
      "salida": "2026-12-12",
+     "cliente": "bw",
+     "ruta": "Asunción aeropuerto → Fernando de la Mora, Calle Nacunday 18",
+     "tipo": "Traslado",
+     "monto": 69,
+     "comision": 1.38,
+     "saldo": 0
+    },
+    {
+     "reserva": "2026-12-10",
+     "salida": "2026-12-26",
      "cliente": "bw",
      "ruta": "Asunción aeropuerto → Fernando de la Mora, Calle Nacunday 18",
      "tipo": "Traslado",
@@ -1414,7 +1435,7 @@
  ],
  "sinReserva": 0,
  "restoEquipo": {
-  "Bot": 3123.5,
+  "Bot": 3197.12,
   "Sin asignar": 3116,
   "Juan": 497
  }
