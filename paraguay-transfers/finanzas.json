@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T18:31:07.472Z",
+ "generated": "2026-12-25T20:31:35.950Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -301,25 +301,27 @@
   {
    "fecha": "2026-12-24",
    "in": 695.56,
-   "out": 47.85,
-   "n": 6,
+   "out": 199.37,
+   "n": 7,
    "porFuente": {
     "Stripe": 695.56,
-    "WhatsApp · Alfredo": -47.85
+    "WhatsApp · Alfredo": -47.85,
+    "WhatsApp · Pagos": -151.52
    },
-   "neto": 647.71,
-   "acum": 1977.72
+   "neto": 496.19,
+   "acum": 1826.2
   },
   {
    "fecha": "2026-12-25",
    "in": 142.62,
-   "out": 0,
-   "n": 2,
+   "out": 1099.84,
+   "n": 7,
    "porFuente": {
-    "Stripe": 142.62
+    "Stripe": 142.62,
+    "WhatsApp · Pagos": -1099.84
    },
-   "neto": 142.62,
-   "acum": 2120.34
+   "neto": -957.22,
+   "acum": 868.98
   }
  ],
  "movimientos": [
@@ -1423,6 +1425,90 @@
    }
   },
   {
+   "d": "2026-12-24",
+   "t": "out",
+   "usd": 151.52,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: pago alfredo jara Alberdi dia 24/12",
+   "gs": 950000,
+   "rub": {
+    "chofer": 151.52,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-25",
+   "t": "out",
+   "usd": 154.07,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Gustavo: mas 80.000 viatico +136.000 peaje+200.000 combustible 550.000",
+   "gs": 966000,
+   "rub": {
+    "chofer": 0,
+    "comb": 154.07,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-25",
+   "t": "out",
+   "usd": 239.23,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Ingrid: pago a ingrid por viaje a puerto iguazu dia 26/12",
+   "gs": 1500000,
+   "rub": {
+    "chofer": 239.23,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-25",
+   "t": "out",
+   "usd": 12.76,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Luis: pago a luis por trasnfer aeropuerto dia 26/12",
+   "gs": 80000,
+   "rub": {
+    "chofer": 12.76,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-25",
+   "t": "out",
+   "usd": 31.9,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: pago a alfredo por combustible dia 25/12",
+   "gs": 200000,
+   "rub": {
+    "chofer": 0,
+    "comb": 31.9,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-25",
+   "t": "out",
+   "usd": 661.88,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: traslado a alberdi GS 950.000 · traslado a Ciudad del Este GS 1.500.000 · traslad",
+   "gs": 4150000,
+   "rub": {
+    "chofer": 661.88,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1687,9 +1773,9 @@
    "mesLabel": "Diciembre",
    "traslados": 58,
    "ingresos": {
-    "planilla": 25431.56,
+    "planilla": 25591.94,
     "alohaSinFila": 0,
-    "total": 25431.56
+    "total": 25591.94
    },
    "directos": {
     "chofer": 10888.39,
@@ -1699,7 +1785,7 @@
     "otros": 0,
     "total": 11001.94
    },
-   "margenBruto": 14429.62,
+   "margenBruto": 14590,
    "cobro": {
     "stripe": 387.54,
     "aloha": null,
@@ -1713,12 +1799,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 190.48,
+    "google": 190.51,
     "meta": 0,
-    "total": 190.48
+    "total": 190.51
    },
    "impuestos": null,
-   "resultado": 13752.52,
+   "resultado": 13912.87,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1965,8 +2051,8 @@
  "saldosHistorial": [],
  "ta": {
   "entradas": 32,
-  "salidas": 3038.32,
-  "n": 18,
+  "salidas": 3810.89,
+  "n": 19,
   "detalle": [
    {
     "d": "2026-12-17",
@@ -2127,6 +2213,15 @@
     "fuente": "WhatsApp · Pagos",
     "det": "Osmar: transporte argentina ajuste",
     "motivo": "traslado en Argentina pagado por Osmar"
+   },
+   {
+    "d": "2026-12-25",
+    "t": "out",
+    "usd": 772.57,
+    "gs": 4844000,
+    "fuente": "WhatsApp · Pagos",
+    "det": "Osmar: Resumen de pago/transferencias – 26/12",
+    "motivo": "pago en pesos a chofer de Argentina"
    }
   ],
   "nota": "Plata de Transfers Argentina que pasó por cuentas de PT (choferes argentinos pagados por Osmar, USD 180 del sueldo de Osmar, cobros de clientes de TA en el Stripe de PT). No es de PT: no suma en la caja ni en el resultado."
