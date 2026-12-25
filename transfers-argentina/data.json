@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T12:31:35.757Z",
+ "generated": "2026-12-25T16:30:48.686Z",
  "lastSyncLabel": "25 Dic 2026",
  "hoy": "2026-12-25",
  "desde": "2026-08",
@@ -97,10 +97,10 @@
    "leads": 418,
    "leadsAr": 235,
    "leadsSinTel": 9,
-   "reservas": 31,
+   "reservas": 32,
    "ventasAr": 2,
-   "ventasExt": 29,
-   "revenue": 13448.6,
+   "ventasExt": 30,
+   "revenue": 14427.6,
    "viajesRealizados": 17,
    "revenueRealizado": 5111.6,
    "chofer": 2924.4,
@@ -112,11 +112,11 @@
   }
  ],
  "porRealizar": {
-  "viajes": 25,
-  "usd": 11092,
+  "viajes": 26,
+  "usd": 12071,
   "reservadosEsteMes": {
-   "viajes": 22,
-   "usd": 10025
+   "viajes": 23,
+   "usd": 11004
   }
  },
  "daily": {
@@ -216,6 +216,7 @@
    "2026-12-17": 1,
    "2026-12-11": 2,
    "2026-12-21": 2,
+   "2026-12-25": 1,
    "2026-12-24": 3,
    "2026-12-23": 3,
    "2026-12-16": 1,
@@ -238,7 +239,7 @@
  },
  "leadsFuente": {
   "ghlHasta": "2026-09-15",
-  "ok": true
+  "ok": false
  },
  "trips": [
   {
@@ -824,6 +825,21 @@
    "fechaReserva": "22/12/26",
    "fechaSalida": "26/12/26",
    "hora": "",
+   "estado": "porRealizar"
+  },
+  {
+   "cliente": "Samuel DeFabrizio",
+   "pais": "USA",
+   "route": "Park Hyatt Mendoza → Santiago de Chile",
+   "conductor": "",
+   "pago": 979,
+   "sena": 450,
+   "restante": 529,
+   "choferCost": 0,
+   "neto": 949.63,
+   "fechaReserva": "25/12/26",
+   "fechaSalida": "26/12/26",
+   "hora": "08:00",
    "estado": "porRealizar"
   },
   {
