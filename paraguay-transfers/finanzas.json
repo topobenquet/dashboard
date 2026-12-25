@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:30:59.401Z",
+ "generated": "2026-12-25T18:31:07.472Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6319.55,
-  "stripePendiente": 2768.54,
+  "stripePendiente": 2969.51,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -312,17 +312,24 @@
   },
   {
    "fecha": "2026-12-25",
-   "in": 69,
+   "in": 142.62,
    "out": 0,
-   "n": 1,
+   "n": 2,
    "porFuente": {
-    "Stripe": 69
+    "Stripe": 142.62
    },
-   "neto": 69,
-   "acum": 2046.72
+   "neto": 142.62,
+   "acum": 2120.34
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-25",
+   "t": "in",
+   "usd": 73.62,
+   "fuente": "Stripe",
+   "det": "Traslado privado Paraguay Transfers (link fijo ARS 120000)"
+  },
   {
    "d": "2026-12-25",
    "t": "in",
@@ -1678,25 +1685,25 @@
   {
    "mes": "2026-12",
    "mesLabel": "Diciembre",
-   "traslados": 56,
+   "traslados": 58,
    "ingresos": {
-    "planilla": 25288.94,
+    "planilla": 25431.56,
     "alohaSinFila": 0,
-    "total": 25288.94
+    "total": 25431.56
    },
    "directos": {
-    "chofer": 10869.03,
+    "chofer": 10888.39,
     "combustible": 0,
     "peajes": 65.81,
-    "viaticos": 46.45,
+    "viaticos": 47.74,
     "otros": 0,
-    "total": 10981.29
+    "total": 11001.94
    },
-   "margenBruto": 14307.65,
+   "margenBruto": 14429.62,
    "cobro": {
-    "stripe": 383.26,
+    "stripe": 387.54,
     "aloha": null,
-    "total": 383.26
+    "total": 387.54
    },
    "estructura": {
     "seguro": 99.08,
@@ -1706,12 +1713,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 190.36,
+    "google": 190.48,
     "meta": 0,
-    "total": 190.36
+    "total": 190.48
    },
    "impuestos": null,
-   "resultado": 13634.95,
+   "resultado": 13752.52,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1722,10 +1729,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 44,
-   "bruto": 8900.77,
-   "comision": 383.26,
-   "pct": 4.31,
+   "cobros": 45,
+   "bruto": 8974.39,
+   "comision": 387.54,
+   "pct": 4.32,
    "nota": "medido cobro por cobro"
   },
   {
