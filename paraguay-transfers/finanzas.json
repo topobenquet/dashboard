@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T12:31:43.656Z",
+ "generated": "2026-12-25T16:30:59.401Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6319.55,
-  "stripePendiente": 2266.23,
+  "stripePendiente": 2768.54,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -309,9 +309,27 @@
    },
    "neto": 647.71,
    "acum": 1977.72
+  },
+  {
+   "fecha": "2026-12-25",
+   "in": 69,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 69
+   },
+   "neto": 69,
+   "acum": 2046.72
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-25",
+   "t": "in",
+   "usd": 69,
+   "fuente": "Stripe",
+   "det": "Bastian Wieser"
+  },
   {
    "d": "2026-12-24",
    "t": "in",
@@ -1667,18 +1685,18 @@
     "total": 25288.94
    },
    "directos": {
-    "chofer": 10619.03,
+    "chofer": 10869.03,
     "combustible": 0,
     "peajes": 65.81,
     "viaticos": 46.45,
     "otros": 0,
-    "total": 10731.29
+    "total": 10981.29
    },
-   "margenBruto": 14557.65,
+   "margenBruto": 14307.65,
    "cobro": {
-    "stripe": 379.92,
+    "stripe": 383.26,
     "aloha": null,
-    "total": 379.92
+    "total": 383.26
    },
    "estructura": {
     "seguro": 99.08,
@@ -1688,12 +1706,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 190.1,
+    "google": 190.36,
     "meta": 0,
-    "total": 190.1
+    "total": 190.36
    },
    "impuestos": null,
-   "resultado": 13888.55,
+   "resultado": 13634.95,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1704,10 +1722,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 43,
-   "bruto": 8831.77,
-   "comision": 379.92,
-   "pct": 4.3,
+   "cobros": 44,
+   "bruto": 8900.77,
+   "comision": 383.26,
+   "pct": 4.31,
    "nota": "medido cobro por cobro"
   },
   {
