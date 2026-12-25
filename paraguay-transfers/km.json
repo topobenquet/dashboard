@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T11:10:02.272Z",
+ "generated": "2026-12-25T15:10:06.204Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -15,8 +15,8 @@
    "combustible": "diésel",
    "precioDefault": 10400,
    "rendDefault": 10,
-   "precioL": 8989,
-   "precioFuente": "última carga con litros (29/11)",
+   "precioL": 8688,
+   "precioFuente": "última carga con litros (25/12)",
    "rend": 7.65,
    "rendFuente": "medido en 5 tanque(s) lleno a lleno",
    "tramos": [
@@ -56,8 +56,8 @@
      "rend": 6.32
     }
    ],
-   "gsKm": 1175,
-   "ultimoKm": 105465
+   "gsKm": 1136,
+   "ultimoKm": 105469
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -76,9 +76,9 @@
  "resumen": {
   "H1": {
    "kmViajes": 949,
-   "kmFuera": 94,
+   "kmFuera": 98,
    "viajes": 6,
-   "costoComb": 1225525,
+   "costoComb": 1189392,
    "pagado": 0
   },
   "Voxy": {
@@ -92,8 +92,8 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 14,
-   "conFoto": 14
+   "lecturas": 15,
+   "conFoto": 15
   },
   {
    "chofer": "Gustavo",
@@ -102,6 +102,38 @@
   }
  ],
  "viajes": [
+  {
+   "vehiculo": "H1",
+   "choferes": [
+    "Alfredo"
+   ],
+   "fechaIni": "2026-12-25",
+   "fechaFin": "2026-12-25",
+   "horaIni": "10:52",
+   "horaFin": null,
+   "kmIni": 105469,
+   "kmFin": null,
+   "km": null,
+   "tanqueIni": 0.5,
+   "tanqueFin": null,
+   "traslados": [],
+   "kmEsperado": null,
+   "desvio": null,
+   "combustiblePagado": null,
+   "combustibleCargado": 200000,
+   "combustibleCorresponde": null,
+   "cargas": [
+    {
+     "fecha": "2026-12-25",
+     "gs": 200000,
+     "litros": 23.02
+    }
+   ],
+   "faltanFotos": [],
+   "sinFinal": false,
+   "abierto": true,
+   "inferido": false
+  },
   {
    "vehiculo": "H1",
    "choferes": [
@@ -123,7 +155,7 @@
    "desvio": 0.003,
    "combustiblePagado": null,
    "combustibleCargado": 278804,
-   "combustibleCorresponde": 813100,
+   "combustibleCorresponde": 786112,
    "cargas": [
     {
      "fecha": "2026-12-24",
@@ -157,7 +189,7 @@
    "desvio": -0.375,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 29375,
+   "combustibleCorresponde": 28400,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -185,7 +217,7 @@
    "desvio": -0.125,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 41125,
+   "combustibleCorresponde": 39760,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -213,7 +245,7 @@
    "desvio": -0.375,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 29375,
+   "combustibleCorresponde": 28400,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -241,7 +273,7 @@
    "desvio": -0.55,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 21150,
+   "combustibleCorresponde": 20448,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -273,7 +305,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 180950,
+   "combustibleCorresponde": 174944,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -301,7 +333,7 @@
    "desvio": -0.375,
    "combustiblePagado": null,
    "combustibleCargado": 200000,
-   "combustibleCorresponde": 29375,
+   "combustibleCorresponde": 28400,
    "cargas": [
     {
      "fecha": "2026-11-29",
@@ -335,7 +367,7 @@
    "desvio": -0.028,
    "combustiblePagado": null,
    "combustibleCargado": 350000,
-   "combustibleCorresponde": 788425,
+   "combustibleCorresponde": 762256,
    "cargas": [
     {
      "fecha": "2026-11-27",
@@ -372,7 +404,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 96350,
+   "combustibleCorresponde": 93152,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -401,7 +433,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": 200000,
-   "combustibleCorresponde": 55225,
+   "combustibleCorresponde": 53392,
    "cargas": [
     {
      "fecha": "2026-11-19",
@@ -435,7 +467,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 52875,
+   "combustibleCorresponde": 51120,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -463,7 +495,7 @@
    "desvio": 0.072,
    "combustiblePagado": 5222,
    "combustibleCargado": 260000,
-   "combustibleCorresponde": 869500,
+   "combustibleCorresponde": 840640,
    "cargas": [
     {
      "fecha": "2026-11-15",
@@ -503,7 +535,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": 524038,
-   "combustibleCorresponde": 48175,
+   "combustibleCorresponde": 46576,
    "cargas": [
     {
      "fecha": "2026-11-13",
@@ -539,7 +571,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 37600,
+   "combustibleCorresponde": 36352,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -568,7 +600,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 16450,
+   "combustibleCorresponde": 15904,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -600,7 +632,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": 200000,
-   "combustibleCorresponde": 69325,
+   "combustibleCorresponde": 67024,
    "cargas": [
     {
      "fecha": "2026-11-09",
@@ -636,7 +668,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 65800,
+   "combustibleCorresponde": 63616,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -664,7 +696,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": 666535,
-   "combustibleCorresponde": 25850,
+   "combustibleCorresponde": 24992,
    "cargas": [
     {
      "fecha": "2026-11-04",
@@ -698,7 +730,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 64625,
+   "combustibleCorresponde": 62480,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -727,7 +759,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 55225,
+   "combustibleCorresponde": 53392,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -757,7 +789,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": 659997,
-   "combustibleCorresponde": 849525,
+   "combustibleCorresponde": 821328,
    "cargas": [
     {
      "fecha": "2026-10-29",
@@ -822,7 +854,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": 341710,
-   "combustibleCorresponde": 78725,
+   "combustibleCorresponde": 76112,
    "cargas": [
     {
      "fecha": "2026-10-14",
@@ -856,7 +888,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 113975,
+   "combustibleCorresponde": 110192,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -885,7 +917,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": 1131923,
-   "combustibleCorresponde": 106925,
+   "combustibleCorresponde": 103376,
    "cargas": [
     {
      "fecha": "2026-10-12",
@@ -924,7 +956,7 @@
    "desvio": null,
    "combustiblePagado": 730012,
    "combustibleCargado": null,
-   "combustibleCorresponde": 124550,
+   "combustibleCorresponde": 120416,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -952,7 +984,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": 350000,
-   "combustibleCorresponde": 153925,
+   "combustibleCorresponde": 148816,
    "cargas": [
     {
      "fecha": "2026-10-09",
@@ -986,7 +1018,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 163325,
+   "combustibleCorresponde": 157904,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -1014,7 +1046,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": 659400,
-   "combustibleCorresponde": 152750,
+   "combustibleCorresponde": 147680,
    "cargas": [
     {
      "fecha": "2026-10-07",
@@ -1048,7 +1080,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 83425,
+   "combustibleCorresponde": 80656,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -1076,7 +1108,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 259675,
+   "combustibleCorresponde": 251056,
    "cargas": [],
    "faltanFotos": [
     97922,
@@ -1108,7 +1140,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 165675,
+   "combustibleCorresponde": 160176,
    "cargas": [],
    "faltanFotos": [
     97907
@@ -1139,7 +1171,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 117500,
+   "combustibleCorresponde": 113600,
    "cargas": [],
    "faltanFotos": [
     97662
@@ -1169,7 +1201,7 @@
    "desvio": 0.095,
    "combustiblePagado": null,
    "combustibleCargado": 900400,
-   "combustibleCorresponde": 951750,
+   "combustibleCorresponde": 920160,
    "cargas": [
     {
      "fecha": "2026-09-28",
@@ -1242,7 +1274,7 @@
    "desvio": -0.225,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 36425,
+   "combustibleCorresponde": 35216,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -1272,7 +1304,7 @@
    "desvio": 1,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 94000,
+   "combustibleCorresponde": 90880,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -1301,7 +1333,7 @@
    "desvio": -0.575,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 19975,
+   "combustibleCorresponde": 19312,
    "cargas": [],
    "faltanFotos": [
     95828
@@ -1331,7 +1363,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 95175,
+   "combustibleCorresponde": 92016,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -1359,7 +1391,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 51700,
+   "combustibleCorresponde": 49984,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -1387,7 +1419,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 79900,
+   "combustibleCorresponde": 77248,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -1415,7 +1447,7 @@
    "desvio": 0.009,
    "combustiblePagado": 800000,
    "combustibleCargado": 800000,
-   "combustibleCorresponde": 889475,
+   "combustibleCorresponde": 859952,
    "cargas": [
     {
      "fecha": "2026-09-13",
@@ -1454,7 +1486,7 @@
    "desvio": 0.175,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 55225,
+   "combustibleCorresponde": 53392,
    "cargas": [],
    "faltanFotos": [],
    "sinFinal": false,
@@ -1482,7 +1514,7 @@
    "desvio": 0.036,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 133950,
+   "combustibleCorresponde": 129504,
    "cargas": [],
    "faltanFotos": [
     94597
@@ -1512,7 +1544,7 @@
    "desvio": 0.001,
    "combustiblePagado": 728000,
    "combustibleCargado": 728008,
-   "combustibleCorresponde": 811925,
+   "combustibleCorresponde": 784976,
    "cargas": [
     {
      "fecha": "2026-09-07",
@@ -1554,7 +1586,7 @@
    "desvio": 0.148,
    "combustiblePagado": 800000,
    "combustibleCargado": 610000,
-   "combustibleCorresponde": 1011675,
+   "combustibleCorresponde": 978096,
    "cargas": [
     {
      "fecha": "2026-09-04",
@@ -1590,7 +1622,7 @@
    "desvio": -0.012,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 801350,
+   "combustibleCorresponde": 774752,
    "cargas": [],
    "faltanFotos": [
     92230,
@@ -1621,7 +1653,7 @@
    "desvio": null,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 108100,
+   "combustibleCorresponde": 104512,
    "cargas": [],
    "faltanFotos": [
     92116
@@ -1651,7 +1683,7 @@
    "desvio": 0.1,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 51700,
+   "combustibleCorresponde": 49984,
    "cargas": [],
    "faltanFotos": [
     91960,
@@ -1682,7 +1714,7 @@
    "desvio": 0.112,
    "combustiblePagado": null,
    "combustibleCargado": null,
-   "combustibleCorresponde": 901225,
+   "combustibleCorresponde": 871312,
    "cargas": [],
    "faltanFotos": [
     91154,
@@ -1695,6 +1727,17 @@
   }
  ],
  "huecos": [
+  {
+   "vehiculo": "H1",
+   "desde": 105465,
+   "hasta": 105469,
+   "km": 4,
+   "fechaDesde": "2026-12-24",
+   "fechaHasta": "2026-12-25",
+   "choferes": [
+    "Alfredo"
+   ]
+  },
   {
    "vehiculo": "H1",
    "desde": 104768,
@@ -2590,6 +2633,17 @@
  ],
  "cargas": [
   {
+   "fecha": "2026-12-25",
+   "grupo": "Alfredo",
+   "vehiculo": "H1",
+   "moneda": "PYG",
+   "extranjera": false,
+   "gs": 200000,
+   "litros": 23.02,
+   "precioL": 8688,
+   "odo": 105469
+  },
+  {
    "fecha": "2026-12-24",
    "grupo": "Alfredo",
    "vehiculo": "H1",
@@ -2971,7 +3025,7 @@
    "vehiculo": "H1",
    "ruta": "FOZ-Hotel.Loi",
    "km": 690,
-   "adelanto": 892000
+   "adelanto": 862000
   },
   {
    "fecha": "2026-12-27",
@@ -2979,7 +3033,7 @@
    "vehiculo": "H1",
    "ruta": "ASU-FOZ",
    "km": 690,
-   "adelanto": 892000
+   "adelanto": 862000
   },
   {
    "fecha": "2026-12-30",
@@ -2987,7 +3041,7 @@
    "vehiculo": "H1",
    "ruta": "ASU-FOZ",
    "km": 690,
-   "adelanto": 892000
+   "adelanto": 862000
   },
   {
    "fecha": "2026-12-31",
@@ -2995,7 +3049,7 @@
    "vehiculo": "H1",
    "ruta": "Encarnacion-ASU",
    "km": 740,
-   "adelanto": 956000
+   "adelanto": 925000
   }
  ],
  "alertas": [
@@ -3219,7 +3273,7 @@
   {
    "key": "comb:H1:98840",
    "nivel": "juan",
-   "texto": "H1, Alfredo, 10/10: se pagaron ₲730.012 de combustible y 106 km a ₲1.175/km dan ₲124.550 (+486%).",
+   "texto": "H1, Alfredo, 10/10: se pagaron ₲730.012 de combustible y 106 km a ₲1.136/km dan ₲120.416 (+506%).",
    "ts": 1791672330,
    "fecha": "2026-10-10"
   },
