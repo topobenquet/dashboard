@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:30:49.629Z",
+ "generated": "2026-12-26T20:30:40.738Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6319.55,
-  "stripePendiente": 3608.8,
+  "stripePendiente": 4365.58,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -325,18 +325,32 @@
   },
   {
    "fecha": "2026-12-26",
-   "in": 654,
+   "in": 1448.83,
    "out": 0,
-   "n": 3,
+   "n": 5,
    "porFuente": {
-    "Stripe": 478,
+    "Stripe": 1272.83,
     "Binance": 176
    },
-   "neto": 654,
-   "acum": 1522.98
+   "neto": 1448.83,
+   "acum": 2317.81
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-26",
+   "t": "in",
+   "usd": 547,
+   "fuente": "Stripe",
+   "det": "Traslado privado Paraguay Transfers (link fijo USD 547)"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "in",
+   "usd": 247.83,
+   "fuente": "Stripe",
+   "det": "José Rodolfo Barbosa Anelli"
+  },
   {
    "d": "2026-12-26",
    "t": "in",
@@ -1806,23 +1820,23 @@
    "mesLabel": "Diciembre",
    "traslados": 58,
    "ingresos": {
-    "planilla": 25591.94,
+    "planilla": 25840.79,
     "alohaSinFila": 0,
-    "total": 25591.94
+    "total": 25840.79
    },
    "directos": {
-    "chofer": 10888.39,
+    "chofer": 10869.03,
     "combustible": 0,
     "peajes": 65.81,
-    "viaticos": 47.74,
+    "viaticos": 46.45,
     "otros": 0,
-    "total": 11001.94
+    "total": 10981.29
    },
-   "margenBruto": 14590,
+   "margenBruto": 14859.5,
    "cobro": {
-    "stripe": 409.17,
+    "stripe": 447.22,
     "aloha": null,
-    "total": 409.17
+    "total": 447.22
    },
    "estructura": {
     "seguro": 99.08,
@@ -1837,7 +1851,7 @@
     "total": 191.55
    },
    "impuestos": null,
-   "resultado": 13890.2,
+   "resultado": 14121.65,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1848,10 +1862,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 47,
-   "bruto": 9452.39,
-   "comision": 409.17,
-   "pct": 4.33,
+   "cobros": 49,
+   "bruto": 10247.22,
+   "comision": 447.22,
+   "pct": 4.36,
    "nota": "medido cobro por cobro"
   },
   {
