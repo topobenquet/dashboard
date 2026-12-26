@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:31:05.341Z",
+ "generated": "2026-12-26T18:30:40.884Z",
  "lastSyncLabel": "26 Dic 2026",
  "hoy": "2026-12-26",
  "desde": "2026-08",
@@ -97,10 +97,10 @@
    "leads": 430,
    "leadsAr": 241,
    "leadsSinTel": 9,
-   "reservas": 32,
+   "reservas": 33,
    "ventasAr": 2,
-   "ventasExt": 30,
-   "revenue": 14427.6,
+   "ventasExt": 31,
+   "revenue": 15053.6,
    "viajesRealizados": 17,
    "revenueRealizado": 5111.6,
    "chofer": 2924.4,
@@ -112,11 +112,11 @@
   }
  ],
  "porRealizar": {
-  "viajes": 24,
-  "usd": 10553,
+  "viajes": 26,
+  "usd": 11179,
   "reservadosEsteMes": {
-   "viajes": 21,
-   "usd": 9486
+   "viajes": 23,
+   "usd": 10112
   }
  },
  "daily": {
@@ -221,6 +221,7 @@
    "2026-12-21": 2,
    "2026-12-25": 1,
    "2026-12-24": 3,
+   "2026-12-26": 1,
    "2026-12-23": 3,
    "2026-12-16": 1,
    "2026-12-19": 1,
@@ -876,6 +877,21 @@
    "estado": "porRealizar"
   },
   {
+   "cliente": "Shelley Wald",
+   "pais": "USA",
+   "route": "Posadas Airport (PSS) → Puerto Valle Hotel, Esteros del Iberá",
+   "conductor": "",
+   "pago": 129,
+   "sena": 39,
+   "restante": 90,
+   "choferCost": 0,
+   "neto": 125.13,
+   "fechaReserva": "26/12/26",
+   "fechaSalida": "28/12/26",
+   "hora": "10:20",
+   "estado": "porRealizar"
+  },
+  {
    "cliente": "Carlos Rivera Lluveras",
    "pais": "USA",
    "route": "Albatros Hotel → Aeropuerto Ushuaia",
@@ -888,6 +904,21 @@
    "fechaReserva": "14/12/26",
    "fechaSalida": "29/12/26",
    "hora": "06:45",
+   "estado": "porRealizar"
+  },
+  {
+   "cliente": "Shelley Wald",
+   "pais": "USA",
+   "route": "Esteros del Ibera → Asunción",
+   "conductor": "",
+   "pago": 497,
+   "sena": 150,
+   "restante": 347,
+   "choferCost": 0,
+   "neto": 482.09,
+   "fechaReserva": "26/12/26",
+   "fechaSalida": "30/12/26",
+   "hora": "",
    "estado": "porRealizar"
   },
   {
