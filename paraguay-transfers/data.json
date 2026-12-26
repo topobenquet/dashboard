@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T22:01:53.669Z",
-  "lastSyncLabel": "25 Dic 2026",
+  "generated": "2026-12-26T10:21:22.604Z",
+  "lastSyncLabel": "26 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
     {
@@ -316,7 +316,7 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 297,
+      "leads": 300,
       "reservas": 31,
       "revenue": 12159.58,
       "chofer": 10428.7,
@@ -328,19 +328,19 @@
       "gAds": 191,
       "meta": 0,
       "costoSheet": 11540.71,
-      "gananciaSheet": 13862.1,
-      "leadsPy": 133,
+      "gananciaSheet": 13860.72,
+      "leadsPy": 134,
       "ventasPy": 9,
       "ventasExt": 21,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 40,
-      "revenueRealizado": 17317.95,
-      "netoRealizado": 6606.82,
-      "ganancia": 6415.82,
+      "viajesRealizados": 41,
+      "revenueRealizado": 17386.95,
+      "netoRealizado": 6653.1,
+      "ganancia": 6462.1,
       "sinCosto": {
-        "viajes": 3,
-        "usd": 206
+        "viajes": 8,
+        "usd": 2007.15
       }
     }
   ],
@@ -426,17 +426,17 @@
       "mes": "Diciembre",
       "spend": 190.51,
       "clicks": 126,
-      "impr": 10893,
+      "impr": 11121,
       "conv": 17
     }
   ],
-  "hoy": "2026-12-25",
+  "hoy": "2026-12-26",
   "porRealizar": {
-    "viajes": 22,
-    "usd": 10811.15,
+    "viajes": 16,
+    "usd": 8941,
     "reservadosEsteMes": {
-      "viajes": 5,
-      "usd": 540.15
+      "viajes": 2,
+      "usd": 131
     }
   },
   "trips": [
@@ -6798,7 +6798,7 @@
       "neto": 482.09,
       "fechaReserva": "28/10/26",
       "fechaSalida": "26/12/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -8178,7 +8178,7 @@
       "neto": 447.25,
       "fechaReserva": "28/10/26",
       "fechaSalida": "26/12/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -8193,7 +8193,7 @@
       "neto": 452.99,
       "fechaReserva": "02/11/26",
       "fechaSalida": "26/12/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -8208,7 +8208,7 @@
       "neto": 46.28,
       "fechaReserva": "10/12/26",
       "fechaSalida": "26/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8223,7 +8223,7 @@
       "neto": 102.97,
       "fechaReserva": "24/12/26",
       "fechaSalida": "26/12/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -8238,7 +8238,7 @@
       "neto": 226.98,
       "fechaReserva": "25/12/26",
       "fechaSalida": "26/12/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -8333,7 +8333,8 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-25": 8,
+      "2026-12-26": 2,
+      "2026-12-25": 9,
       "2026-12-24": 8,
       "2026-12-23": 10,
       "2026-12-22": 20,
@@ -8392,6 +8393,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
+      "2026-12-26": 1,
       "2026-12-25": 3,
       "2026-12-24": 2,
       "2026-12-23": 3,
@@ -8786,7 +8788,8 @@
       "2026-12-22": 0.85,
       "2026-12-23": 2.54,
       "2026-12-24": 1.42,
-      "2026-12-25": 1.39
+      "2026-12-25": 1.39,
+      "2026-12-26": 0
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8902,7 +8905,7 @@
   "resenas": {
     "count": 109,
     "rating": 5,
-    "actualizado": "2026-12-25T20:10:02.691Z",
+    "actualizado": "2026-12-25T23:10:01.822Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -9567,10 +9570,11 @@
       "2026-12-22": 19,
       "2026-12-23": 11,
       "2026-12-24": 14,
-      "2026-12-25": 9
+      "2026-12-25": 11,
+      "2026-12-26": 1
     },
     "monthly": {
-      "Diciembre": 426,
+      "Diciembre": 429,
       "Noviembre": 566,
       "Octubre": 510,
       "Septiembre": 213,
