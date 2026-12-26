@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T23:10:02.296Z",
+ "generated": "2026-12-26T11:10:03.826Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -57,7 +57,7 @@
     }
    ],
    "gsKm": 1136,
-   "ultimoKm": 105469
+   "ultimoKm": 105557
   },
   "Voxy": {
    "nombre": "Toyota Voxy (de Luis)",
@@ -75,11 +75,11 @@
  },
  "resumen": {
   "H1": {
-   "kmViajes": 949,
+   "kmViajes": 1037,
    "kmFuera": 98,
-   "viajes": 6,
-   "costoComb": 1189392,
-   "pagado": 0
+   "viajes": 7,
+   "costoComb": 1289360,
+   "pagado": 550000
   },
   "Voxy": {
    "kmViajes": 0,
@@ -97,31 +97,36 @@
   },
   {
    "chofer": "Gustavo",
-   "lecturas": 7,
-   "conFoto": 6
+   "lecturas": 8,
+   "conFoto": 7
   }
  ],
  "viajes": [
   {
    "vehiculo": "H1",
    "choferes": [
-    "Alfredo"
+    "Alfredo",
+    "Gustavo"
    ],
    "fechaIni": "2026-12-25",
-   "fechaFin": "2026-12-25",
+   "fechaFin": "2026-12-26",
    "horaIni": "10:52",
-   "horaFin": null,
+   "horaFin": "03:46",
    "kmIni": 105469,
-   "kmFin": null,
-   "km": null,
+   "kmFin": 105557,
+   "km": 88,
    "tanqueIni": 0.5,
-   "tanqueFin": null,
-   "traslados": [],
-   "kmEsperado": null,
-   "desvio": null,
+   "tanqueFin": 0.5,
+   "traslados": [
+    "FOZ-Hotel.Loi",
+    "ASU-CDE",
+    "Puerto de Alberdi, Ñeembucú → Aeropuerto Silvio Pettirossi"
+   ],
+   "kmEsperado": 690,
+   "desvio": -0.872,
    "combustiblePagado": 550000,
    "combustibleCargado": 200000,
-   "combustibleCorresponde": null,
+   "combustibleCorresponde": 99968,
    "cargas": [
     {
      "fecha": "2026-12-25",
@@ -131,8 +136,8 @@
    ],
    "faltanFotos": [],
    "sinFinal": false,
-   "abierto": true,
-   "inferido": false
+   "abierto": false,
+   "inferido": true
   },
   {
    "vehiculo": "H1",
@@ -3070,11 +3075,18 @@
  ],
  "alertas": [
   {
-   "key": "sinkm:Gustavo:2026-12-24:Asunción airport → Garden hill",
-   "nivel": "grupo",
-   "texto": "🚐 Gustavo, no encontré las fotos del km de INICIO y FINAL del traslado Asunción airport → Garden hill del 24/12. Mandalas con el número escrito, por favor.",
-   "ts": 1798167599,
-   "fecha": "2026-12-24"
+   "key": "desvio:H1:105469",
+   "nivel": "juan",
+   "texto": "H1, Alfredo y Gustavo, 25/12 (FOZ-Hotel.Loi + ASU-CDE + Puerto de Alberdi, Ñeembucú → Aeropuerto Silvio Pettirossi): 88 km reales contra 690 km esperados (-87%).",
+   "ts": 1798267587,
+   "fecha": "2026-12-26"
+  },
+  {
+   "key": "comb:H1:105469",
+   "nivel": "juan",
+   "texto": "H1, Alfredo y Gustavo, 25/12: se pagaron ₲550.000 de combustible y 88 km a ₲1.136/km dan ₲99.968 (+450%).",
+   "ts": 1798267587,
+   "fecha": "2026-12-26"
   },
   {
    "key": "hueco:H1:104692:104731",
