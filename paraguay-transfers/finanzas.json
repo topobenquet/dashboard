@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:31:15.705Z",
+ "generated": "2026-12-26T14:31:32.530Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6319.55,
-  "stripePendiente": 3272.26,
+  "stripePendiente": 3425.88,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -325,17 +325,24 @@
   },
   {
    "fecha": "2026-12-26",
-   "in": 317,
+   "in": 478,
    "out": 0,
-   "n": 1,
+   "n": 2,
    "porFuente": {
-    "Stripe": 317
+    "Stripe": 478
    },
-   "neto": 317,
-   "acum": 1185.98
+   "neto": 478,
+   "acum": 1346.98
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-26",
+   "t": "in",
+   "usd": 161,
+   "fuente": "Stripe",
+   "det": "Saucedo Maria Leticia Rosario"
+  },
   {
    "d": "2026-12-26",
    "t": "in",
@@ -1805,9 +1812,9 @@
    },
    "margenBruto": 14590,
    "cobro": {
-    "stripe": 401.79,
+    "stripe": 409.17,
     "aloha": null,
-    "total": 401.79
+    "total": 409.17
    },
    "estructura": {
     "seguro": 99.08,
@@ -1822,7 +1829,7 @@
     "total": 190.51
    },
    "impuestos": null,
-   "resultado": 13898.62,
+   "resultado": 13891.24,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1833,10 +1840,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 46,
-   "bruto": 9291.39,
-   "comision": 401.79,
-   "pct": 4.32,
+   "cobros": 47,
+   "bruto": 9452.39,
+   "comision": 409.17,
+   "pct": 4.33,
    "nota": "medido cobro por cobro"
   },
   {
