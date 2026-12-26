@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:30:40.738Z",
+ "generated": "2026-12-26T22:00:35.636Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -326,14 +326,17 @@
   {
    "fecha": "2026-12-26",
    "in": 1448.83,
-   "out": 0,
-   "n": 5,
+   "out": 409.88,
+   "n": 9,
    "porFuente": {
     "Stripe": 1272.83,
-    "Binance": 176
+    "Binance": 176,
+    "WhatsApp · Pagos": -271.13,
+    "WhatsApp · Luis": -11.16,
+    "WhatsApp · Gustavo": -127.59
    },
-   "neto": 1448.83,
-   "acum": 2317.81
+   "neto": 1038.95,
+   "acum": 1907.93
   }
  ],
  "movimientos": [
@@ -1556,6 +1559,62 @@
    }
   },
   {
+   "d": "2026-12-26",
+   "t": "out",
+   "usd": 271.13,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: pago alfredo jara traslado a foz 27/12",
+   "gs": 1700000,
+   "rub": {
+    "chofer": 271.13,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-26",
+   "t": "out",
+   "usd": 11.16,
+   "fuente": "WhatsApp · Luis",
+   "det": "Luis: pago transfer aeropuerto",
+   "gs": 70000,
+   "rub": {
+    "chofer": 11.16,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-26",
+   "t": "out",
+   "usd": 31.9,
+   "fuente": "WhatsApp · Gustavo",
+   "det": "Gustavo: Combustible",
+   "gs": 200000,
+   "rub": {
+    "chofer": 0,
+    "comb": 31.9,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-26",
+   "t": "out",
+   "usd": 95.69,
+   "fuente": "WhatsApp · Gustavo",
+   "det": "Gustavo: Combustible",
+   "gs": 600000,
+   "rub": {
+    "chofer": 0,
+    "comb": 95.69,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -2098,8 +2157,8 @@
  "saldosHistorial": [],
  "ta": {
   "entradas": 32,
-  "salidas": 3810.89,
-  "n": 19,
+  "salidas": 3860.33,
+  "n": 20,
   "detalle": [
    {
     "d": "2026-12-17",
@@ -2268,6 +2327,15 @@
     "gs": 4844000,
     "fuente": "WhatsApp · Pagos",
     "det": "Osmar: Resumen de pago/transferencias – 26/12",
+    "motivo": "pago en pesos a chofer de Argentina"
+   },
+   {
+    "d": "2026-12-26",
+    "t": "out",
+    "usd": 49.44,
+    "gs": 310000,
+    "fuente": "WhatsApp · Pagos",
+    "det": "Osmar: Resumen de pago/transferencia – Río Gallegos (27/12)",
     "motivo": "pago en pesos a chofer de Argentina"
    }
   ],

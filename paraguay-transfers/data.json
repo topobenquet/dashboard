@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T10:21:22.604Z",
+  "generated": "2026-12-26T22:02:01.305Z",
   "lastSyncLabel": "26 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 300,
-      "reservas": 31,
-      "revenue": 12159.58,
-      "chofer": 10428.7,
+      "leads": 306,
+      "reservas": 30,
+      "revenue": 13608.41,
+      "chofer": 10409.35,
       "comb": 0,
       "peajes": 65.82,
-      "comision": 576.33,
+      "comision": 574.32,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 191,
+      "gAds": 192,
       "meta": 0,
-      "costoSheet": 11540.71,
-      "gananciaSheet": 13860.72,
-      "leadsPy": 134,
+      "costoSheet": 11527.53,
+      "gananciaSheet": 14122.75,
+      "leadsPy": 136,
       "ventasPy": 9,
-      "ventasExt": 21,
+      "ventasExt": 20,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 41,
-      "revenueRealizado": 17386.95,
-      "netoRealizado": 6653.1,
-      "ganancia": 6462.1,
+      "viajesRealizados": 40,
+      "revenueRealizado": 17317.95,
+      "netoRealizado": 6606.82,
+      "ganancia": 6414.82,
       "sinCosto": {
-        "viajes": 8,
-        "usd": 2007.15
+        "viajes": 9,
+        "usd": 2325
       }
     }
   ],
@@ -424,9 +424,9 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 190.51,
-      "clicks": 126,
-      "impr": 11121,
+      "spend": 191.55,
+      "clicks": 129,
+      "impr": 11448,
       "conv": 17
     }
   ],
@@ -977,36 +977,6 @@
       "choferCost": 0,
       "neto": 94.09,
       "fechaReserva": "24/12/26",
-      "fechaSalida": "",
-      "estado": "sinFecha"
-    },
-    {
-      "mes": "Diciembre",
-      "route": "→ Puerto Natales",
-      "cliente": "namrata chakrabarti",
-      "pais": "USA",
-      "conductor": "",
-      "pago": 247,
-      "sena": 247,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 239.59,
-      "fechaReserva": "24/12/26",
-      "fechaSalida": "",
-      "estado": "sinFecha"
-    },
-    {
-      "mes": "Diciembre",
-      "route": "Calle Nacunday 180, Fernando de la Mora → Asunción airport",
-      "cliente": "bw",
-      "pais": "Alemania",
-      "conductor": "",
-      "pago": 69,
-      "sena": 69,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 66.93,
-      "fechaReserva": "25/12/26",
       "fechaSalida": "",
       "estado": "sinFecha"
     },
@@ -8140,7 +8110,7 @@
       "route": "Asunción → Alberdi",
       "cliente": "santiago 👽",
       "pais": "Argentina",
-      "conductor": "",
+      "conductor": "Alfredo Jara",
       "pago": 282.42,
       "sena": 86.01,
       "restante": 196.41,
@@ -8173,7 +8143,7 @@
       "conductor": "Gustavo Pereira",
       "pago": 497,
       "sena": 149,
-      "restante": 0,
+      "restante": 348,
       "choferCost": 0,
       "neto": 447.25,
       "fechaReserva": "28/10/26",
@@ -8188,7 +8158,7 @@
       "conductor": "Ingrid Domínguez",
       "pago": 467,
       "sena": 150,
-      "restante": 0,
+      "restante": 317,
       "choferCost": 0,
       "neto": 452.99,
       "fechaReserva": "02/11/26",
@@ -8197,18 +8167,18 @@
     },
     {
       "mes": "Diciembre",
-      "route": "Asunción aeropuerto → Fernando de la Mora, Calle Nacunday 180",
+      "route": "Calle Nacunday 180, Fernando de la Mora → Asunción airport",
       "cliente": "bw",
       "pais": "Alemania",
       "conductor": "Luis Vásquez",
       "pago": 69,
       "sena": 69,
       "restante": 0,
-      "choferCost": 19.35,
-      "neto": 46.28,
-      "fechaReserva": "10/12/26",
+      "choferCost": 0,
+      "neto": 66.93,
+      "fechaReserva": "25/12/26",
       "fechaSalida": "26/12/26",
-      "estado": "realizado"
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -8216,11 +8186,11 @@
       "cliente": "josé rodolfo",
       "pais": "Brasil",
       "conductor": "Alfredo Jara",
-      "pago": 106.15,
+      "pago": 355,
       "sena": 106.15,
-      "restante": 0,
+      "restante": 249,
       "choferCost": 0,
-      "neto": 102.97,
+      "neto": 344.35,
       "fechaReserva": "24/12/26",
       "fechaSalida": "26/12/26",
       "estado": "sinCosto"
@@ -8233,7 +8203,7 @@
       "conductor": "Alfredo Jara",
       "pago": 234,
       "sena": 73.62,
-      "restante": 0,
+      "restante": 161,
       "choferCost": 0,
       "neto": 226.98,
       "fechaReserva": "25/12/26",
@@ -8247,8 +8217,8 @@
       "pais": "Canadá",
       "conductor": "Alfredo Jara",
       "pago": 547,
-      "sena": 164,
-      "restante": 0,
+      "sena": 0,
+      "restante": 547,
       "choferCost": 0,
       "neto": 530.59,
       "fechaReserva": "22/11/26",
@@ -8278,7 +8248,7 @@
       "conductor": "Luis Vásquez",
       "pago": 49,
       "sena": 0,
-      "restante": 0,
+      "restante": 49,
       "choferCost": 0,
       "neto": 47.53,
       "fechaReserva": "24/12/26",
@@ -8333,7 +8303,7 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-26": 2,
+      "2026-12-26": 8,
       "2026-12-25": 9,
       "2026-12-24": 8,
       "2026-12-23": 10,
@@ -8393,7 +8363,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
-      "2026-12-26": 1,
+      "2026-12-26": 3,
       "2026-12-25": 3,
       "2026-12-24": 2,
       "2026-12-23": 3,
@@ -8436,8 +8406,8 @@
       "2026-12-16": 1,
       "2026-12-20": 2,
       "2026-12-23": 1,
-      "2026-12-24": 4,
       "2026-12-25": 2,
+      "2026-12-24": 3,
       "2026-12-17": 2,
       "2026-12-21": 1,
       "2026-12-18": 1
@@ -8789,7 +8759,7 @@
       "2026-12-23": 2.54,
       "2026-12-24": 1.42,
       "2026-12-25": 1.39,
-      "2026-12-26": 0
+      "2026-12-26": 1.04
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8903,9 +8873,9 @@
     }
   },
   "resenas": {
-    "count": 109,
+    "count": 111,
     "rating": 5,
-    "actualizado": "2026-12-25T23:10:01.822Z",
+    "actualizado": "2026-12-26T20:10:01.835Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -9401,6 +9371,11 @@
         "fecha": "2026-12-25",
         "count": 109,
         "rating": 5
+      },
+      {
+        "fecha": "2026-12-26",
+        "count": 111,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -9571,10 +9546,10 @@
       "2026-12-23": 11,
       "2026-12-24": 14,
       "2026-12-25": 11,
-      "2026-12-26": 1
+      "2026-12-26": 5
     },
     "monthly": {
-      "Diciembre": 429,
+      "Diciembre": 433,
       "Noviembre": 566,
       "Octubre": 510,
       "Septiembre": 213,
