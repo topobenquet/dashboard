@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:31:14.628Z",
+ "generated": "2026-12-26T18:30:49.629Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6319.55,
-  "stripePendiente": 3425.88,
+  "stripePendiente": 3608.8,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -325,14 +325,15 @@
   },
   {
    "fecha": "2026-12-26",
-   "in": 478,
+   "in": 654,
    "out": 0,
-   "n": 2,
+   "n": 3,
    "porFuente": {
-    "Stripe": 478
+    "Stripe": 478,
+    "Binance": 176
    },
-   "neto": 478,
-   "acum": 1346.98
+   "neto": 654,
+   "acum": 1522.98
   }
  ],
  "movimientos": [
@@ -664,6 +665,13 @@
    "usd": 148,
    "fuente": "Stripe",
    "det": "Sueli Teresinha Bonatti Buhatem"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "in",
+   "usd": 176,
+   "fuente": "Binance",
+   "det": "depósito USDT"
   },
   {
    "d": "2026-12-01",
@@ -1824,12 +1832,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 191.58,
+    "google": 191.55,
     "meta": 0,
-    "total": 191.58
+    "total": 191.55
    },
    "impuestos": null,
-   "resultado": 13890.17,
+   "resultado": 13890.2,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1848,8 +1856,8 @@
   },
   {
    "riel": "Binance",
-   "cobros": 0,
-   "bruto": 0,
+   "cobros": 1,
+   "bruto": 176,
    "comision": null,
    "pct": null,
    "nota": "sin medir"
