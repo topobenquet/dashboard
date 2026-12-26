@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:21:52.760Z",
+ "generated": "2026-12-26T12:30:03.614Z",
  "hoy": "2026-12-26",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -280,7 +280,7 @@
    "bonoAplica": true,
    "bonoTotal": 120,
    "total": 316.94,
-   "pendienteCobro": 664,
+   "pendienteCobro": 347,
    "semanas": [
     {
      "lunes": "2026-11-02",
@@ -540,7 +540,7 @@
      "monto": 467,
      "margen": null,
      "alto": true,
-     "saldo": 317
+     "saldo": 0
     }
    ]
   },
@@ -1318,7 +1318,7 @@
    "ventas": 11,
    "facturacion": 5773,
    "comision": 115.46,
-   "pendienteCobro": 664,
+   "pendienteCobro": 347,
    "detalle": [
     {
      "reserva": "2026-11-02",
@@ -1338,7 +1338,7 @@
      "tipo": "Traslado",
      "monto": 467,
      "comision": 9.34,
-     "saldo": 317
+     "saldo": 0
     },
     {
      "reserva": "2026-11-04",
