@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T23:10:02.506Z",
+ "generated": "2026-12-27T00:40:22.564Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -3075,6 +3075,20 @@
   }
  ],
  "alertas": [
+  {
+   "key": "sinkm:Alfredo:2026-12-26:ASU-CDE",
+   "nivel": "grupo",
+   "texto": "🚐 Alfredo, no encontré las fotos del km de INICIO y FINAL del traslado ASU-CDE del 26/12. Mandalas con el número escrito, por favor.",
+   "ts": 1798340399,
+   "fecha": "2026-12-26"
+  },
+  {
+   "key": "sinkm:Alfredo:2026-12-26:Puerto de Alberdi, Ñeembucú → Aeropuerto Silvio Pettirossi",
+   "nivel": "grupo",
+   "texto": "🚐 Alfredo, no encontré las fotos del km de INICIO y FINAL del traslado Puerto de Alberdi, Ñeembucú → Aeropuerto Silvio Pettirossi del 26/12. Mandalas con el número escrito, por favor.",
+   "ts": 1798340399,
+   "fecha": "2026-12-26"
+  },
   {
    "key": "desvio:H1:105469",
    "nivel": "juan",
