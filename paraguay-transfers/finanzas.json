@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-26T22:00:35.636Z",
+ "generated": "2026-12-27T10:20:34.479Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
  "mesLabel": "Diciembre 2026",
  "saldos": {
-  "fecha": "2026-12-26",
+  "fecha": "2026-12-27",
   "itauGs": 43605,
   "uenoGs": 4673836,
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 6319.55,
-  "stripePendiente": 4365.58,
+  "stripePendiente": 4503.82,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -325,21 +325,28 @@
   },
   {
    "fecha": "2026-12-26",
-   "in": 1448.83,
+   "in": 1579.83,
    "out": 409.88,
-   "n": 9,
+   "n": 10,
    "porFuente": {
-    "Stripe": 1272.83,
+    "Stripe": 1403.83,
     "Binance": 176,
     "WhatsApp · Pagos": -271.13,
     "WhatsApp · Luis": -11.16,
     "WhatsApp · Gustavo": -127.59
    },
-   "neto": 1038.95,
-   "acum": 1907.93
+   "neto": 1169.95,
+   "acum": 2038.93
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-26",
+   "t": "in",
+   "usd": 131,
+   "fuente": "Stripe",
+   "det": "Gary Mercado Velasco"
+  },
   {
    "d": "2026-12-26",
    "t": "in",
@@ -1877,25 +1884,25 @@
   {
    "mes": "2026-12",
    "mesLabel": "Diciembre",
-   "traslados": 58,
+   "traslados": 61,
    "ingresos": {
-    "planilla": 25840.79,
+    "planilla": 25640.79,
     "alohaSinFila": 0,
-    "total": 25840.79
+    "total": 25640.79
    },
    "directos": {
     "chofer": 10869.03,
     "combustible": 0,
-    "peajes": 65.81,
-    "viaticos": 46.45,
+    "peajes": 43.87,
+    "viaticos": 33.55,
     "otros": 0,
-    "total": 10981.29
+    "total": 10946.45
    },
-   "margenBruto": 14859.5,
+   "margenBruto": 14694.34,
    "cobro": {
-    "stripe": 447.22,
+    "stripe": 451.32,
     "aloha": null,
-    "total": 447.22
+    "total": 451.32
    },
    "estructura": {
     "seguro": 99.08,
@@ -1905,12 +1912,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 191.55,
+    "google": 192.42,
     "meta": 0,
-    "total": 191.55
+    "total": 192.42
    },
    "impuestos": null,
-   "resultado": 14121.65,
+   "resultado": 13951.52,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1921,10 +1928,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 49,
-   "bruto": 10247.22,
-   "comision": 447.22,
-   "pct": 4.36,
+   "cobros": 50,
+   "bruto": 10378.22,
+   "comision": 451.32,
+   "pct": 4.35,
    "nota": "medido cobro por cobro"
   },
   {
