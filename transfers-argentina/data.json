@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T22:03:38.426Z",
+ "generated": "2026-12-28T22:30:13.929Z",
  "lastSyncLabel": "28 Dic 2026",
  "hoy": "2026-12-28",
  "desde": "2026-08",
@@ -97,10 +97,10 @@
    "leads": 471,
    "leadsAr": 263,
    "leadsSinTel": 10,
-   "reservas": 36,
+   "reservas": 37,
    "ventasAr": 3,
-   "ventasExt": 33,
-   "revenue": 15584.03,
+   "ventasExt": 34,
+   "revenue": 16043.03,
    "viajesRealizados": 23,
    "revenueRealizado": 7166.6,
    "chofer": 4210.64,
@@ -112,11 +112,11 @@
   }
  ],
  "porRealizar": {
-  "viajes": 26,
-  "usd": 11446.43,
+  "viajes": 27,
+  "usd": 11905.43,
   "reservadosEsteMes": {
-   "viajes": 23,
-   "usd": 10379.43
+   "viajes": 24,
+   "usd": 10838.43
   }
  },
  "daily": {
@@ -226,7 +226,7 @@
    "2026-12-25": 1,
    "2026-12-24": 3,
    "2026-12-26": 1,
-   "2026-12-28": 3,
+   "2026-12-28": 4,
    "2026-12-23": 3,
    "2026-12-16": 1,
    "2026-12-19": 1,
@@ -248,7 +248,7 @@
  },
  "leadsFuente": {
   "ghlHasta": "2026-09-15",
-  "ok": true
+  "ok": false
  },
  "trips": [
   {
@@ -948,12 +948,27 @@
    "conductor": "Gabriel Funes",
    "pago": 69,
    "sena": 21,
-   "restante": 48,
+   "restante": 0,
    "choferCost": 0,
    "neto": 66.93,
    "fechaReserva": "11/12/26",
    "fechaSalida": "31/12/26",
    "hora": "06:20",
+   "estado": "porRealizar"
+  },
+  {
+   "cliente": "Jorel Martin",
+   "pais": "Suiza",
+   "route": "Hotel Alma de Purmamarca, Purmamarca → San Pedro de Atacama",
+   "conductor": "",
+   "pago": 459,
+   "sena": 138,
+   "restante": 321,
+   "choferCost": 0,
+   "neto": 445.23,
+   "fechaReserva": "28/12/26",
+   "fechaSalida": "31/12/26",
+   "hora": "08:00",
    "estado": "porRealizar"
   },
   {
