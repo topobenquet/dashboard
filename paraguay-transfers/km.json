@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T11:10:12.052Z",
+ "generated": "2026-12-28T00:40:03.025Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -3051,6 +3051,13 @@
   }
  ],
  "alertas": [
+  {
+   "key": "sinkm:Alfredo:2026-12-27:ASU-FOZ",
+   "nivel": "grupo",
+   "texto": "🚐 Alfredo, no encontré las fotos del km de INICIO y FINAL del traslado ASU-FOZ del 27/12. Mandalas con el número escrito, por favor.",
+   "ts": 1798426799,
+   "fecha": "2026-12-27"
+  },
   {
    "key": "sinkm:Alfredo:2026-12-26:ASU-CDE",
    "nivel": "grupo",
