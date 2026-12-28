@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:30:03.251Z",
+ "generated": "2026-12-28T20:30:04.856Z",
  "hoy": "2026-12-28",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -63,9 +63,9 @@
    },
    "ticketsAltos": 3,
    "bonoTicket": 30,
-   "margen": 0.3604,
+   "margen": 0.3617,
    "margenOk": true,
-   "sinCostos": 3,
+   "sinCostos": 1,
    "bonoAplica": true,
    "bonoTotal": 30,
    "total": 88.25,
@@ -96,7 +96,7 @@
      "ruta": "Calle Nacunday 180, Fernando de la Mora → Asunción airport",
      "tipo": "Traslado",
      "monto": 69,
-     "margen": null,
+     "margen": 0.78,
      "alto": false,
      "saldo": 0
     },
@@ -107,7 +107,7 @@
      "ruta": "ASU-CDE",
      "tipo": "Traslado",
      "monto": 355,
-     "margen": null,
+     "margen": 0.29,
      "alto": true,
      "saldo": 0
     },
@@ -252,9 +252,9 @@
    },
    "ticketsAltos": 12,
    "bonoTicket": 120,
-   "margen": 0.3968,
+   "margen": 0.3997,
    "margenOk": true,
-   "sinCostos": 3,
+   "sinCostos": 2,
    "bonoAplica": true,
    "bonoTotal": 120,
    "total": 316.94,
@@ -516,7 +516,7 @@
      "ruta": "ASU-PtoIguazu",
      "tipo": "Traslado",
      "monto": 467,
-     "margen": null,
+     "margen": 0.45,
      "alto": true,
      "saldo": 0
     }
@@ -540,7 +540,7 @@
    },
    "ticketsAltos": 16,
    "bonoTicket": 160,
-   "margen": 0.5383,
+   "margen": 0.5202,
    "margenOk": true,
    "sinCostos": 18,
    "bonoAplica": false,
@@ -738,7 +738,7 @@
      "ruta": "ASU-FOZ",
      "tipo": "Traslado",
      "monto": 1188,
-     "margen": 0.94,
+     "margen": 0.8,
      "alto": true,
      "saldo": 0
     },
@@ -1405,8 +1405,8 @@
  ],
  "sinReserva": 0,
  "restoEquipo": {
-  "Bot": 2671.5,
-  "Sin asignar": 3116,
+  "Bot": 3368.5,
+  "Sin asignar": 3613,
   "Juan": 1188
  }
 }
