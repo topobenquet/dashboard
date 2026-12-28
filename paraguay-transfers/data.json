@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T10:21:26.964Z",
+  "generated": "2026-12-28T22:01:54.528Z",
   "lastSyncLabel": "28 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 318,
-      "reservas": 30,
-      "revenue": 13739.41,
-      "chofer": 10409.35,
+      "leads": 327,
+      "reservas": 33,
+      "revenue": 15009.41,
+      "chofer": 12219.04,
       "comb": 0,
       "peajes": 43.88,
-      "comision": 544.77,
+      "comision": 582.06,
       "reembolsos": 0,
       "otros": 0,
       "gAds": 192,
       "meta": 0,
-      "costoSheet": 11486.69,
-      "gananciaSheet": 13961.68,
-      "leadsPy": 141,
+      "costoSheet": 13318.75,
+      "gananciaSheet": 12912.62,
+      "leadsPy": 144,
       "ventasPy": 8,
-      "ventasExt": 21,
+      "ventasExt": 24,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 40,
-      "revenueRealizado": 17317.95,
-      "netoRealizado": 6606.82,
-      "ganancia": 6414.82,
+      "viajesRealizados": 48,
+      "revenueRealizado": 19823.95,
+      "netoRealizado": 7875.24,
+      "ganancia": 7683.24,
       "sinCosto": {
-        "viajes": 15,
-        "usd": 3338
+        "viajes": 5,
+        "usd": 869
       }
     }
   ],
@@ -424,19 +424,19 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 192.42,
-      "clicks": 131,
-      "impr": 12176,
+      "spend": 192.48,
+      "clicks": 132,
+      "impr": 12334,
       "conv": 17
     }
   ],
   "hoy": "2026-12-28",
   "porRealizar": {
-    "viajes": 14,
-    "usd": 8916,
+    "viajes": 17,
+    "usd": 10159,
     "reservadosEsteMes": {
-      "viajes": 2,
-      "usd": 773
+      "viajes": 5,
+      "usd": 2016
     }
   },
   "trips": [
@@ -6734,8 +6734,8 @@
       "pago": 1188,
       "sena": 1188,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 1117.52,
+      "choferCost": 161.29,
+      "neto": 956.23,
       "fechaReserva": "19/10/26",
       "fechaSalida": "30/12/26",
       "estado": "porRealizar"
@@ -8051,11 +8051,11 @@
       "cliente": "Nisla",
       "pais": "Paraguay",
       "conductor": "Gustavo Pereira",
-      "pago": 247,
+      "pago": 404,
       "sena": 0,
-      "restante": 45,
-      "choferCost": 96.77,
-      "neto": 150.23,
+      "restante": 404,
+      "choferCost": 193.55,
+      "neto": 210.45,
       "fechaReserva": "",
       "fechaSalida": "24/12/26",
       "estado": "realizado"
@@ -8092,21 +8092,6 @@
     },
     {
       "mes": "Diciembre",
-      "route": "FOZ-PtoIguazu",
-      "cliente": "joann",
-      "pais": "USA",
-      "conductor": "Gabriel Correa",
-      "pago": 0,
-      "sena": 0,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 0,
-      "fechaReserva": "13/10/26",
-      "fechaSalida": "25/12/26",
-      "estado": "sinCosto"
-    },
-    {
-      "mes": "Diciembre",
       "route": "Hotel en Santiago (Chile) → Aeródromo Victoria de Chacabuco (ida y vuelta, vuelo panorámico)",
       "cliente": "benjamin zacher",
       "pais": "Alemania",
@@ -8129,11 +8114,11 @@
       "pago": 497,
       "sena": 149,
       "restante": 348,
-      "choferCost": 0,
-      "neto": 447.25,
+      "choferCost": 88.71,
+      "neto": 358.54,
       "fechaReserva": "28/10/26",
       "fechaSalida": "26/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8144,11 +8129,11 @@
       "pago": 467,
       "sena": 150,
       "restante": 317,
-      "choferCost": 0,
-      "neto": 452.99,
+      "choferCost": 241.94,
+      "neto": 211.05,
       "fechaReserva": "02/11/26",
       "fechaSalida": "26/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8159,11 +8144,11 @@
       "pago": 69,
       "sena": 69,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 66.93,
+      "choferCost": 12.9,
+      "neto": 54.03,
       "fechaReserva": "25/12/26",
       "fechaSalida": "26/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8174,11 +8159,11 @@
       "pago": 355,
       "sena": 106.15,
       "restante": 249,
-      "choferCost": 0,
-      "neto": 344.35,
+      "choferCost": 241.94,
+      "neto": 102.41,
       "fechaReserva": "24/12/26",
       "fechaSalida": "26/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8189,11 +8174,11 @@
       "pago": 234,
       "sena": 73.62,
       "restante": 161,
-      "choferCost": 0,
-      "neto": 226.98,
+      "choferCost": 153.23,
+      "neto": 73.75,
       "fechaReserva": "25/12/26",
       "fechaSalida": "26/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8204,26 +8189,11 @@
       "pago": 547,
       "sena": 0,
       "restante": 547,
-      "choferCost": 0,
-      "neto": 530.59,
+      "choferCost": 274.19,
+      "neto": 256.4,
       "fechaReserva": "22/11/26",
       "fechaSalida": "27/12/26",
-      "estado": "sinCosto"
-    },
-    {
-      "mes": "Diciembre",
-      "route": "Posadas-Encarnacion",
-      "cliente": "jacques",
-      "pais": "Francia",
-      "conductor": "Ivo Zanone",
-      "pago": 120,
-      "sena": 50,
-      "restante": 36,
-      "choferCost": 0,
-      "neto": 0,
-      "fechaReserva": "",
-      "fechaSalida": "28/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8234,11 +8204,11 @@
       "pago": 49,
       "sena": 0,
       "restante": 49,
-      "choferCost": 0,
-      "neto": 47.53,
+      "choferCost": 11.29,
+      "neto": 36.24,
       "fechaReserva": "24/12/26",
       "fechaSalida": "27/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8249,11 +8219,11 @@
       "pago": 131,
       "sena": 131,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 127.07,
+      "choferCost": 11.29,
+      "neto": 115.78,
       "fechaReserva": "26/12/26",
       "fechaSalida": "28/12/26",
-      "estado": "sinCosto"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8263,11 +8233,26 @@
       "conductor": "Dario Centurion",
       "pago": 691,
       "sena": 176,
-      "restante": 0,
-      "choferCost": 0,
-      "neto": 670.27,
+      "restante": 515,
+      "choferCost": 516.13,
+      "neto": 154.14,
       "fechaReserva": "26/12/26",
       "fechaSalida": "29/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "ASU-FOZ",
+      "cliente": "phani",
+      "pais": "USA",
+      "conductor": "",
+      "pago": 697,
+      "sena": 209,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 676.09,
+      "fechaReserva": "28/12/26",
+      "fechaSalida": "30/12/26",
       "estado": "porRealizar"
     },
     {
@@ -8302,6 +8287,36 @@
     },
     {
       "mes": "Diciembre",
+      "route": "Airport of Asunción → Los Mburicao, near the US Embassy",
+      "cliente": "jeremy l",
+      "pais": "UK",
+      "conductor": "",
+      "pago": 49,
+      "sena": 49,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 47.53,
+      "fechaReserva": "28/12/26",
+      "fechaSalida": "31/12/26",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "FOZ-ASU",
+      "cliente": "bruce hollands",
+      "pais": "",
+      "conductor": "",
+      "pago": 497,
+      "sena": 497,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 482.09,
+      "fechaReserva": "28/12/26",
+      "fechaSalida": "10/01/27",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
       "route": "AERO-ASU",
       "cliente": "chad",
       "pais": "USA",
@@ -8318,7 +8333,7 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-28": 1,
+      "2026-12-28": 10,
       "2026-12-27": 7,
       "2026-12-26": 12,
       "2026-12-25": 9,
@@ -8380,6 +8395,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
+      "2026-12-28": 3,
       "2026-12-27": 5,
       "2026-12-26": 3,
       "2026-12-25": 3,
@@ -8409,7 +8425,7 @@
     },
     "ventas": {
       "2026-12-31": 2,
-      "2026-12-28": 1,
+      "2026-12-28": 4,
       "2025-12-22": 1,
       "2025-12-29": 1,
       "2026-12-02": 1,
@@ -8779,7 +8795,7 @@
       "2026-12-25": 1.39,
       "2026-12-26": 1.51,
       "2026-12-27": 0.41,
-      "2026-12-28": 0
+      "2026-12-28": 0.05
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8895,7 +8911,7 @@
   "resenas": {
     "count": 112,
     "rating": 5,
-    "actualizado": "2026-12-27T23:10:02.293Z",
+    "actualizado": "2026-12-28T20:10:08.838Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -9401,6 +9417,11 @@
         "fecha": "2026-12-27",
         "count": 112,
         "rating": 5
+      },
+      {
+        "fecha": "2026-12-28",
+        "count": 112,
+        "rating": 5
       }
     ],
     "ultimas": [
@@ -9573,10 +9594,10 @@
       "2026-12-24": 14,
       "2026-12-25": 11,
       "2026-12-26": 7,
-      "2026-12-28": 2
+      "2026-12-28": 15
     },
     "monthly": {
-      "Diciembre": 458,
+      "Diciembre": 471,
       "Noviembre": 566,
       "Octubre": 510,
       "Septiembre": 213,
