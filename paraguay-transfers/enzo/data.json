@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-27T10:21:31.975Z",
- "hoy": "2026-12-27",
+ "generated": "2026-12-28T10:22:00.344Z",
+ "hoy": "2026-12-28",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
   "desde": "2026-10",
@@ -49,10 +49,10 @@
    "mes": "2026-12",
    "enCurso": true,
    "diasMes": 31,
-   "diasPasados": 27,
+   "diasPasados": 28,
    "ventas": 13,
    "facturacion": 2912.45,
-   "proyeccion": 3343.92,
+   "proyeccion": 3224.5,
    "base": 58.25,
    "escalon": null,
    "bonoEscalon": 0,
@@ -989,10 +989,22 @@
  ],
  "liquidaciones": [
   {
+   "desde": "2026-12-28",
+   "hasta": "2027-01-10",
+   "corte": false,
+   "cerrada": false,
+   "pagada": false,
+   "ventas": 0,
+   "facturacion": 0,
+   "comision": 0,
+   "pendienteCobro": 0,
+   "detalle": []
+  },
+  {
    "desde": "2026-12-14",
    "hasta": "2026-12-27",
    "corte": false,
-   "cerrada": false,
+   "cerrada": true,
    "pagada": false,
    "ventas": 8,
    "facturacion": 2057.45,
