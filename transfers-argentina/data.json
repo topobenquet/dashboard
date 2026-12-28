@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:31:04.807Z",
+ "generated": "2026-12-28T22:03:38.426Z",
  "lastSyncLabel": "28 Dic 2026",
  "hoy": "2026-12-28",
  "desde": "2026-08",
@@ -94,13 +94,13 @@
    "mes": "Diciembre",
    "anio": 2026,
    "label": "Diciembre 2026",
-   "leads": 468,
-   "leadsAr": 261,
+   "leads": 471,
+   "leadsAr": 263,
    "leadsSinTel": 10,
-   "reservas": 35,
+   "reservas": 36,
    "ventasAr": 3,
-   "ventasExt": 32,
-   "revenue": 15405.03,
+   "ventasExt": 33,
+   "revenue": 15584.03,
    "viajesRealizados": 23,
    "revenueRealizado": 7166.6,
    "chofer": 4210.64,
@@ -112,11 +112,11 @@
   }
  ],
  "porRealizar": {
-  "viajes": 25,
-  "usd": 11267.43,
+  "viajes": 26,
+  "usd": 11446.43,
   "reservadosEsteMes": {
-   "viajes": 22,
-   "usd": 10200.43
+   "viajes": 23,
+   "usd": 10379.43
   }
  },
  "daily": {
@@ -148,7 +148,7 @@
    "2026-12-24": 14,
    "2026-12-25": 11,
    "2026-12-26": 7,
-   "2026-12-28": 12
+   "2026-12-28": 15
   },
   "leadsAr": {
    "2026-12-14": 11,
@@ -178,7 +178,7 @@
    "2026-12-25": 5,
    "2026-12-26": 5,
    "2026-12-27": 9,
-   "2026-12-28": 7
+   "2026-12-28": 9
   },
   "leadsPrev": {
    "2026-11-02": 35,
@@ -226,7 +226,7 @@
    "2026-12-25": 1,
    "2026-12-24": 3,
    "2026-12-26": 1,
-   "2026-12-28": 2,
+   "2026-12-28": 3,
    "2026-12-23": 3,
    "2026-12-16": 1,
    "2026-12-19": 1,
@@ -1194,6 +1194,21 @@
    "fechaReserva": "04/12/26",
    "fechaSalida": "20/02/27",
    "hora": "07:15",
+   "estado": "porRealizar"
+  },
+  {
+   "cliente": "Madeline Rushing",
+   "pais": "USA",
+   "route": "Mendoza → Termas de Cacheuta → Mendoza",
+   "conductor": "",
+   "pago": 179,
+   "sena": 54,
+   "restante": 125,
+   "choferCost": 0,
+   "neto": 173.63,
+   "fechaReserva": "28/12/26",
+   "fechaSalida": "02/03/27",
+   "hora": "",
    "estado": "porRealizar"
   },
   {
