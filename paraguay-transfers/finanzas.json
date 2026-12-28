@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T18:31:24.508Z",
+ "generated": "2026-12-28T20:31:16.615Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 1158.39,
-  "stripePendiente": 4031.6,
+  "stripeDisponible": 496.39,
+  "stripePendiente": 4739.17,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -340,17 +340,33 @@
   },
   {
    "fecha": "2026-12-28",
-   "in": 49,
-   "out": 0,
-   "n": 1,
+   "in": 755,
+   "out": 952.24,
+   "n": 8,
    "porFuente": {
-    "Stripe": 49
+    "Stripe": 755,
+    "WhatsApp · Pagos": -938.76,
+    "WhatsApp · Luis": -13.48
    },
-   "neto": 49,
-   "acum": 2087.93
+   "neto": -197.24,
+   "acum": 1841.69
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-28",
+   "t": "in",
+   "usd": 209,
+   "fuente": "Stripe",
+   "det": "Phaneendra Patury"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "in",
+   "usd": 497,
+   "fuente": "Stripe",
+   "det": "bruce hollands"
+  },
   {
    "d": "2026-12-28",
    "t": "in",
@@ -1640,6 +1656,76 @@
    }
   },
   {
+   "d": "2026-12-28",
+   "t": "out",
+   "usd": 99.68,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Luis: pago mantenimiento H1",
+   "gs": 625000,
+   "rub": {
+    "chofer": 99.68,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-28",
+   "t": "out",
+   "usd": 113.4,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Osmar: Resumen de pago/transferencias – Ivo Zanone",
+   "gs": 711000,
+   "rub": {
+    "chofer": 113.4,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-28",
+   "t": "out",
+   "usd": 215.31,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Fatima: Pago antonio por traslado de Laura cubilla 26,27 y 28 de diciembre",
+   "gs": 1350000,
+   "rub": {
+    "chofer": 215.31,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-28",
+   "t": "out",
+   "usd": 13.48,
+   "fuente": "WhatsApp · Luis",
+   "det": "Luis: devolución cambio de repuesto h1",
+   "gs": 84500,
+   "rub": {
+    "chofer": 13.48,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-28",
+   "t": "out",
+   "usd": 510.37,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Ruben: pago a ruben por sprinter desde ayolas",
+   "gs": 3200000,
+   "rub": {
+    "chofer": 510.37,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1902,25 +1988,25 @@
   {
    "mes": "2026-12",
    "mesLabel": "Diciembre",
-   "traslados": 62,
+   "traslados": 61,
    "ingresos": {
-    "planilla": 25689.79,
+    "planilla": 26423.79,
     "alohaSinFila": 0,
-    "total": 25689.79
+    "total": 26423.79
    },
    "directos": {
-    "chofer": 10869.03,
+    "chofer": 12678.71,
     "combustible": 0,
     "peajes": 43.87,
     "viaticos": 33.55,
     "otros": 0,
-    "total": 10946.45
+    "total": 12756.13
    },
-   "margenBruto": 14743.34,
+   "margenBruto": 13667.66,
    "cobro": {
-    "stripe": 453.78,
+    "stripe": 474.85,
     "aloha": null,
-    "total": 453.78
+    "total": 474.85
    },
    "estructura": {
     "seguro": 99.08,
@@ -1930,12 +2016,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 192.42,
+    "google": 192.48,
     "meta": 0,
-    "total": 192.42
+    "total": 192.48
    },
    "impuestos": null,
-   "resultado": 13998.06,
+   "resultado": 12901.25,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -1946,10 +2032,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 51,
-   "bruto": 10427.22,
-   "comision": 453.78,
-   "pct": 4.35,
+   "cobros": 53,
+   "bruto": 11133.22,
+   "comision": 474.85,
+   "pct": 4.27,
    "nota": "medido cobro por cobro"
   },
   {
