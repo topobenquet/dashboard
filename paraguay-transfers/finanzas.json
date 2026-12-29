@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T16:30:55.077Z",
+ "generated": "2026-12-29T18:31:21.740Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 1863.88,
-  "stripePendiente": 5749.51,
+  "stripePendiente": 6439.29,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -357,13 +357,15 @@
   {
    "fecha": "2026-12-29",
    "in": 2210,
-   "out": 0,
-   "n": 3,
+   "out": 219.77,
+   "n": 5,
    "porFuente": {
-    "Stripe": 2210
+    "Stripe": 2210,
+    "WhatsApp · Alfredo": -148.64,
+    "WhatsApp · Gustavo": -71.13
    },
-   "neto": 2210,
-   "acum": 10375.72
+   "neto": 1990.23,
+   "acum": 10155.95
   }
  ],
  "movimientos": [
@@ -1765,6 +1767,34 @@
     "comb": 0,
     "peajes": 0,
     "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-29",
+   "t": "out",
+   "usd": 148.64,
+   "fuente": "WhatsApp · Alfredo",
+   "det": "Alfredo: peaje 136.000 · peaje ajuste 136.000",
+   "gs": 932000,
+   "rub": {
+    "chofer": 0,
+    "comb": 0,
+    "peajes": 148.64,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-29",
+   "t": "out",
+   "usd": 71.13,
+   "fuente": "WhatsApp · Gustavo",
+   "det": "Gustavo: gs Viatico por dos dias 160.000 · gs peaje 136.000 · gs Estacionamiento cataratas",
+   "gs": 446000,
+   "rub": {
+    "chofer": 23.92,
+    "comb": 0,
+    "peajes": 21.69,
+    "otros": 25.52
    }
   },
   {
