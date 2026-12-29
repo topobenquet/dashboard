@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:31:21.740Z",
+ "generated": "2026-12-29T20:31:30.232Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 1863.88,
-  "stripePendiente": 6439.29,
+  "stripePendiente": 6534.15,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -356,19 +356,26 @@
   },
   {
    "fecha": "2026-12-29",
-   "in": 2210,
+   "in": 2308,
    "out": 219.77,
-   "n": 5,
+   "n": 6,
    "porFuente": {
-    "Stripe": 2210,
+    "Stripe": 2308,
     "WhatsApp · Alfredo": -148.64,
     "WhatsApp · Gustavo": -71.13
    },
-   "neto": 1990.23,
-   "acum": 10155.95
+   "neto": 2088.23,
+   "acum": 10253.95
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-29",
+   "t": "in",
+   "usd": 98,
+   "fuente": "Stripe",
+   "det": "Phaneendra Patury"
+  },
   {
    "d": "2026-12-29",
    "t": "in",
@@ -2093,16 +2100,16 @@
    "directos": {
     "chofer": 12678.71,
     "combustible": 0,
-    "peajes": 43.87,
-    "viaticos": 33.55,
+    "peajes": 65.81,
+    "viaticos": 46.45,
     "otros": 0,
-    "total": 12756.13
+    "total": 12790.97
    },
-   "margenBruto": 13667.66,
+   "margenBruto": 13632.82,
    "cobro": {
-    "stripe": 495.5,
+    "stripe": 498.64,
     "aloha": null,
-    "total": 495.5
+    "total": 498.64
    },
    "estructura": {
     "seguro": 99.08,
@@ -2117,7 +2124,7 @@
     "total": 192.48
    },
    "impuestos": null,
-   "resultado": 12880.6,
+   "resultado": 12842.62,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -2128,9 +2135,9 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 56,
-   "bruto": 13343.22,
-   "comision": 495.5,
+   "cobros": 57,
+   "bruto": 13441.22,
+   "comision": 498.64,
    "pct": 3.71,
    "nota": "medido cobro por cobro"
   },
