@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T12:31:16.541Z",
+ "generated": "2026-12-29T14:31:18.956Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -239,14 +239,15 @@
   },
   {
    "fecha": "2026-12-19",
-   "in": 46,
+   "in": 1476.37,
    "out": 0,
-   "n": 2,
+   "n": 3,
    "porFuente": {
-    "Stripe": 46
+    "Stripe": 46,
+    "Transferencia": 1430.37
    },
-   "neto": 46,
-   "acum": 667.42
+   "neto": 1476.37,
+   "acum": 2097.79
   },
   {
    "fecha": "2026-12-20",
@@ -259,7 +260,7 @@
     "Transferencia": 318.98
    },
    "neto": 223.99,
-   "acum": 891.41
+   "acum": 2321.78
   },
   {
    "fecha": "2026-12-21",
@@ -271,7 +272,7 @@
     "Transferencia": 140.35
    },
    "neto": 1351.35,
-   "acum": 2242.76
+   "acum": 3673.13
   },
   {
    "fecha": "2026-12-22",
@@ -282,7 +283,7 @@
     "WhatsApp · Pagos": -646.17
    },
    "neto": -646.17,
-   "acum": 1596.59
+   "acum": 3026.96
   },
   {
    "fecha": "2026-12-23",
@@ -296,20 +297,21 @@
     "WhatsApp · Pagos": -20.73
    },
    "neto": -266.58,
-   "acum": 1330.01
+   "acum": 2760.38
   },
   {
    "fecha": "2026-12-24",
-   "in": 695.56,
+   "in": 5074.22,
    "out": 199.37,
-   "n": 7,
+   "n": 9,
    "porFuente": {
     "Stripe": 695.56,
     "WhatsApp · Alfredo": -47.85,
-    "WhatsApp · Pagos": -151.52
+    "WhatsApp · Pagos": -151.52,
+    "Transferencia": 4378.66
    },
-   "neto": 496.19,
-   "acum": 1826.2
+   "neto": 4874.85,
+   "acum": 7635.23
   },
   {
    "fecha": "2026-12-25",
@@ -321,7 +323,7 @@
     "WhatsApp · Pagos": -1099.84
    },
    "neto": -957.22,
-   "acum": 868.98
+   "acum": 6678.01
   },
   {
    "fecha": "2026-12-26",
@@ -336,7 +338,7 @@
     "WhatsApp · Gustavo": -127.59
    },
    "neto": 1169.95,
-   "acum": 2038.93
+   "acum": 7847.96
   },
   {
    "fecha": "2026-12-28",
@@ -350,7 +352,7 @@
     "WhatsApp · Luis": -13.48
    },
    "neto": 317.76,
-   "acum": 2356.69
+   "acum": 8165.72
   },
   {
    "fecha": "2026-12-29",
@@ -361,7 +363,7 @@
     "Stripe": 622
    },
    "neto": 622,
-   "acum": 2978.69
+   "acum": 8787.72
   }
  ],
  "movimientos": [
@@ -1837,6 +1839,30 @@
    "fuente": "Transferencia",
    "det": "NOELIA MEDINA ROA (comprobante en GHL)",
    "gs": 880000
+  },
+  {
+   "d": "2026-12-24",
+   "t": "in",
+   "usd": 2189.33,
+   "fuente": "Transferencia",
+   "det": "TERPORT S.A. (comprobante en GHL)",
+   "gs": 13727127
+  },
+  {
+   "d": "2026-12-24",
+   "t": "in",
+   "usd": 2189.33,
+   "fuente": "Transferencia",
+   "det": "TERMINALES PORTUARIAS S.A. (comprobante en GHL)",
+   "gs": 13727127
+  },
+  {
+   "d": "2026-12-19",
+   "t": "in",
+   "usd": 1430.37,
+   "fuente": "Transferencia",
+   "det": "TERMINALES PORTUARIAS S.A. (comprobante en GHL)",
+   "gs": 8968390
   }
  ],
  "pnl": [
