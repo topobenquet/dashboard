@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:20:08.972Z",
+ "generated": "2026-12-29T12:31:16.541Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 1863.88,
-  "stripePendiente": 3601.75,
+  "stripePendiente": 4203.1,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -351,9 +351,34 @@
    },
    "neto": 317.76,
    "acum": 2356.69
+  },
+  {
+   "fecha": "2026-12-29",
+   "in": 622,
+   "out": 0,
+   "n": 2,
+   "porFuente": {
+    "Stripe": 622
+   },
+   "neto": 622,
+   "acum": 2978.69
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-29",
+   "t": "in",
+   "usd": 488,
+   "fuente": "Stripe",
+   "det": "Phaneendra Patury"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "in",
+   "usd": 134,
+   "fuente": "Stripe",
+   "det": "Campo Gomez Maria T."
+  },
   {
    "d": "2026-12-28",
    "t": "in",
@@ -2012,9 +2037,9 @@
    },
    "margenBruto": 13667.66,
    "cobro": {
-    "stripe": 474.85,
+    "stripe": 495.5,
     "aloha": null,
-    "total": 474.85
+    "total": 495.5
    },
    "estructura": {
     "seguro": 99.08,
@@ -2029,7 +2054,7 @@
     "total": 192.48
    },
    "impuestos": null,
-   "resultado": 12901.25,
+   "resultado": 12880.6,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -2040,10 +2065,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 53,
-   "bruto": 11133.22,
-   "comision": 474.85,
-   "pct": 4.27,
+   "cobros": 55,
+   "bruto": 11755.22,
+   "comision": 495.5,
+   "pct": 4.22,
    "nota": "medido cobro por cobro"
   },
   {
