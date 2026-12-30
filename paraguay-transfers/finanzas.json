@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:20:12.902Z",
+ "generated": "2026-12-30T14:31:53.642Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 5465.63,
-  "stripePendiente": 3694.03,
+  "stripePendiente": 4277.04,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -369,14 +369,15 @@
   },
   {
    "fecha": "2026-12-30",
-   "in": 797,
+   "in": 1020.29,
    "out": 0,
-   "n": 1,
+   "n": 2,
    "porFuente": {
-    "Stripe": 797
+    "Stripe": 797,
+    "Transferencia": 223.29
    },
-   "neto": 797,
-   "acum": 11050.95
+   "neto": 1020.29,
+   "acum": 11274.24
   }
  ],
  "movimientos": [
@@ -1847,6 +1848,14 @@
    "gs": 989000
   },
   {
+   "d": "2026-12-30",
+   "t": "in",
+   "usd": 223.29,
+   "fuente": "Transferencia",
+   "det": "cliente (comprobante en Pagos)",
+   "gs": 1400000
+  },
+  {
    "d": "2026-12-08",
    "t": "in",
    "usd": 138.76,
@@ -2137,12 +2146,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 192.59,
+    "google": 193.65,
     "meta": 0,
-    "total": 192.59
+    "total": 193.65
    },
    "impuestos": null,
-   "resultado": 13004.14,
+   "resultado": 13003.08,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
