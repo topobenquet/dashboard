@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T23:10:02.966Z",
+ "generated": "2026-12-30T11:10:07.552Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -92,13 +92,13 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 15,
-   "conFoto": 15
+   "lecturas": 16,
+   "conFoto": 16
   },
   {
    "chofer": "Gustavo",
-   "lecturas": 8,
-   "conFoto": 7
+   "lecturas": 9,
+   "conFoto": 8
   }
  ],
  "viajes": [
@@ -3051,6 +3051,20 @@
   }
  ],
  "alertas": [
+  {
+   "key": "salto:ACAA146D7A05288F40AF58181DB39AB7",
+   "nivel": "juan",
+   "texto": "H1: el km 106.321 (Gustavo, 30/12) no encaja con los de antes y después. ¿Error de tipeo?",
+   "ts": 1798605094,
+   "fecha": "2026-12-30"
+  },
+  {
+   "key": "salto:ACFB3408B01944FC5F2AB1C9F5D82624",
+   "nivel": "juan",
+   "texto": "H1: el km 42.280 (Alfredo, 29/12) no encaja con los de antes y después. ¿Error de tipeo?",
+   "ts": 1798592752,
+   "fecha": "2026-12-29"
+  },
   {
    "key": "desvio:H1:105469",
    "nivel": "juan",
