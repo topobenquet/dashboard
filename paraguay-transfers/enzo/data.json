@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:30:02.752Z",
+ "generated": "2026-12-30T22:02:17.371Z",
  "hoy": "2026-12-30",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -51,24 +51,24 @@
    "diasMes": 31,
    "diasPasados": 30,
    "ventas": 14,
-   "facturacion": 2912.45,
-   "proyeccion": 3009.53,
-   "base": 58.25,
+   "facturacion": 3709.45,
+   "proyeccion": 3833.1,
+   "base": 74.19,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 15087.55,
+    "falta": 14290.55,
     "bono": 100
    },
-   "ticketsAltos": 3,
-   "bonoTicket": 30,
-   "margen": 0.3617,
-   "margenOk": true,
+   "ticketsAltos": 4,
+   "bonoTicket": 40,
+   "margen": 0.3265,
+   "margenOk": false,
    "sinCostos": 1,
    "bonoAplica": true,
-   "bonoTotal": 30,
-   "total": 88.25,
+   "bonoTotal": 0,
+   "total": 74.19,
    "pendienteCobro": 0,
    "semanas": [
     {
@@ -89,19 +89,19 @@
     },
     {
      "lunes": "2026-12-28",
-     "monto": 0
+     "monto": 797
     }
    ],
    "detalle": [
     {
      "reserva": "2026-12-30",
-     "salida": null,
+     "salida": "2026-12-31",
      "cliente": "סידור",
      "ruta": "Reconquista → Asunción",
      "tipo": "Traslado",
-     "monto": 0,
-     "margen": null,
-     "alto": false,
+     "monto": 797,
+     "margen": 0.2,
+     "alto": true,
      "saldo": 0
     },
     {
@@ -1010,18 +1010,18 @@
    "cerrada": false,
    "pagada": false,
    "ventas": 1,
-   "facturacion": 0,
-   "comision": 0,
+   "facturacion": 797,
+   "comision": 15.94,
    "pendienteCobro": 0,
    "detalle": [
     {
      "reserva": "2026-12-30",
-     "salida": null,
+     "salida": "2026-12-31",
      "cliente": "סידור",
      "ruta": "Reconquista → Asunción",
      "tipo": "Traslado",
-     "monto": 0,
-     "comision": 0,
+     "monto": 797,
+     "comision": 15.94,
      "saldo": 0
     }
    ]
