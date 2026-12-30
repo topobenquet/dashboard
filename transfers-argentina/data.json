@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:31:08.685Z",
+ "generated": "2026-12-30T22:02:27.089Z",
  "lastSyncLabel": "30 Dic 2026",
  "hoy": "2026-12-30",
  "desde": "2026-08",
@@ -97,17 +97,17 @@
    "leads": 502,
    "leadsAr": 277,
    "leadsSinTel": 10,
-   "reservas": 40,
+   "reservas": 41,
    "ventasAr": 4,
-   "ventasExt": 36,
-   "revenue": 16951.35,
+   "ventasExt": 37,
+   "revenue": 17268.35,
    "viajesRealizados": 25,
    "revenueRealizado": 7973.6,
    "chofer": 4749.53,
    "ganancia": 2936.02,
    "sinCosto": {
-    "viajes": 2,
-    "usd": 90
+    "viajes": 3,
+    "usd": 407
    }
   }
  ],
@@ -231,8 +231,8 @@
    "2026-12-24": 3,
    "2026-12-26": 1,
    "2026-12-29": 2,
+   "2026-12-30": 2,
    "2026-12-28": 4,
-   "2026-12-30": 1,
    "2026-12-23": 3,
    "2026-12-16": 1,
    "2026-12-19": 1,
@@ -254,7 +254,7 @@
  },
  "leadsFuente": {
   "ghlHasta": "2026-09-15",
-  "ok": true
+  "ok": false
  },
  "trips": [
   {
@@ -961,6 +961,21 @@
    "fechaSalida": "30/12/26",
    "hora": "13:25",
    "estado": "realizado"
+  },
+  {
+   "cliente": "Shelley Wald",
+   "pais": "USA",
+   "route": "Puerto Valle Hotel, Esteros del Iberá → Awa Resort Hotel, Encarnación",
+   "conductor": "",
+   "pago": 317,
+   "sena": 68,
+   "restante": 249,
+   "choferCost": 0,
+   "neto": 307.49,
+   "fechaReserva": "30/12/26",
+   "fechaSalida": "30/12/26",
+   "hora": "",
+   "estado": "sinCosto"
   },
   {
    "cliente": "Virginia Wladecki",
