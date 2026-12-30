@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:31:53.642Z",
+ "generated": "2026-12-30T18:31:53.068Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 5465.63,
-  "stripePendiente": 4277.04,
+  "stripePendiente": 4892.17,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -369,15 +369,16 @@
   },
   {
    "fecha": "2026-12-30",
-   "in": 1020.29,
-   "out": 0,
-   "n": 2,
+   "in": 3093.66,
+   "out": 79.74,
+   "n": 4,
    "porFuente": {
     "Stripe": 797,
-    "Transferencia": 223.29
+    "WhatsApp · Gustavo": -79.74,
+    "Transferencia": 2296.66
    },
-   "neto": 1020.29,
-   "acum": 11274.24
+   "neto": 3013.92,
+   "acum": 13267.87
   }
  ],
  "movimientos": [
@@ -1824,6 +1825,20 @@
    }
   },
   {
+   "d": "2026-12-30",
+   "t": "out",
+   "usd": 79.74,
+   "fuente": "WhatsApp · Gustavo",
+   "det": "Gustavo: pago combustible h1",
+   "gs": 500000,
+   "rub": {
+    "chofer": 0,
+    "comb": 79.74,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1854,6 +1869,14 @@
    "fuente": "Transferencia",
    "det": "cliente (comprobante en Pagos)",
    "gs": 1400000
+  },
+  {
+   "d": "2026-12-30",
+   "t": "in",
+   "usd": 2073.37,
+   "fuente": "Transferencia",
+   "det": "cliente (comprobante en Pagos)",
+   "gs": 13000000
   },
   {
    "d": "2026-12-08",
