@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T22:01:01.377Z",
-  "lastSyncLabel": "29 Dic 2026",
+  "generated": "2026-12-30T10:21:31.164Z",
+  "lastSyncLabel": "30 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
     {
@@ -316,31 +316,31 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 341,
-      "reservas": 34,
-      "revenue": 23126.44,
+      "leads": 344,
+      "reservas": 35,
+      "revenue": 23923.44,
       "chofer": 12219.04,
       "comb": 0,
       "peajes": 65.82,
-      "comision": 595.47,
+      "comision": 601.38,
       "reembolsos": 0,
       "otros": 0,
       "gAds": 193,
       "meta": 0,
-      "costoSheet": 13353.59,
-      "gananciaSheet": 12877.72,
-      "leadsPy": 149,
+      "costoSheet": 13359.5,
+      "gananciaSheet": 13068.7,
+      "leadsPy": 150,
       "ventasPy": 8,
-      "ventasExt": 25,
+      "ventasExt": 26,
       "ventasSinCruce": 1,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 49,
-      "revenueRealizado": 20514.95,
-      "netoRealizado": 8029.38,
-      "ganancia": 7836.38,
+      "viajesRealizados": 50,
+      "revenueRealizado": 21899.95,
+      "netoRealizado": 9176.7,
+      "ganancia": 8983.7,
       "sinCosto": {
-        "viajes": 5,
-        "usd": 869
+        "viajes": 6,
+        "usd": 1566
       }
     }
   ],
@@ -424,19 +424,19 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 192.65,
-      "clicks": 133,
-      "impr": 12897,
+      "spend": 192.59,
+      "clicks": 132,
+      "impr": 13139,
       "conv": 17
     }
   ],
-  "hoy": "2026-12-29",
+  "hoy": "2026-12-30",
   "porRealizar": {
-    "viajes": 17,
-    "usd": 9915,
+    "viajes": 15,
+    "usd": 8030,
     "reservadosEsteMes": {
-      "viajes": 5,
-      "usd": 1772
+      "viajes": 4,
+      "usd": 1075
     }
   },
   "trips": [
@@ -932,6 +932,21 @@
       "choferCost": 0,
       "neto": 66.93,
       "fechaReserva": "24/11/26",
+      "fechaSalida": "",
+      "estado": "sinFecha"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Reconquista → Asunción",
+      "cliente": "סידור תהילת נשים",
+      "pais": "Israel",
+      "conductor": "",
+      "pago": 0,
+      "sena": 0,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 0,
+      "fechaReserva": "30/12/26",
       "fechaSalida": "",
       "estado": "sinFecha"
     },
@@ -6731,14 +6746,14 @@
       "cliente": "carlos fernando gonzalez",
       "pais": "Paraguay",
       "conductor": "Gustavo Pereira",
-      "pago": 1188,
-      "sena": 1188,
+      "pago": 1385,
+      "sena": 416,
       "restante": 0,
       "choferCost": 161.29,
-      "neto": 956.23,
+      "neto": 1147.32,
       "fechaReserva": "19/10/26",
       "fechaSalida": "30/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Octubre",
@@ -8253,7 +8268,7 @@
       "neto": 641.25,
       "fechaReserva": "28/12/26",
       "fechaSalida": "30/12/26",
-      "estado": "porRealizar"
+      "estado": "sinCosto"
     },
     {
       "mes": "Diciembre",
@@ -8348,7 +8363,8 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-29": 11,
+      "2026-12-30": 2,
+      "2026-12-29": 12,
       "2026-12-28": 13,
       "2026-12-27": 7,
       "2026-12-26": 12,
@@ -8411,7 +8427,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
-      "2026-12-29": 4,
+      "2026-12-29": 5,
       "2026-12-28": 4,
       "2026-12-27": 5,
       "2026-12-26": 3,
@@ -8462,7 +8478,8 @@
       "2026-12-25": 2,
       "2026-12-26": 2,
       "2026-12-29": 1,
-      "2026-12-21": 1
+      "2026-12-21": 1,
+      "2026-12-30": 1
     },
     "gads": {
       "2026-01-01": 19.99,
@@ -8813,8 +8830,9 @@
       "2026-12-25": 1.39,
       "2026-12-26": 1.51,
       "2026-12-27": 0.41,
-      "2026-12-28": 0.05,
-      "2026-12-29": 0.17
+      "2026-12-28": 0,
+      "2026-12-29": 0.17,
+      "2026-12-30": 0
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8930,7 +8948,7 @@
   "resenas": {
     "count": 113,
     "rating": 5,
-    "actualizado": "2026-12-29T20:10:02.182Z",
+    "actualizado": "2026-12-29T23:10:02.368Z",
     "historia": [
       {
         "fecha": "2026-09-18",

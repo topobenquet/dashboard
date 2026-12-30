@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-30T00:31:30.118Z",
+ "generated": "2026-12-30T10:20:12.902Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
  "mesLabel": "Diciembre 2026",
  "saldos": {
-  "fecha": "2026-12-29",
+  "fecha": "2026-12-30",
   "itauGs": 43605,
   "uenoGs": 4673836,
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 5465.63,
-  "stripePendiente": 2932.4,
+  "stripePendiente": 3694.03,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -366,9 +366,27 @@
    },
    "neto": 2088.23,
    "acum": 10253.95
+  },
+  {
+   "fecha": "2026-12-30",
+   "in": 797,
+   "out": 0,
+   "n": 1,
+   "porFuente": {
+    "Stripe": 797
+   },
+   "neto": 797,
+   "acum": 11050.95
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-30",
+   "t": "in",
+   "usd": 797,
+   "fuente": "Stripe",
+   "det": "Moshe Haizler"
+  },
   {
    "d": "2026-12-29",
    "t": "in",
@@ -2093,9 +2111,9 @@
    "mesLabel": "Diciembre",
    "traslados": 61,
    "ingresos": {
-    "planilla": 26423.79,
+    "planilla": 26620.79,
     "alohaSinFila": 0,
-    "total": 26423.79
+    "total": 26620.79
    },
    "directos": {
     "chofer": 12678.71,
@@ -2105,11 +2123,11 @@
     "otros": 0,
     "total": 12790.97
    },
-   "margenBruto": 13632.82,
+   "margenBruto": 13829.82,
    "cobro": {
-    "stripe": 498.64,
+    "stripe": 534.01,
     "aloha": null,
-    "total": 498.64
+    "total": 534.01
    },
    "estructura": {
     "seguro": 99.08,
@@ -2119,12 +2137,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 192.65,
+    "google": 192.59,
     "meta": 0,
-    "total": 192.65
+    "total": 192.59
    },
    "impuestos": null,
-   "resultado": 12842.45,
+   "resultado": 13004.14,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -2135,10 +2153,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 57,
-   "bruto": 13441.22,
-   "comision": 498.64,
-   "pct": 3.71,
+   "cobros": 58,
+   "bruto": 14238.22,
+   "comision": 534.01,
+   "pct": 3.75,
    "nota": "medido cobro por cobro"
   },
   {
