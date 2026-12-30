@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T12:30:03.597Z",
- "hoy": "2026-12-29",
+ "generated": "2026-12-30T10:22:12.708Z",
+ "hoy": "2026-12-30",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
   "desde": "2026-10",
@@ -49,10 +49,10 @@
    "mes": "2026-12",
    "enCurso": true,
    "diasMes": 31,
-   "diasPasados": 29,
-   "ventas": 13,
+   "diasPasados": 30,
+   "ventas": 14,
    "facturacion": 2912.45,
-   "proyeccion": 3113.31,
+   "proyeccion": 3009.53,
    "base": 58.25,
    "escalon": null,
    "bonoEscalon": 0,
@@ -86,9 +86,24 @@
     {
      "lunes": "2026-12-21",
      "monto": 706.42
+    },
+    {
+     "lunes": "2026-12-28",
+     "monto": 0
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-30",
+     "salida": null,
+     "cliente": "סידור",
+     "ruta": "Reconquista → Asunción",
+     "tipo": "Traslado",
+     "monto": 0,
+     "margen": null,
+     "alto": false,
+     "saldo": 0
+    },
     {
      "reserva": "2026-12-25",
      "salida": "2026-12-26",
@@ -528,25 +543,25 @@
    "diasMes": 31,
    "diasPasados": 31,
    "ventas": 38,
-   "facturacion": 13544.05,
-   "proyeccion": 13544.05,
-   "base": 270.88,
+   "facturacion": 13741.05,
+   "proyeccion": 13741.05,
+   "base": 274.82,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 4455.95,
+    "falta": 4258.95,
     "bono": 100
    },
    "ticketsAltos": 16,
    "bonoTicket": 160,
-   "margen": 0.5202,
+   "margen": 0.5299,
    "margenOk": true,
    "sinCostos": 18,
    "bonoAplica": false,
    "bonoTotal": 160,
-   "total": 270.88,
-   "pendienteCobro": 37,
+   "total": 274.82,
+   "pendienteCobro": 1006,
    "semanas": [
     {
      "lunes": "2026-10-05",
@@ -558,7 +573,7 @@
     },
     {
      "lunes": "2026-10-19",
-     "monto": 4548.05
+     "monto": 4745.05
     },
     {
      "lunes": "2026-10-26",
@@ -737,10 +752,10 @@
      "cliente": "carlos",
      "ruta": "ASU-FOZ",
      "tipo": "Traslado",
-     "monto": 1188,
-     "margen": 0.8,
+     "monto": 1385,
+     "margen": 0.83,
      "alto": true,
-     "saldo": 0
+     "saldo": 969
     },
     {
      "reserva": "2026-10-16",
@@ -994,11 +1009,22 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 0,
+   "ventas": 1,
    "facturacion": 0,
    "comision": 0,
    "pendienteCobro": 0,
-   "detalle": []
+   "detalle": [
+    {
+     "reserva": "2026-12-30",
+     "salida": null,
+     "cliente": "סידור",
+     "ruta": "Reconquista → Asunción",
+     "tipo": "Traslado",
+     "monto": 0,
+     "comision": 0,
+     "saldo": 0
+    }
+   ]
   },
   {
    "desde": "2026-12-14",
