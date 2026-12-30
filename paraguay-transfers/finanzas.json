@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:31:53.068Z",
+ "generated": "2026-12-30T20:31:23.194Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 5465.63,
-  "stripePendiente": 4892.17,
+  "stripeDisponible": 5327.63,
+  "stripePendiente": 4636.9,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -2148,14 +2148,14 @@
     "total": 26620.79
    },
    "directos": {
-    "chofer": 12678.71,
+    "chofer": 13027.1,
     "combustible": 0,
     "peajes": 65.81,
     "viaticos": 46.45,
     "otros": 0,
-    "total": 12790.97
+    "total": 13139.36
    },
-   "margenBruto": 13829.82,
+   "margenBruto": 13481.43,
    "cobro": {
     "stripe": 534.01,
     "aloha": null,
@@ -2174,7 +2174,7 @@
     "total": 193.65
    },
    "impuestos": null,
-   "resultado": 13003.08,
+   "resultado": 12654.69,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -2371,7 +2371,7 @@
   },
   {
    "nivel": "warn",
-   "texto": "$5,466 disponibles en Stripe sin girar."
+   "texto": "$5,328 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [
