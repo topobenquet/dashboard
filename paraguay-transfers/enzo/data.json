@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T10:22:12.708Z",
+ "generated": "2026-12-30T20:30:02.752Z",
  "hoy": "2026-12-30",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -267,9 +267,9 @@
    },
    "ticketsAltos": 12,
    "bonoTicket": 120,
-   "margen": 0.3997,
+   "margen": 0.4072,
    "margenOk": true,
-   "sinCostos": 2,
+   "sinCostos": 1,
    "bonoAplica": true,
    "bonoTotal": 120,
    "total": 316.94,
@@ -487,7 +487,7 @@
      "ruta": "Encarnacion-ASU",
      "tipo": "Traslado",
      "monto": 547,
-     "margen": null,
+     "margen": 0.53,
      "alto": true,
      "saldo": 347
     },
