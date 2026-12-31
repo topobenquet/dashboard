@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:31:15.831Z",
+ "generated": "2026-12-31T16:30:53.516Z",
  "lastSyncLabel": "31 Dic 2026",
  "hoy": "2026-12-31",
  "desde": "2026-08",
@@ -97,10 +97,10 @@
    "leads": 512,
    "leadsAr": 286,
    "leadsSinTel": 10,
-   "reservas": 38,
+   "reservas": 39,
    "ventasAr": 4,
-   "ventasExt": 34,
-   "revenue": 16544.35,
+   "ventasExt": 35,
+   "revenue": 16613.35,
    "viajesRealizados": 26,
    "revenueRealizado": 8422.6,
    "chofer": 5155.09,
@@ -112,11 +112,11 @@
   }
  ],
  "porRealizar": {
-  "viajes": 23,
-  "usd": 10711.59,
+  "viajes": 24,
+  "usd": 10780.59,
   "reservadosEsteMes": {
-   "viajes": 20,
-   "usd": 9644.59
+   "viajes": 21,
+   "usd": 9713.59
   }
  },
  "daily": {
@@ -235,6 +235,7 @@
    "2026-12-29": 1,
    "2026-12-28": 3,
    "2026-12-30": 1,
+   "2026-12-31": 1,
    "2026-12-23": 3,
    "2026-12-16": 1,
    "2026-12-19": 1,
@@ -256,7 +257,7 @@
  },
  "leadsFuente": {
   "ghlHasta": "2026-09-15",
-  "ok": true
+  "ok": false
  },
  "trips": [
   {
@@ -1008,6 +1009,21 @@
    "fechaSalida": "31/12/26",
    "hora": "cancelado",
    "estado": "sinCosto"
+  },
+  {
+   "cliente": "Yongbin Zhang",
+   "pais": "Nueva Zelanda",
+   "route": "Mg Design Hotel Boutique → Salta International Airport",
+   "conductor": "",
+   "pago": 69,
+   "sena": 69,
+   "restante": 0,
+   "choferCost": 0,
+   "neto": 66.93,
+   "fechaReserva": "31/12/26",
+   "fechaSalida": "01/01/27",
+   "hora": "05:00",
+   "estado": "porRealizar"
   },
   {
    "cliente": "Alison Kelly",
