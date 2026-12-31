@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T00:30:20.910Z",
- "lastSyncLabel": "30 Dic 2026",
- "hoy": "2026-12-30",
+ "generated": "2026-12-31T10:23:18.116Z",
+ "lastSyncLabel": "31 Dic 2026",
+ "hoy": "2026-12-31",
  "desde": "2026-08",
  "currentYm": "2026-12",
  "months": [
@@ -94,29 +94,29 @@
    "mes": "Diciembre",
    "anio": 2026,
    "label": "Diciembre 2026",
-   "leads": 505,
-   "leadsAr": 280,
+   "leads": 508,
+   "leadsAr": 283,
    "leadsSinTel": 10,
-   "reservas": 39,
+   "reservas": 38,
    "ventasAr": 4,
-   "ventasExt": 35,
+   "ventasExt": 34,
    "revenue": 16544.35,
-   "viajesRealizados": 25,
-   "revenueRealizado": 7973.6,
-   "chofer": 4749.53,
-   "ganancia": 2936.02,
+   "viajesRealizados": 26,
+   "revenueRealizado": 8422.6,
+   "chofer": 5155.09,
+   "ganancia": 2965.99,
    "sinCosto": {
-    "viajes": 2,
-    "usd": 90
+    "viajes": 4,
+    "usd": 484.16
    }
   }
  ],
  "porRealizar": {
-  "viajes": 27,
-  "usd": 11554.75,
+  "viajes": 23,
+  "usd": 10711.59,
   "reservadosEsteMes": {
-   "viajes": 24,
-   "usd": 10487.75
+   "viajes": 20,
+   "usd": 9644.59
   }
  },
  "daily": {
@@ -150,7 +150,8 @@
    "2026-12-26": 7,
    "2026-12-28": 17,
    "2026-12-29": 18,
-   "2026-12-30": 14
+   "2026-12-30": 16,
+   "2026-12-31": 1
   },
   "leadsAr": {
    "2026-12-14": 11,
@@ -182,7 +183,8 @@
    "2026-12-27": 9,
    "2026-12-28": 11,
    "2026-12-29": 7,
-   "2026-12-30": 8
+   "2026-12-30": 10,
+   "2026-12-31": 1
   },
   "leadsPrev": {
    "2026-11-02": 35,
@@ -231,7 +233,7 @@
    "2026-12-24": 3,
    "2026-12-26": 1,
    "2026-12-29": 1,
-   "2026-12-28": 4,
+   "2026-12-28": 3,
    "2026-12-30": 1,
    "2026-12-23": 3,
    "2026-12-16": 1,
@@ -254,7 +256,7 @@
  },
  "leadsFuente": {
   "ghlHasta": "2026-09-15",
-  "ok": false
+  "ok": true
  },
  "trips": [
   {
@@ -975,22 +977,7 @@
    "fechaReserva": "11/12/26",
    "fechaSalida": "31/12/26",
    "hora": "06:20",
-   "estado": "porRealizar"
-  },
-  {
-   "cliente": "Jorel Martin",
-   "pais": "Suiza",
-   "route": "Hotel Alma de Purmamarca, Purmamarca → San Pedro de Atacama",
-   "conductor": "",
-   "pago": 0,
-   "sena": 0,
-   "restante": 0,
-   "choferCost": 0,
-   "neto": 0,
-   "fechaReserva": "28/12/26",
-   "fechaSalida": "31/12/26",
-   "hora": "Cancelado",
-   "estado": "porRealizar"
+   "estado": "sinCosto"
   },
   {
    "cliente": "Tomasz Luczynski",
@@ -1005,7 +992,7 @@
    "fechaReserva": "28/12/26",
    "fechaSalida": "31/12/26",
    "hora": "10:50",
-   "estado": "porRealizar"
+   "estado": "realizado"
   },
   {
    "cliente": "Luciano Amighini",
@@ -1020,7 +1007,7 @@
    "fechaReserva": "30/12/26",
    "fechaSalida": "31/12/26",
    "hora": "cancelado",
-   "estado": "porRealizar"
+   "estado": "sinCosto"
   },
   {
    "cliente": "Alison Kelly",
