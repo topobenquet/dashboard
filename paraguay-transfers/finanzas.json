@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T22:00:08.311Z",
+ "generated": "2026-12-31T00:30:36.283Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -11,8 +11,8 @@
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 5327.63,
-  "stripePendiente": 4636.9,
+  "stripeDisponible": 8260.03,
+  "stripePendiente": 1106.25,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -357,31 +357,40 @@
   {
    "fecha": "2026-12-29",
    "in": 2308,
-   "out": 219.77,
-   "n": 6,
+   "out": 283.57,
+   "n": 7,
    "porFuente": {
     "Stripe": 2308,
     "WhatsApp · Alfredo": -148.64,
-    "WhatsApp · Gustavo": -71.13
+    "WhatsApp · Gustavo": -71.13,
+    "WhatsApp · Pagos": -63.8
    },
-   "neto": 2088.23,
-   "acum": 10253.95
+   "neto": 2024.43,
+   "acum": 10190.15
   },
   {
    "fecha": "2026-12-30",
-   "in": 3093.66,
-   "out": 79.74,
-   "n": 4,
+   "in": 6339.41,
+   "out": 1401.91,
+   "n": 10,
    "porFuente": {
-    "Stripe": 797,
+    "Stripe": 852.96,
     "WhatsApp · Gustavo": -79.74,
-    "Transferencia": 2296.66
+    "WhatsApp · Pagos": -1322.17,
+    "Transferencia": 5486.45
    },
-   "neto": 3013.92,
-   "acum": 13267.87
+   "neto": 4937.5,
+   "acum": 15127.65
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-30",
+   "t": "in",
+   "usd": 55.96,
+   "fuente": "Stripe",
+   "det": "Monica Guardia Barao"
+  },
   {
    "d": "2026-12-30",
    "t": "in",
@@ -1839,6 +1848,76 @@
    }
   },
   {
+   "d": "2026-12-29",
+   "t": "out",
+   "usd": 63.8,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Luis: pago de combustible a la rav4 para transfer 30/12",
+   "gs": 400000,
+   "rub": {
+    "chofer": 0,
+    "comb": 63.8,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-30",
+   "t": "out",
+   "usd": 159.49,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Gustavo: pago a gustavo por servicio de dos dias 30 y 31",
+   "gs": 1000000,
+   "rub": {
+    "chofer": 159.49,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-30",
+   "t": "out",
+   "usd": 904.31,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Inflight Aviation: pago a INFLIGHT AVIATION por servicio de vuelo a encarnación 31/12",
+   "gs": 5670000,
+   "rub": {
+    "chofer": 904.31,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-30",
+   "t": "out",
+   "usd": 239.23,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: pago a alfredo jara por servicio a encarnación dia 31/12 Jacques",
+   "gs": 1500000,
+   "rub": {
+    "chofer": 239.23,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-30",
+   "t": "out",
+   "usd": 19.14,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Hugo: Pago a hugo por trasnfer aeropuerto 31/12 medianoche",
+   "gs": 120000,
+   "rub": {
+    "chofer": 19.14,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -1877,6 +1956,14 @@
    "fuente": "Transferencia",
    "det": "cliente (comprobante en Pagos)",
    "gs": 13000000
+  },
+  {
+   "d": "2026-12-30",
+   "t": "in",
+   "usd": 3189.79,
+   "fuente": "Transferencia",
+   "det": "cliente (comprobante en Pagos)",
+   "gs": 20000000
   },
   {
    "d": "2026-12-08",
@@ -2141,25 +2228,25 @@
   {
    "mes": "2026-12",
    "mesLabel": "Diciembre",
-   "traslados": 62,
+   "traslados": 63,
    "ingresos": {
-    "planilla": 27417.79,
+    "planilla": 27824.79,
     "alohaSinFila": 0,
-    "total": 27417.79
+    "total": 27824.79
    },
    "directos": {
-    "chofer": 13640,
+    "chofer": 14864.19,
     "combustible": 0,
     "peajes": 65.81,
     "viaticos": 46.45,
     "otros": 0,
-    "total": 13752.26
+    "total": 14976.45
    },
-   "margenBruto": 13665.53,
+   "margenBruto": 12848.34,
    "cobro": {
-    "stripe": 534.01,
+    "stripe": 537.33,
     "aloha": null,
-    "total": 534.01
+    "total": 537.33
    },
    "estructura": {
     "seguro": 99.08,
@@ -2169,12 +2256,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 193.65,
+    "google": 194.14,
     "meta": 0,
-    "total": 193.65
+    "total": 194.14
    },
    "impuestos": null,
-   "resultado": 12838.79,
+   "resultado": 12017.79,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -2185,10 +2272,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 58,
-   "bruto": 14238.22,
-   "comision": 534.01,
-   "pct": 3.75,
+   "cobros": 59,
+   "bruto": 14294.18,
+   "comision": 537.33,
+   "pct": 3.76,
    "nota": "medido cobro por cobro"
   },
   {
@@ -2371,7 +2458,7 @@
   },
   {
    "nivel": "warn",
-   "texto": "$5,328 disponibles en Stripe sin girar."
+   "texto": "$8,260 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [
@@ -2421,6 +2508,14 @@
    "gs": 136000,
    "usd": 21.69,
    "concepto": "Pendiente peajes",
+   "motivo": "mencionado en el chat, sin comprobante"
+  },
+  {
+   "fecha": "2026-12-30",
+   "grupo": "Pagos",
+   "gs": 1800000,
+   "usd": 287.08,
+   "concepto": "Gabriel Correa, traslado a Shelley",
    "motivo": "mencionado en el chat, sin comprobante"
   }
  ],
