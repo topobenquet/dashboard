@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T00:30:36.283Z",
+ "generated": "2026-12-31T10:20:14.186Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
  "mesLabel": "Diciembre 2026",
  "saldos": {
-  "fecha": "2026-12-30",
+  "fecha": "2026-12-31",
   "itauGs": 43605,
   "uenoGs": 4673836,
   "uenoFecha": "2026-09-01",
@@ -371,16 +371,17 @@
   {
    "fecha": "2026-12-30",
    "in": 6339.41,
-   "out": 1401.91,
-   "n": 10,
+   "out": 2470.49,
+   "n": 14,
    "porFuente": {
     "Stripe": 852.96,
     "WhatsApp · Gustavo": -79.74,
-    "WhatsApp · Pagos": -1322.17,
+    "WhatsApp · Pagos": -2358.85,
+    "WhatsApp · Alfredo": -31.9,
     "Transferencia": 5486.45
    },
-   "neto": 4937.5,
-   "acum": 15127.65
+   "neto": 3868.92,
+   "acum": 14059.07
   }
  ],
  "movimientos": [
@@ -1918,6 +1919,62 @@
    }
   },
   {
+   "d": "2026-12-30",
+   "t": "out",
+   "usd": 606.06,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Alfredo: pago alfredo Jara por viaje de resistencia",
+   "gs": 3800000,
+   "rub": {
+    "chofer": 606.06,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-30",
+   "t": "out",
+   "usd": 143.54,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Fatima: pago antonio por Laura Cubilla 29 y 30 de diciembre",
+   "gs": 900000,
+   "rub": {
+    "chofer": 143.54,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-30",
+   "t": "out",
+   "usd": 31.9,
+   "fuente": "WhatsApp · Alfredo",
+   "det": "Alfredo: pago recarga combustible rav4",
+   "gs": 200000,
+   "rub": {
+    "chofer": 0,
+    "comb": 31.9,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
+   "d": "2026-12-30",
+   "t": "out",
+   "usd": 287.08,
+   "fuente": "WhatsApp · Pagos",
+   "det": "Gabriel: pago gabriel correa por trasaldo a Shelley, 31/12",
+   "gs": 1800000,
+   "rub": {
+    "chofer": 287.08,
+    "comb": 0,
+    "peajes": 0,
+    "otros": 0
+   }
+  },
+  {
    "d": "2026-12-14",
    "t": "in",
    "usd": 352.51,
@@ -2256,12 +2313,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 194.14,
+    "google": 195.4,
     "meta": 0,
-    "total": 194.14
+    "total": 195.4
    },
    "impuestos": null,
-   "resultado": 12017.79,
+   "resultado": 12016.53,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -2516,6 +2573,14 @@
    "gs": 1800000,
    "usd": 287.08,
    "concepto": "Gabriel Correa, traslado a Shelley",
+   "motivo": "mencionado en el chat, sin comprobante"
+  },
+  {
+   "fecha": "2026-12-30",
+   "grupo": "Alfredo",
+   "gs": 50000,
+   "usd": 7.97,
+   "concepto": "Y que use para pagar el estacionamiento en las cataratas",
    "motivo": "mencionado en el chat, sin comprobante"
   }
  ],

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T22:01:38.897Z",
-  "lastSyncLabel": "30 Dic 2026",
+  "generated": "2026-12-31T10:21:41.170Z",
+  "lastSyncLabel": "31 Dic 2026",
   "currentMonth": "Diciembre",
   "months": [
     {
@@ -131,8 +131,8 @@
       "costoSheet": 2898,
       "gananciaSheet": 2131,
       "leadsPy": 55,
-      "ventasPy": 5,
-      "ventasExt": 12,
+      "ventasPy": 3,
+      "ventasExt": 14,
       "ventasSinCruce": 4,
       "viajesRealizados": 21,
       "revenueRealizado": 8007,
@@ -316,28 +316,28 @@
     },
     {
       "mes": "Diciembre",
-      "leads": 354,
-      "reservas": 35,
-      "revenue": 26220.1,
-      "chofer": 13180.33,
+      "leads": 360,
+      "reservas": 37,
+      "revenue": 29465.85,
+      "chofer": 14404.52,
       "comb": 0,
       "peajes": 65.82,
-      "comision": 625.29,
+      "comision": 643.14,
       "reembolsos": 0,
       "otros": 0,
-      "gAds": 194,
+      "gAds": 195,
       "meta": 0,
-      "costoSheet": 14344.7,
-      "gananciaSheet": 12880.5,
-      "leadsPy": 152,
+      "costoSheet": 15581.1,
+      "gananciaSheet": 12048.29,
+      "leadsPy": 153,
       "ventasPy": 8,
-      "ventasExt": 26,
-      "ventasSinCruce": 1,
+      "ventasExt": 27,
+      "ventasSinCruce": 2,
       "base": "caja+costos-planilla",
-      "viajesRealizados": 51,
-      "revenueRealizado": 22596.95,
-      "netoRealizado": 9711.5,
-      "ganancia": 9517.5,
+      "viajesRealizados": 56,
+      "revenueRealizado": 26665.95,
+      "netoRealizado": 11579.4,
+      "ganancia": 11384.4,
       "sinCosto": {
         "viajes": 5,
         "usd": 869
@@ -424,19 +424,19 @@
     },
     {
       "mes": "Diciembre",
-      "spend": 193.65,
-      "clicks": 134,
-      "impr": 13514,
-      "conv": 17
+      "spend": 195.4,
+      "clicks": 137,
+      "impr": 13722,
+      "conv": 18
     }
   ],
-  "hoy": "2026-12-30",
+  "hoy": "2026-12-31",
   "porRealizar": {
-    "viajes": 16,
-    "usd": 8827,
+    "viajes": 13,
+    "usd": 5353,
     "reservadosEsteMes": {
-      "viajes": 5,
-      "usd": 1872
+      "viajes": 4,
+      "usd": 1214
     }
   },
   "trips": [
@@ -8268,7 +8268,7 @@
       "neto": 160.19,
       "fechaReserva": "30/12/26",
       "fechaSalida": "31/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8283,7 +8283,7 @@
       "neto": 288.65,
       "fechaReserva": "05/11/26",
       "fechaSalida": "31/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8294,11 +8294,11 @@
       "pago": 2269,
       "sena": 681,
       "restante": 1588,
-      "choferCost": 0,
-      "neto": 2200.93,
+      "choferCost": 914.52,
+      "neto": 1286.41,
       "fechaReserva": "27/11/26",
       "fechaSalida": "31/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8309,11 +8309,26 @@
       "pago": 49,
       "sena": 49,
       "restante": 0,
-      "choferCost": 0,
-      "neto": 47.53,
+      "choferCost": 19.35,
+      "neto": 28.18,
       "fechaReserva": "28/12/26",
       "fechaSalida": "31/12/26",
-      "estado": "porRealizar"
+      "estado": "realizado"
+    },
+    {
+      "mes": "Diciembre",
+      "route": "Awa Resort Hotel, Encarnación → Puerto Iguazú",
+      "cliente": "Shelley Wald",
+      "pais": "USA",
+      "conductor": "Gabriel Correa",
+      "pago": 407,
+      "sena": 122,
+      "restante": 285,
+      "choferCost": 290.32,
+      "neto": 104.47,
+      "fechaReserva": "29/12/26",
+      "fechaSalida": "31/12/26",
+      "estado": "realizado"
     },
     {
       "mes": "Diciembre",
@@ -8347,6 +8362,21 @@
     },
     {
       "mes": "Diciembre",
+      "route": "CDE-PtoIguazu",
+      "cliente": "monica barao",
+      "pais": "Brasil",
+      "conductor": "",
+      "pago": 188,
+      "sena": 56.34,
+      "restante": 0,
+      "choferCost": 0,
+      "neto": 182.36,
+      "fechaReserva": "30/12/26",
+      "fechaSalida": "13/01/27",
+      "estado": "porRealizar"
+    },
+    {
+      "mes": "Diciembre",
       "route": "AERO-ASU",
       "cliente": "chad",
       "pais": "USA",
@@ -8363,7 +8393,8 @@
   ],
   "daily": {
     "leads": {
-      "2026-12-30": 12,
+      "2026-12-31": 3,
+      "2026-12-30": 15,
       "2026-12-29": 12,
       "2026-12-28": 13,
       "2026-12-27": 7,
@@ -8427,6 +8458,7 @@
       "2026-11-01": 10
     },
     "leadsPy": {
+      "2026-12-31": 1,
       "2026-12-30": 2,
       "2026-12-29": 5,
       "2026-12-28": 4,
@@ -8478,8 +8510,8 @@
       "2026-12-24": 3,
       "2026-12-25": 2,
       "2026-12-26": 2,
-      "2026-12-30": 1,
-      "2026-12-29": 1,
+      "2026-12-30": 2,
+      "2026-12-29": 2,
       "2026-12-21": 1
     },
     "gads": {
@@ -8833,7 +8865,8 @@
       "2026-12-27": 0.41,
       "2026-12-28": 0,
       "2026-12-29": 0.17,
-      "2026-12-30": 1.06
+      "2026-12-30": 2.8,
+      "2026-12-31": 0
     },
     "meta": {
       "2026-02-24": 1.93,
@@ -8949,7 +8982,7 @@
   "resenas": {
     "count": 114,
     "rating": 5,
-    "actualizado": "2026-12-30T20:10:08.830Z",
+    "actualizado": "2026-12-30T23:10:01.922Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -9644,10 +9677,11 @@
       "2026-12-26": 7,
       "2026-12-28": 17,
       "2026-12-29": 18,
-      "2026-12-30": 13
+      "2026-12-30": 16,
+      "2026-12-31": 1
     },
     "monthly": {
-      "Diciembre": 504,
+      "Diciembre": 508,
       "Noviembre": 566,
       "Octubre": 510,
       "Septiembre": 213,
