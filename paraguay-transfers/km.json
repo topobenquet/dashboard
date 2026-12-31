@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:10:02.652Z",
+ "generated": "2026-12-31T00:40:06.331Z",
  "mes": "2026-12",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -92,8 +92,8 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 16,
-   "conFoto": 16
+   "lecturas": 17,
+   "conFoto": 17
   },
   {
    "chofer": "Gustavo",
@@ -3081,6 +3081,13 @@
   }
  ],
  "alertas": [
+  {
+   "key": "salto:AC557CC6B48F4AF3D0CFC197D61C519E",
+   "nivel": "juan",
+   "texto": "H1: el km 42.961 (Alfredo, 30/12) no encaja con los de antes y después. ¿Error de tipeo?",
+   "ts": 1798672215,
+   "fecha": "2026-12-30"
+  },
   {
    "key": "salto:ACAA146D7A05288F40AF58181DB39AB7",
    "nivel": "juan",
