@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T22:00:08.560Z",
+ "generated": "2027-01-01T00:31:56.450Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2026-12",
@@ -12,7 +12,7 @@
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
   "stripeDisponible": 8260.03,
-  "stripePendiente": 2637.43,
+  "stripePendiente": 3563.49,
   "relay": null,
   "binance": null,
   "payoneer": null
@@ -385,17 +385,24 @@
   },
   {
    "fecha": "2026-12-31",
-   "in": 1131,
+   "in": 2100,
    "out": 0,
-   "n": 2,
+   "n": 3,
    "porFuente": {
-    "Stripe": 1131
+    "Stripe": 2100
    },
-   "neto": 1131,
-   "acum": 15190.07
+   "neto": 2100,
+   "acum": 16159.07
   }
  ],
  "movimientos": [
+  {
+   "d": "2026-12-31",
+   "t": "in",
+   "usd": 969,
+   "fuente": "Stripe",
+   "det": "Carlos Fernando González García"
+  },
   {
    "d": "2026-12-31",
    "t": "in",
@@ -2310,11 +2317,11 @@
   {
    "mes": "2026-12",
    "mesLabel": "Diciembre",
-   "traslados": 63,
+   "traslados": 64,
    "ingresos": {
-    "planilla": 27824.79,
+    "planilla": 29209.79,
     "alohaSinFila": 0,
-    "total": 27824.79
+    "total": 29209.79
    },
    "directos": {
     "chofer": 14864.19,
@@ -2324,11 +2331,11 @@
     "otros": 0,
     "total": 14976.45
    },
-   "margenBruto": 12848.34,
+   "margenBruto": 14233.34,
    "cobro": {
-    "stripe": 587.7,
+    "stripe": 630.64,
     "aloha": null,
-    "total": 587.7
+    "total": 630.64
    },
    "estructura": {
     "seguro": 99.08,
@@ -2343,7 +2350,7 @@
     "total": 196.49
    },
    "impuestos": null,
-   "resultado": 11965.07,
+   "resultado": 13307.13,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -2354,10 +2361,10 @@
  "rieles": [
   {
    "riel": "Stripe",
-   "cobros": 61,
-   "bruto": 15425.18,
-   "comision": 587.7,
-   "pct": 3.81,
+   "cobros": 62,
+   "bruto": 16394.18,
+   "comision": 630.64,
+   "pct": 3.85,
    "nota": "medido cobro por cobro"
   },
   {
