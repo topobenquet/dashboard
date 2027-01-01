@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T16:30:03.488Z",
+ "generated": "2027-01-01T00:30:31.453Z",
  "hoy": "2026-12-31",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -50,26 +50,26 @@
    "enCurso": true,
    "diasMes": 31,
    "diasPasados": 31,
-   "ventas": 14,
-   "facturacion": 3709.45,
-   "proyeccion": 3709.45,
-   "base": 74.19,
+   "ventas": 15,
+   "facturacion": 5094.45,
+   "proyeccion": 5094.45,
+   "base": 101.89,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 14290.55,
+    "falta": 12905.55,
     "bono": 100
    },
-   "ticketsAltos": 4,
-   "bonoTicket": 40,
+   "ticketsAltos": 5,
+   "bonoTicket": 50,
    "margen": 0.3265,
    "margenOk": false,
-   "sinCostos": 1,
+   "sinCostos": 2,
    "bonoAplica": true,
    "bonoTotal": 0,
-   "total": 74.19,
-   "pendienteCobro": 0,
+   "total": 101.89,
+   "pendienteCobro": 416,
    "semanas": [
     {
      "lunes": "2026-11-30",
@@ -89,10 +89,21 @@
     },
     {
      "lunes": "2026-12-28",
-     "monto": 797
+     "monto": 2182
     }
    ],
    "detalle": [
+    {
+     "reserva": "2026-12-31",
+     "salida": "2026-12-30",
+     "cliente": "carlos",
+     "ruta": "ASU-FOZ",
+     "tipo": "Traslado",
+     "monto": 1385,
+     "margen": null,
+     "alto": true,
+     "saldo": 416
+    },
     {
      "reserva": "2026-12-30",
      "salida": "2026-12-31",
@@ -1009,10 +1020,10 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 1,
-   "facturacion": 797,
-   "comision": 15.94,
-   "pendienteCobro": 0,
+   "ventas": 2,
+   "facturacion": 2182,
+   "comision": 43.64,
+   "pendienteCobro": 416,
    "detalle": [
     {
      "reserva": "2026-12-30",
@@ -1023,6 +1034,16 @@
      "monto": 797,
      "comision": 15.94,
      "saldo": 0
+    },
+    {
+     "reserva": "2026-12-31",
+     "salida": "2026-12-30",
+     "cliente": "carlos",
+     "ruta": "ASU-FOZ",
+     "tipo": "Traslado",
+     "monto": 1385,
+     "comision": 27.7,
+     "saldo": 416
     }
    ]
   },
