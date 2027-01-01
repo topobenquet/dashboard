@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:30:46.417Z",
+ "generated": "2027-01-01T22:03:23.242Z",
  "lastSyncLabel": "1 Ene 2027",
  "hoy": "2027-01-01",
  "desde": "2026-08",
@@ -94,7 +94,7 @@
    "mes": "Diciembre",
    "anio": 2026,
    "label": "Diciembre 2026",
-   "leads": 524,
+   "leads": 525,
    "leadsAr": 293,
    "leadsSinTel": 10,
    "reservas": 40,
@@ -115,13 +115,13 @@
    "mes": "Enero",
    "anio": 2027,
    "label": "Enero 2027",
-   "leads": 6,
-   "leadsAr": 1,
+   "leads": 10,
+   "leadsAr": 2,
    "leadsSinTel": 0,
-   "reservas": 1,
+   "reservas": 2,
    "ventasAr": 0,
-   "ventasExt": 1,
-   "revenue": 479,
+   "ventasExt": 2,
+   "revenue": 908,
    "viajesRealizados": 0,
    "revenueRealizado": 0,
    "chofer": 0,
@@ -133,25 +133,26 @@
   }
  ],
  "porRealizar": {
-  "viajes": 24,
-  "usd": 10870.59,
+  "viajes": 25,
+  "usd": 11299.59,
   "reservadosEsteMes": {
-   "viajes": 0,
-   "usd": 0
+   "viajes": 1,
+   "usd": 429
   }
  },
  "daily": {
   "leads": {
-   "2027-01-01": 6
+   "2027-01-01": 10
   },
   "leadsAr": {
-   "2027-01-01": 1
+   "2027-01-01": 2
   },
   "leadsPrev": {
    "2026-12-03": 15,
    "2026-12-14": 17,
    "2026-12-15": 19,
    "2026-12-27": 21,
+   "2026-12-31": 16,
    "2026-12-01": 30,
    "2026-12-02": 27,
    "2026-12-04": 26,
@@ -177,11 +178,10 @@
    "2026-12-26": 7,
    "2026-12-28": 17,
    "2026-12-29": 18,
-   "2026-12-30": 16,
-   "2026-12-31": 15
+   "2026-12-30": 16
   },
   "ventas": {
-   "2027-01-01": 1
+   "2027-01-01": 2
   }
  },
  "resenas": {
@@ -197,7 +197,7 @@
  },
  "leadsFuente": {
   "ghlHasta": "2026-09-15",
-  "ok": false
+  "ok": true
  },
  "trips": [
   {
@@ -987,7 +987,7 @@
    "conductor": "",
    "pago": 159,
    "sena": 48,
-   "restante": 111,
+   "restante": 0,
    "choferCost": 0,
    "neto": 154.23,
    "fechaReserva": "31/12/26",
@@ -1308,6 +1308,21 @@
    "fechaReserva": "14/12/26",
    "fechaSalida": "08/03/27",
    "hora": "",
+   "estado": "porRealizar"
+  },
+  {
+   "cliente": "Nadine Reasoner",
+   "pais": "USA",
+   "route": "Imago Hotel and Spa, El Calafate → Downtown Puerto Natales, Chile",
+   "conductor": "",
+   "pago": 429,
+   "sena": 300,
+   "restante": 129,
+   "choferCost": 0,
+   "neto": 416.13,
+   "fechaReserva": "01/01/27",
+   "fechaSalida": "09/03/27",
+   "hora": "09:00",
    "estado": "porRealizar"
   },
   {
