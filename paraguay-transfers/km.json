@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T00:40:08.371Z",
- "mes": "2026-12",
+ "generated": "2027-01-01T11:10:08.539Z",
+ "mes": "2027-01",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
   "desvio": 0.15,
@@ -75,11 +75,11 @@
  },
  "resumen": {
   "H1": {
-   "kmViajes": 1037,
-   "kmFuera": 98,
-   "viajes": 7,
-   "costoComb": 1305250,
-   "pagado": 550000
+   "kmViajes": 0,
+   "kmFuera": 0,
+   "viajes": 0,
+   "costoComb": 0,
+   "pagado": 0
   },
   "Voxy": {
    "kmViajes": 0,
@@ -92,13 +92,13 @@
  "cumplimiento": [
   {
    "chofer": "Alfredo",
-   "lecturas": 17,
-   "conFoto": 17
+   "lecturas": 0,
+   "conFoto": 0
   },
   {
    "chofer": "Gustavo",
-   "lecturas": 9,
-   "conFoto": 8
+   "lecturas": 0,
+   "conFoto": 0
   }
  ],
  "viajes": [
@@ -3057,24 +3057,7 @@
    "odo": 93309
   }
  ],
- "proximos": [
-  {
-   "fecha": "2026-12-31",
-   "chofer": "Alfredo",
-   "vehiculo": "H1",
-   "ruta": "Reconquista → Asunción",
-   "km": 40,
-   "adelanto": 51000
-  },
-  {
-   "fecha": "2026-12-31",
-   "chofer": "Alfredo",
-   "vehiculo": "H1",
-   "ruta": "Encarnacion-ASU",
-   "km": 740,
-   "adelanto": 936000
-  }
- ],
+ "proximos": [],
  "alertas": [
   {
    "key": "sinkm:Alfredo:2026-12-31:Reconquista → Asunción",
