@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:31:37.892Z",
+ "generated": "2027-01-01T14:31:30.639Z",
  "lastSyncLabel": "1 Ene 2027",
  "hoy": "2027-01-01",
  "desde": "2026-08",
@@ -118,17 +118,17 @@
    "leads": 3,
    "leadsAr": 0,
    "leadsSinTel": 0,
-   "reservas": 0,
+   "reservas": 1,
    "ventasAr": 0,
-   "ventasExt": 0,
-   "revenue": 0,
+   "ventasExt": 1,
+   "revenue": 479,
    "viajesRealizados": 0,
    "revenueRealizado": 0,
    "chofer": 0,
    "ganancia": 0,
    "sinCosto": {
-    "viajes": 1,
-    "usd": 69
+    "viajes": 2,
+    "usd": 548
    }
   }
  ],
@@ -178,7 +178,9 @@
    "2026-12-30": 16,
    "2026-12-31": 15
   },
-  "ventas": {}
+  "ventas": {
+   "2027-01-01": 1
+  }
  },
  "resenas": {
   "pedidos": 25,
@@ -959,6 +961,21 @@
    "fechaReserva": "31/12/26",
    "fechaSalida": "01/01/27",
    "hora": "05:00",
+   "estado": "sinCosto"
+  },
+  {
+   "cliente": "John Lowes",
+   "pais": "Irlanda",
+   "route": "Puente del Inca → Santiago de Chile",
+   "conductor": "",
+   "pago": 479,
+   "sena": 479,
+   "restante": 0,
+   "choferCost": 0,
+   "neto": 464.63,
+   "fechaReserva": "01/01/27",
+   "fechaSalida": "01/01/27",
+   "hora": "17:30",
    "estado": "sinCosto"
   },
   {
