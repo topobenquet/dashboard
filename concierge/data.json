@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T10:21:53.419Z",
+  "generated": "2027-01-01T22:02:12.118Z",
   "lastSyncLabel": "1 Ene 2027",
   "year": 2027,
   "currentMonth": "Enero",
@@ -38,11 +38,14 @@
     {
       "mes": "Enero",
       "ym": "2027-01",
-      "spend": 2.63,
-      "clicks": 1,
-      "impr": 11,
-      "actions": {},
-      "contacto": 0,
+      "spend": 160.24,
+      "clicks": 42,
+      "impr": 346,
+      "actions": {
+        "Chat Lead": 5,
+        "Get a Callback": 6
+      },
+      "contacto": 11,
       "descartados": 0,
       "assessment": 0,
       "pipeline": 0,
@@ -52,11 +55,14 @@
   ],
   "daily": {
     "2027-01-01": {
-      "spend": 2.63,
-      "clicks": 1,
-      "impr": 11,
-      "actions": {},
-      "contacto": 0,
+      "spend": 160.24,
+      "clicks": 42,
+      "impr": 346,
+      "actions": {
+        "Chat Lead": 5,
+        "Get a Callback": 6
+      },
+      "contacto": 11,
       "descartados": 0,
       "assessment": 0,
       "pipeline": 0,
@@ -66,12 +72,26 @@
   },
   "campaigns": [
     {
+      "name": "Search Campaign Maryland",
+      "status": "ENABLED",
+      "tipo": "SEARCH",
+      "spend": 153.25,
+      "clicks": 37,
+      "impr": 303,
+      "contacto": 11,
+      "descartados": 0,
+      "assessment": 0,
+      "pipeline": 0,
+      "admit": 0,
+      "leads": 0
+    },
+    {
       "name": "Search Campaign Maryland (evenings/weekends)",
       "status": "ENABLED",
       "tipo": "SEARCH",
-      "spend": 2.63,
-      "clicks": 1,
-      "impr": 11,
+      "spend": 6.99,
+      "clicks": 5,
+      "impr": 43,
       "contacto": 0,
       "descartados": 0,
       "assessment": 0,
@@ -83,19 +103,43 @@
   "campaignsByMonth": {
     "2027-01": [
       {
+        "name": "Search Campaign Maryland",
+        "status": "ENABLED",
+        "spend": 153.25,
+        "clicks": 37,
+        "impr": 303
+      },
+      {
         "name": "Search Campaign Maryland (evenings/weekends)",
         "status": "ENABLED",
-        "spend": 2.63,
-        "clicks": 1,
-        "impr": 11
+        "spend": 6.99,
+        "clicks": 5,
+        "impr": 43
       }
     ]
   },
   "crm": {
     "source": "GHL",
-    "daily": {},
-    "monthly": [],
-    "stages": {},
+    "daily": {
+      "2027-01-01": {
+        "contacts": 6,
+        "paid": 5,
+        "opps": 5
+      }
+    },
+    "monthly": [
+      {
+        "ym": "2027-01",
+        "contacts": 6,
+        "paid": 5,
+        "opps": 5
+      }
+    ],
+    "stages": {
+      "2027-01": {
+        "New Leads": 5
+      }
+    },
     "stageOrder": [
       "New Leads",
       "Additional Information Needed",
@@ -106,7 +150,7 @@
       "POS Developed",
       "Not Qualified/Not Interested"
     ],
-    "lastContact": null,
+    "lastContact": "2027-01-01",
     "totals": {
       "contactos": 100,
       "opps": 100,
@@ -117,9 +161,24 @@
     "source": "Monday",
     "since": "2026-02-18",
     "assessDaily": {},
-    "monthly": [],
-    "stages": {},
-    "passed": {},
+    "monthly": [
+      {
+        "ym": "2027-01",
+        "items": 5,
+        "assessments": 0,
+        "cohortAssessed": 0
+      }
+    ],
+    "stages": {
+      "2027-01": {
+        "New Leads": 5
+      }
+    },
+    "passed": {
+      "2027-01": {
+        "New Leads": 5
+      }
+    },
     "stageOrder": [
       "New Leads",
       "Additional information needed",
@@ -131,8 +190,8 @@
       "Not qualified/not interested"
     ],
     "totals": {
-      "items": 2552,
-      "paid": 0,
+      "items": 2559,
+      "paid": 5,
       "logs": 0
     }
   }
