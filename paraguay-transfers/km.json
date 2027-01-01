@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:10:08.539Z",
+ "generated": "2027-01-01T19:10:05.163Z",
  "mes": "2027-01",
  "activacion": "2026-09-16T10:52:34.000Z",
  "reglas": {
@@ -97,8 +97,8 @@
   },
   {
    "chofer": "Gustavo",
-   "lecturas": 0,
-   "conFoto": 0
+   "lecturas": 1,
+   "conFoto": 1
   }
  ],
  "viajes": [
@@ -3059,6 +3059,13 @@
  ],
  "proximos": [],
  "alertas": [
+  {
+   "key": "salto:ACB0105B448403D15F12C5F599F69D0D",
+   "nivel": "juan",
+   "texto": "H1: el km 107.227 (Gustavo, 01/01) no encaja con los de antes y después. ¿Error de tipeo?",
+   "ts": 1798829053,
+   "fecha": "2027-01-01"
+  },
   {
    "key": "sinkm:Alfredo:2026-12-31:Reconquista → Asunción",
    "nivel": "grupo",
