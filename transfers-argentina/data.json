@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T10:23:17.330Z",
+ "generated": "2027-01-01T12:31:37.892Z",
  "lastSyncLabel": "1 Ene 2027",
  "hoy": "2027-01-01",
  "desde": "2026-08",
@@ -115,7 +115,7 @@
    "mes": "Enero",
    "anio": 2027,
    "label": "Enero 2027",
-   "leads": 0,
+   "leads": 3,
    "leadsAr": 0,
    "leadsSinTel": 0,
    "reservas": 0,
@@ -141,7 +141,9 @@
   }
  },
  "daily": {
-  "leads": {},
+  "leads": {
+   "2027-01-01": 3
+  },
   "leadsAr": {},
   "leadsPrev": {
    "2026-12-03": 15,
@@ -179,10 +181,11 @@
   "ventas": {}
  },
  "resenas": {
-  "pedidos": 24,
+  "pedidos": 25,
   "pedidosPorMes": {
    "2026-12": 16,
-   "2026-11": 8
+   "2026-11": 8,
+   "2027-01": 1
   },
   "omitidos": 13,
   "tripadvisor": null,
