@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T10:22:20.487Z",
+ "generated": "2027-01-02T14:30:05.513Z",
  "hoy": "2027-01-02",
  "reglas": {
   "_nota": "Reglas del plan de comisiones de Enzo. Las lee enzo-metas.mjs; al cambiarlas, la página se actualiza en la próxima corrida. Octubre es mes de entrada (empezó el 7/10): se muestra como referencia y el bono rige desde bonoDesde.",
@@ -78,26 +78,26 @@
    "enCurso": false,
    "diasMes": 31,
    "diasPasados": 31,
-   "ventas": 15,
-   "facturacion": 5094.45,
-   "proyeccion": 5094.45,
-   "base": 101.89,
+   "ventas": 14,
+   "facturacion": 3709.45,
+   "proyeccion": 3709.45,
+   "base": 74.19,
    "escalon": null,
    "bonoEscalon": 0,
    "siguiente": {
     "nombre": "Meta 1",
-    "falta": 12905.55,
+    "falta": 14290.55,
     "bono": 100
    },
-   "ticketsAltos": 5,
-   "bonoTicket": 50,
+   "ticketsAltos": 4,
+   "bonoTicket": 40,
    "margen": 0.3265,
    "margenOk": false,
-   "sinCostos": 2,
+   "sinCostos": 1,
    "bonoAplica": true,
    "bonoTotal": 0,
-   "total": 101.89,
-   "pendienteCobro": 416,
+   "total": 74.19,
+   "pendienteCobro": 0,
    "semanas": [
     {
      "lunes": "2026-11-30",
@@ -117,21 +117,10 @@
     },
     {
      "lunes": "2026-12-28",
-     "monto": 2182
+     "monto": 797
     }
    ],
    "detalle": [
-    {
-     "reserva": "2026-12-31",
-     "salida": "2026-12-30",
-     "cliente": "carlos",
-     "ruta": "ASU-FOZ",
-     "tipo": "Traslado",
-     "monto": 1385,
-     "margen": null,
-     "alto": true,
-     "saldo": 416
-    },
     {
      "reserva": "2026-12-30",
      "salida": "2026-12-31",
@@ -312,7 +301,7 @@
    "bonoAplica": true,
    "bonoTotal": 120,
    "total": 316.94,
-   "pendienteCobro": 347,
+   "pendienteCobro": 0,
    "semanas": [
     {
      "lunes": "2026-11-02",
@@ -528,7 +517,7 @@
      "monto": 547,
      "margen": 0.53,
      "alto": true,
-     "saldo": 347
+     "saldo": 0
     },
     {
      "reserva": "2026-11-04",
@@ -600,7 +589,7 @@
    "bonoAplica": false,
    "bonoTotal": 160,
    "total": 274.82,
-   "pendienteCobro": 1006,
+   "pendienteCobro": 37,
    "semanas": [
     {
      "lunes": "2026-10-05",
@@ -794,7 +783,7 @@
      "monto": 1385,
      "margen": 0.83,
      "alto": true,
-     "saldo": 969
+     "saldo": 0
     },
     {
      "reserva": "2026-10-16",
@@ -1048,10 +1037,10 @@
    "corte": false,
    "cerrada": false,
    "pagada": false,
-   "ventas": 2,
-   "facturacion": 2182,
-   "comision": 43.64,
-   "pendienteCobro": 416,
+   "ventas": 1,
+   "facturacion": 797,
+   "comision": 15.94,
+   "pendienteCobro": 0,
    "detalle": [
     {
      "reserva": "2026-12-30",
@@ -1062,16 +1051,6 @@
      "monto": 797,
      "comision": 15.94,
      "saldo": 0
-    },
-    {
-     "reserva": "2026-12-31",
-     "salida": "2026-12-30",
-     "cliente": "carlos",
-     "ruta": "ASU-FOZ",
-     "tipo": "Traslado",
-     "monto": 1385,
-     "comision": 27.7,
-     "saldo": 416
     }
    ]
   },
@@ -1363,7 +1342,7 @@
    "ventas": 11,
    "facturacion": 5773,
    "comision": 115.46,
-   "pendienteCobro": 347,
+   "pendienteCobro": 0,
    "detalle": [
     {
      "reserva": "2026-11-02",
@@ -1413,7 +1392,7 @@
      "tipo": "Traslado",
      "monto": 547,
      "comision": 10.94,
-     "saldo": 347
+     "saldo": 0
     },
     {
      "reserva": "2026-11-06",
