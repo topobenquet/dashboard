@@ -1,11 +1,11 @@
 {
-  "generated": "2027-01-01T22:01:56.884Z",
-  "lastSyncLabel": "1 Ene 2027",
+  "generated": "2027-01-02T10:22:01.674Z",
+  "lastSyncLabel": "2 Ene 2027",
   "currentMonth": "Enero",
   "months": [
     {
       "mes": "Enero",
-      "leads": 2,
+      "leads": 5,
       "reservas": 11,
       "revenue": 2915,
       "chofer": 798,
@@ -14,18 +14,18 @@
       "comision": 87,
       "reembolsos": 0,
       "otros": 73,
-      "gAds": 385,
+      "gAds": 386,
       "meta": 0,
       "costoSheet": 1247,
       "gananciaSheet": 1515,
-      "leadsPy": 1,
+      "leadsPy": 3,
       "ventasPy": 1,
       "ventasExt": 6,
       "ventasSinCruce": 2,
       "viajesRealizados": 9,
       "revenueRealizado": 2618,
       "netoRealizado": 1517,
-      "ganancia": 1132,
+      "ganancia": 1131,
       "sinCosto": {
         "viajes": 2,
         "usd": 297
@@ -35,13 +35,13 @@
   "adsMonthly": [
     {
       "mes": "Enero",
-      "spend": 384.7,
-      "clicks": 431,
-      "impr": 4639,
+      "spend": 385.56,
+      "clicks": 434,
+      "impr": 4934,
       "conv": 24
     }
   ],
-  "hoy": "2027-01-01",
+  "hoy": "2027-01-02",
   "porRealizar": {
     "viajes": 13,
     "usd": 4825,
@@ -8019,7 +8019,8 @@
   ],
   "daily": {
     "leads": {
-      "2027-01-01": 2
+      "2027-01-02": 1,
+      "2027-01-01": 4
     },
     "leadsPrev": {
       "2026-12-31": 10,
@@ -8055,7 +8056,8 @@
       "2026-12-01": 10
     },
     "leadsPy": {
-      "2027-01-01": 1
+      "2027-01-02": 1,
+      "2027-01-01": 2
     },
     "ventas": {
       "2026-01-15": 1,
@@ -8420,14 +8422,15 @@
       "2026-12-29": 0.17,
       "2026-12-30": 2.8,
       "2026-12-31": 1.09,
-      "2027-01-01": 0.13
+      "2027-01-01": 0.99,
+      "2027-01-02": 0
     },
     "meta": {}
   },
   "resenas": {
     "count": 115,
     "rating": 5,
-    "actualizado": "2027-01-01T20:10:01.935Z",
+    "actualizado": "2027-01-01T23:10:09.431Z",
     "historia": [
       {
         "fecha": "2026-09-18",
@@ -8996,7 +8999,7 @@
   "argentina": {
     "desde": "2026-08-01",
     "daily": {
-      "2027-01-01": 10,
+      "2027-01-01": 12,
       "2026-12-31": 16,
       "2026-12-27": 21,
       "2026-12-15": 19,
@@ -9134,10 +9137,11 @@
       "2026-12-26": 7,
       "2026-12-28": 17,
       "2026-12-29": 18,
-      "2026-12-30": 16
+      "2026-12-30": 16,
+      "2027-01-02": 2
     },
     "monthly": {
-      "Enero": 10,
+      "Enero": 14,
       "Diciembre": 525,
       "Noviembre": 566,
       "Octubre": 510,

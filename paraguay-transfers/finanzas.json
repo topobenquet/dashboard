@@ -1,17 +1,17 @@
 {
- "generated": "2027-01-01T22:00:25.224Z",
+ "generated": "2027-01-02T10:20:33.932Z",
  "tc": 6270,
  "fuenteTc": "Cambios Chaco, venta del día (arrastrado)",
  "mes": "2027-01",
  "mesLabel": "Enero 2027",
  "saldos": {
-  "fecha": "2027-01-01",
+  "fecha": "2027-01-02",
   "itauGs": 43605,
   "uenoGs": 4673836,
   "uenoFecha": "2026-09-01",
   "uenoMomento": null,
   "uenoFuente": "finanzas-manual.json",
-  "stripeDisponible": 8260.03,
+  "stripeDisponible": 8256.57,
   "stripePendiente": 5598.16,
   "relay": null,
   "binance": null,
@@ -272,12 +272,12 @@
     "total": 99.08
    },
    "marketing": {
-    "google": 0.13,
+    "google": 0.99,
     "meta": 0,
-    "total": 0.13
+    "total": 0.99
    },
    "impuestos": null,
-   "resultado": 3499.79,
+   "resultado": 3498.93,
    "estado": {
     "interesPrestamo": "falta",
     "depreciacion": "falta",
@@ -474,7 +474,7 @@
   },
   {
    "nivel": "warn",
-   "texto": "$8,260 disponibles en Stripe sin girar."
+   "texto": "$8,257 disponibles en Stripe sin girar."
   }
  ],
  "aDefinir": [],
