@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T22:03:23.242Z",
+ "generated": "2027-01-02T00:31:06.749Z",
  "lastSyncLabel": "1 Ene 2027",
  "hoy": "2027-01-01",
  "desde": "2026-08",
@@ -115,7 +115,7 @@
    "mes": "Enero",
    "anio": 2027,
    "label": "Enero 2027",
-   "leads": 10,
+   "leads": 11,
    "leadsAr": 2,
    "leadsSinTel": 0,
    "reservas": 2,
@@ -133,8 +133,8 @@
   }
  ],
  "porRealizar": {
-  "viajes": 25,
-  "usd": 11299.59,
+  "viajes": 24,
+  "usd": 10974.43,
   "reservadosEsteMes": {
    "viajes": 1,
    "usd": 429
@@ -142,7 +142,7 @@
  },
  "daily": {
   "leads": {
-   "2027-01-01": 10
+   "2027-01-01": 11
   },
   "leadsAr": {
    "2027-01-01": 2
@@ -191,7 +191,7 @@
    "2026-11": 8,
    "2027-01": 1
   },
-  "omitidos": 13,
+  "omitidos": 14,
   "tripadvisor": null,
   "url": "https://www.tripadvisor.com/Attraction_Review-g312741-d34767458-Reviews.html"
  },
@@ -213,6 +213,21 @@
    "fechaReserva": "22/12/26",
    "fechaSalida": "Cancelado",
    "hora": "17:30",
+   "estado": "sinFecha"
+  },
+  {
+   "cliente": "Luciano Amighini",
+   "pais": "Argentina",
+   "route": "Sierra de la Ventana → Aeropuerto Bahía Blanca",
+   "conductor": "",
+   "pago": 325.16,
+   "sena": 325.16,
+   "restante": 0,
+   "choferCost": 0,
+   "neto": 315.41,
+   "fechaReserva": "30/12/26",
+   "fechaSalida": "",
+   "hora": "",
    "estado": "sinFecha"
   },
   {
@@ -1023,21 +1038,6 @@
    "fechaReserva": "24/12/26",
    "fechaSalida": "03/01/27",
    "hora": "09:00",
-   "estado": "porRealizar"
-  },
-  {
-   "cliente": "Luciano Amighini",
-   "pais": "Argentina",
-   "route": "Sierra de la Ventana → Aeropuerto Bahía Blanca",
-   "conductor": "",
-   "pago": 325.16,
-   "sena": 325.16,
-   "restante": 0,
-   "choferCost": 0,
-   "neto": 315.41,
-   "fechaReserva": "30/12/26",
-   "fechaSalida": "03/01/27",
-   "hora": "",
    "estado": "porRealizar"
   },
   {
