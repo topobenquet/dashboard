@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T14:30:42.372Z",
+ "generated": "2027-01-02T16:30:50.922Z",
  "lastSyncLabel": "2 Ene 2027",
  "hoy": "2027-01-02",
  "desde": "2026-08",
@@ -100,7 +100,7 @@
    "reservas": 40,
    "ventasAr": 4,
    "ventasExt": 36,
-   "revenue": 16447.19,
+   "revenue": 16122.03,
    "viajesRealizados": 27,
    "revenueRealizado": 8491.6,
    "chofer": 5227.31,
@@ -122,19 +122,19 @@
    "ventasAr": 0,
    "ventasExt": 2,
    "revenue": 908,
-   "viajesRealizados": 1,
-   "revenueRealizado": 69,
-   "chofer": 22.22,
-   "ganancia": 44.71,
+   "viajesRealizados": 3,
+   "revenueRealizado": 707,
+   "chofer": 466.66,
+   "ganancia": 219.13,
    "sinCosto": {
-    "viajes": 2,
-    "usd": 638
+    "viajes": 0,
+    "usd": 0
    }
   }
  ],
  "porRealizar": {
   "viajes": 24,
-  "usd": 11140.59,
+  "usd": 10815.43,
   "reservadosEsteMes": {
    "viajes": 1,
    "usd": 429
@@ -955,7 +955,7 @@
    "cliente": "Yongbin Zhang",
    "pais": "Nueva Zelanda",
    "route": "Mg Design Hotel Boutique → Salta International Airport",
-   "conductor": "",
+   "conductor": "Javier Ramirez",
    "pago": 69,
    "sena": 69,
    "restante": 0,
@@ -970,31 +970,31 @@
    "cliente": "John Lowes",
    "pais": "Irlanda",
    "route": "Puente del Inca → Santiago de Chile",
-   "conductor": "",
+   "conductor": "Eloy Ulloa",
    "pago": 479,
    "sena": 479,
    "restante": 0,
-   "choferCost": 0,
-   "neto": 464.63,
+   "choferCost": 394.44,
+   "neto": 70.19,
    "fechaReserva": "01/01/27",
    "fechaSalida": "01/01/27",
    "hora": "17:30",
-   "estado": "sinCosto"
+   "estado": "realizado"
   },
   {
    "cliente": "Alison Kelly",
    "pais": "USA",
    "route": "Bodega Lo Toneles/Abrasado, Mendoza → El Carmelo Lodge, Potrerillos",
-   "conductor": "",
+   "conductor": "Mauricio Bernardo Bollati",
    "pago": 159,
    "sena": 48,
    "restante": 0,
-   "choferCost": 0,
-   "neto": 154.23,
+   "choferCost": 50,
+   "neto": 104.23,
    "fechaReserva": "31/12/26",
    "fechaSalida": "02/01/27",
    "hora": "21:30",
-   "estado": "sinCosto"
+   "estado": "realizado"
   },
   {
    "cliente": "Alison Kelly",
@@ -1015,7 +1015,7 @@
    "cliente": "Shahbaz Hakimian",
    "pais": "USA",
    "route": "Hotel Lar Aike, El Calafate → Pampa Lodge Patagonia, Río Serrano, Chile",
-   "conductor": "",
+   "conductor": "Daniel Fernando Biondo Rodriguez",
    "pago": 959,
    "sena": 288,
    "restante": 0,
@@ -1031,14 +1031,14 @@
    "pais": "Argentina",
    "route": "Sierra de la Ventana → Aeropuerto Bahía Blanca",
    "conductor": "",
-   "pago": 325.16,
-   "sena": 325.16,
+   "pago": 0,
+   "sena": 0,
    "restante": 0,
    "choferCost": 0,
-   "neto": 315.41,
+   "neto": 0,
    "fechaReserva": "30/12/26",
    "fechaSalida": "03/01/27",
-   "hora": "",
+   "hora": "cancelado",
    "estado": "porRealizar"
   },
   {
