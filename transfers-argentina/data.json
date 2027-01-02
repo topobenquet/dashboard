@@ -1,7 +1,7 @@
 {
- "generated": "2027-01-02T00:31:06.749Z",
- "lastSyncLabel": "1 Ene 2027",
- "hoy": "2027-01-01",
+ "generated": "2027-01-02T10:22:51.084Z",
+ "lastSyncLabel": "2 Ene 2027",
+ "hoy": "2027-01-02",
  "desde": "2026-08",
  "currentYm": "2027-01",
  "months": [
@@ -127,14 +127,14 @@
    "chofer": 0,
    "ganancia": 0,
    "sinCosto": {
-    "viajes": 2,
-    "usd": 548
+    "viajes": 3,
+    "usd": 707
    }
   }
  ],
  "porRealizar": {
-  "viajes": 24,
-  "usd": 10974.43,
+  "viajes": 23,
+  "usd": 10815.43,
   "reservadosEsteMes": {
    "viajes": 1,
    "usd": 429
@@ -197,7 +197,7 @@
  },
  "leadsFuente": {
   "ghlHasta": "2026-09-15",
-  "ok": true
+  "ok": false
  },
  "trips": [
   {
@@ -1008,7 +1008,7 @@
    "fechaReserva": "31/12/26",
    "fechaSalida": "02/01/27",
    "hora": "21:30",
-   "estado": "porRealizar"
+   "estado": "sinCosto"
   },
   {
    "cliente": "Alison Kelly",
