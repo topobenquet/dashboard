@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:31:21.850Z",
+ "generated": "2027-01-02T14:30:42.372Z",
  "lastSyncLabel": "2 Ene 2027",
  "hoy": "2027-01-02",
  "desde": "2026-08",
@@ -100,14 +100,14 @@
    "reservas": 40,
    "ventasAr": 4,
    "ventasExt": 36,
-   "revenue": 16772.35,
-   "viajesRealizados": 26,
-   "revenueRealizado": 8422.6,
-   "chofer": 5155.09,
-   "ganancia": 2965.99,
+   "revenue": 16447.19,
+   "viajesRealizados": 27,
+   "revenueRealizado": 8491.6,
+   "chofer": 5227.31,
+   "ganancia": 2960.7,
    "sinCosto": {
-    "viajes": 4,
-    "usd": 484.16
+    "viajes": 3,
+    "usd": 90
    }
   },
   {
@@ -122,19 +122,19 @@
    "ventasAr": 0,
    "ventasExt": 2,
    "revenue": 908,
-   "viajesRealizados": 0,
-   "revenueRealizado": 0,
-   "chofer": 0,
-   "ganancia": 0,
+   "viajesRealizados": 1,
+   "revenueRealizado": 69,
+   "chofer": 22.22,
+   "ganancia": 44.71,
    "sinCosto": {
-    "viajes": 3,
-    "usd": 707
+    "viajes": 2,
+    "usd": 638
    }
   }
  ],
  "porRealizar": {
-  "viajes": 23,
-  "usd": 10815.43,
+  "viajes": 24,
+  "usd": 11140.59,
   "reservadosEsteMes": {
    "viajes": 1,
    "usd": 429
@@ -198,7 +198,7 @@
  },
  "leadsFuente": {
   "ghlHasta": "2026-09-15",
-  "ok": true
+  "ok": false
  },
  "trips": [
   {
@@ -214,21 +214,6 @@
    "fechaReserva": "22/12/26",
    "fechaSalida": "Cancelado",
    "hora": "17:30",
-   "estado": "sinFecha"
-  },
-  {
-   "cliente": "Luciano Amighini",
-   "pais": "Argentina",
-   "route": "Sierra de la Ventana → Aeropuerto Bahía Blanca",
-   "conductor": "",
-   "pago": 325.16,
-   "sena": 325.16,
-   "restante": 0,
-   "choferCost": 0,
-   "neto": 315.41,
-   "fechaReserva": "30/12/26",
-   "fechaSalida": "",
-   "hora": "",
    "estado": "sinFecha"
   },
   {
@@ -868,7 +853,7 @@
    "conductor": "Ivo Zanone",
    "pago": 120,
    "sena": 0,
-   "restante": 84,
+   "restante": 0,
    "choferCost": 55.56,
    "neto": 0,
    "fechaReserva": "",
@@ -929,12 +914,12 @@
    "pago": 69,
    "sena": 21,
    "restante": 0,
-   "choferCost": 0,
-   "neto": 66.93,
+   "choferCost": 72.22,
+   "neto": -5.29,
    "fechaReserva": "11/12/26",
    "fechaSalida": "31/12/26",
    "hora": "06:20",
-   "estado": "sinCosto"
+   "estado": "realizado"
   },
   {
    "cliente": "Tomasz Luczynski",
@@ -943,7 +928,7 @@
    "conductor": "juan angel",
    "pago": 449,
    "sena": 135,
-   "restante": 314,
+   "restante": 0,
    "choferCost": 405.56,
    "neto": 29.97,
    "fechaReserva": "28/12/26",
@@ -956,11 +941,11 @@
    "pais": "Argentina",
    "route": "Bahía Blanca → Sierra de la Ventana",
    "conductor": "",
-   "pago": 325.16,
-   "sena": 325.16,
+   "pago": 0,
+   "sena": 0,
    "restante": 0,
    "choferCost": 0,
-   "neto": 315.41,
+   "neto": 0,
    "fechaReserva": "30/12/26",
    "fechaSalida": "31/12/26",
    "hora": "cancelado",
@@ -974,12 +959,12 @@
    "pago": 69,
    "sena": 69,
    "restante": 0,
-   "choferCost": 0,
-   "neto": 66.93,
+   "choferCost": 22.22,
+   "neto": 44.71,
    "fechaReserva": "31/12/26",
    "fechaSalida": "01/01/27",
    "hora": "05:00",
-   "estado": "sinCosto"
+   "estado": "realizado"
   },
   {
    "cliente": "John Lowes",
@@ -1039,6 +1024,21 @@
    "fechaReserva": "24/12/26",
    "fechaSalida": "03/01/27",
    "hora": "09:00",
+   "estado": "porRealizar"
+  },
+  {
+   "cliente": "Luciano Amighini",
+   "pais": "Argentina",
+   "route": "Sierra de la Ventana → Aeropuerto Bahía Blanca",
+   "conductor": "",
+   "pago": 325.16,
+   "sena": 325.16,
+   "restante": 0,
+   "choferCost": 0,
+   "neto": 315.41,
+   "fechaReserva": "30/12/26",
+   "fechaSalida": "03/01/27",
+   "hora": "",
    "estado": "porRealizar"
   },
   {
